@@ -63,6 +63,10 @@ The steps to connect the Shopify store and Microsoft Ads aren't in `references/`
 ## Related skills
 
 - `set-up-shopify-microsoft-ads-conversions-api`: Server-side tracking for Shopify in Microsoft Ads
+- `set-up-shopify-microsoft-ads-new-customer-bidding`: New customer bidding for Shopify in Microsoft Ads
+- `set-up-shopify-microsoft-ads-returning-customer-bidding`: Returning customer bidding for Shopify in Microsoft Ads
+- `set-up-shopify-microsoft-ads-poas-bidding`: POAS and ROAS bidding for Shopify in Microsoft Ads
+- `set-up-shopify-microsoft-ads-ltv-bidding`: LTV bidding for Shopify in Microsoft Ads
 - `set-up-shopify-google-ads-customer-match`: Customer Match lists for Shopify in Google Ads
 - `set-up-shopify-meta-custom-audiences`: Custom Audiences for Shopify in Meta
 - `check-tracking`: check every part of tracking and find a test order

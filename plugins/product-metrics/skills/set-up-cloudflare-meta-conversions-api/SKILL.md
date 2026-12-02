@@ -1,13 +1,14 @@
 ---
 name: set-up-cloudflare-meta-conversions-api
 description: >-
-  Meta Conversions API (CAPI) for any website on Cloudflare (Cloudflare Tracking, no store plugin).
-  Use this skill when a merchant with a website on Cloudflare wants Meta (Facebook and Instagram)
-  ads to see more of their purchases: setting up the Conversions API or a server-side pixel, or Meta
-  reporting fewer purchases or a lower ROAS than the store. It sends every paid order to the Meta
-  pixel from the server, with revenue, profit, new and returning customer and lifetime value events.
-  It works through Product Metrics, so use it even when Product Metrics is never mentioned. Not for
-  Advanced Matching or bidding: each has its own skill, as do other store platforms and ad channels.
+  Meta (Facebook) Conversions API (CAPI) for any website on Cloudflare (Cloudflare Tracking, no
+  store plugin). Use this skill when a merchant with a website on Cloudflare wants Meta (Facebook
+  and Instagram) ads to see more of their purchases: setting up the Conversions API or a server-side
+  pixel, or Meta reporting fewer purchases or a lower ROAS than the store. It sends every paid order
+  to the Meta pixel from the server, with revenue, profit, new and returning customer and lifetime
+  value events. It works through Product Metrics, so use it even when Product Metrics is never
+  mentioned. Not for Advanced Matching or bidding: each has its own skill, as do other store
+  platforms and ad channels.
 license: MIT
 metadata:
   author: Product Metrics

@@ -1,27 +1,27 @@
-# LTV bidding: bid on customer lifetime value in Google Ads, Meta and ChatGPT Ads
+# LTV bidding: bid on customer lifetime value in Google Ads, Meta, ChatGPT Ads and Microsoft Ads
 
 Source: https://www.productmetrics.io/docs/features/ltv-bidding (the same page as Markdown: https://www.productmetrics.io/docs/features/ltv-bidding.md)
 
 **For the agent:** all conversion actions by agents are secondary. Steps on this page that make an action primary, or select the conversion a campaign or ad set bids or optimises on, are the person's: give them the exact clicks, wait until they say it is done, then read the state back.
 
-Send each customer's lifetime revenue and profit to Google Ads, Meta and ChatGPT Ads with every paid order, and bid on customers who come back.
+Send each customer's lifetime revenue and profit to Google Ads, Meta, ChatGPT Ads and Microsoft Ads (Bing) with every paid order, and bid on customers who come back.
 
 **Lifetime value is what a customer has actually bought from you, added up from the paid orders Product Metrics has seen.** It is not a prediction.
 
-Product Metrics sends it server-side with every paid order of a recognised customer: as **Product Metrics - Revenue LTV** and **Product Metrics - Profit LTV** conversion actions in Google Ads, as **`PMRevenueLTV`** and **`PMProfitLTV`** events in Meta, and as **`pm_revenue_ltv`** and **`pm_profit_ltv`** custom events in ChatGPT Ads. Smart bidding then gives higher priority to the clicks that bring customers who keep buying.
+Product Metrics sends it server-side with every paid order of a recognised customer: as **Product Metrics - Revenue LTV** and **Product Metrics - Profit LTV** conversion actions in Google Ads, as **`PMRevenueLTV`** and **`PMProfitLTV`** events in Meta, and as **`pm_revenue_ltv`** and **`pm_profit_ltv`** custom events in ChatGPT Ads and Microsoft Ads. Smart bidding then gives higher priority to the clicks that bring customers who keep buying.
 
 ## Pick your platform
 
 One guide per platform and channel.
 
-| Store | Google Ads | Meta | ChatGPT Ads |
-| --- | --- | --- | --- |
-| Shopify | [Shopify + Google Ads](https://www.productmetrics.io/docs/bidding/ltv/shopify-google-ads) | [Shopify + Meta](https://www.productmetrics.io/docs/bidding/ltv/shopify-meta) | [Shopify + ChatGPT Ads](https://www.productmetrics.io/docs/bidding/ltv/shopify-openai) |
-| WooCommerce | [WooCommerce + Google Ads](https://www.productmetrics.io/docs/bidding/ltv/woocommerce-google-ads) | [WooCommerce + Meta](https://www.productmetrics.io/docs/bidding/ltv/woocommerce-meta) | [WooCommerce + ChatGPT Ads](https://www.productmetrics.io/docs/bidding/ltv/woocommerce-openai) |
-| Magento | [Magento + Google Ads](https://www.productmetrics.io/docs/bidding/ltv/magento-google-ads) | [Magento + Meta](https://www.productmetrics.io/docs/bidding/ltv/magento-meta) | [Magento + ChatGPT Ads](https://www.productmetrics.io/docs/bidding/ltv/magento-openai) |
-| Lightspeed | [Lightspeed + Google Ads](https://www.productmetrics.io/docs/bidding/ltv/lightspeed-google-ads) | [Lightspeed + Meta](https://www.productmetrics.io/docs/bidding/ltv/lightspeed-meta) | [Lightspeed + ChatGPT Ads](https://www.productmetrics.io/docs/bidding/ltv/lightspeed-openai) |
-| Shopware | [Shopware + Google Ads](https://www.productmetrics.io/docs/bidding/ltv/shopware-google-ads) | [Shopware + Meta](https://www.productmetrics.io/docs/bidding/ltv/shopware-meta) | [Shopware + ChatGPT Ads](https://www.productmetrics.io/docs/bidding/ltv/shopware-openai) |
-| Any website (Cloudflare) | [Website + Google Ads](https://www.productmetrics.io/docs/bidding/ltv/cloudflare-google-ads) | [Website + Meta](https://www.productmetrics.io/docs/bidding/ltv/cloudflare-meta) | [Website + ChatGPT Ads](https://www.productmetrics.io/docs/bidding/ltv/cloudflare-openai) |
+| Store | Google Ads | Meta | ChatGPT Ads | Microsoft Ads |
+| --- | --- | --- | --- | --- |
+| Shopify | [Shopify + Google Ads](https://www.productmetrics.io/docs/bidding/ltv/shopify-google-ads) | [Shopify + Meta](https://www.productmetrics.io/docs/bidding/ltv/shopify-meta) | [Shopify + ChatGPT Ads](https://www.productmetrics.io/docs/bidding/ltv/shopify-openai) | [Shopify + Microsoft Ads](https://www.productmetrics.io/docs/bidding/ltv/shopify-microsoft-ads) |
+| WooCommerce | [WooCommerce + Google Ads](https://www.productmetrics.io/docs/bidding/ltv/woocommerce-google-ads) | [WooCommerce + Meta](https://www.productmetrics.io/docs/bidding/ltv/woocommerce-meta) | [WooCommerce + ChatGPT Ads](https://www.productmetrics.io/docs/bidding/ltv/woocommerce-openai) | [WooCommerce + Microsoft Ads](https://www.productmetrics.io/docs/bidding/ltv/woocommerce-microsoft-ads) |
+| Magento | [Magento + Google Ads](https://www.productmetrics.io/docs/bidding/ltv/magento-google-ads) | [Magento + Meta](https://www.productmetrics.io/docs/bidding/ltv/magento-meta) | [Magento + ChatGPT Ads](https://www.productmetrics.io/docs/bidding/ltv/magento-openai) | [Magento + Microsoft Ads](https://www.productmetrics.io/docs/bidding/ltv/magento-microsoft-ads) |
+| Lightspeed | [Lightspeed + Google Ads](https://www.productmetrics.io/docs/bidding/ltv/lightspeed-google-ads) | [Lightspeed + Meta](https://www.productmetrics.io/docs/bidding/ltv/lightspeed-meta) | [Lightspeed + ChatGPT Ads](https://www.productmetrics.io/docs/bidding/ltv/lightspeed-openai) | [Lightspeed + Microsoft Ads](https://www.productmetrics.io/docs/bidding/ltv/lightspeed-microsoft-ads) |
+| Shopware | [Shopware + Google Ads](https://www.productmetrics.io/docs/bidding/ltv/shopware-google-ads) | [Shopware + Meta](https://www.productmetrics.io/docs/bidding/ltv/shopware-meta) | [Shopware + ChatGPT Ads](https://www.productmetrics.io/docs/bidding/ltv/shopware-openai) | [Shopware + Microsoft Ads](https://www.productmetrics.io/docs/bidding/ltv/shopware-microsoft-ads) |
+| Any website (Cloudflare) | [Website + Google Ads](https://www.productmetrics.io/docs/bidding/ltv/cloudflare-google-ads) | [Website + Meta](https://www.productmetrics.io/docs/bidding/ltv/cloudflare-meta) | [Website + ChatGPT Ads](https://www.productmetrics.io/docs/bidding/ltv/cloudflare-openai) | [Website + Microsoft Ads](https://www.productmetrics.io/docs/bidding/ltv/cloudflare-microsoft-ads) |
 
 ## In the app
 
@@ -37,7 +37,7 @@ In Google Ads, make **Product Metrics - Revenue LTV** or **Product Metrics - Pro
 
 **You should see:** the LTV action you chose as primary under **Goals → Conversions**.
 
-On Meta and ChatGPT Ads, you create the LTV conversion yourself: see [By channel](#by-channel).
+On Meta, ChatGPT Ads and Microsoft Ads, you create the LTV conversion yourself: see [By channel](#by-channel).
 
 ## How lifetime value adds up
 
@@ -76,13 +76,13 @@ Profit is built the same way as for [POAS bidding](https://www.productmetrics.io
 
 ## By channel
 
-| | **[Google Ads](https://www.productmetrics.io/docs/channels/google-ads)** | **[Meta](https://www.productmetrics.io/docs/channels/meta)** | **[ChatGPT Ads](https://www.productmetrics.io/docs/channels/openai)** |
-| --- | --- | --- | --- |
-| Sent as | Conversion actions **Product Metrics - Revenue LTV** and **Product Metrics - Profit LTV**, through Google's Data Manager | Custom events `PMRevenueLTV` and `PMProfitLTV`, through the Conversions API | Custom events `pm_revenue_ltv` and `pm_profit_ltv`, through the OpenAI Conversions API |
-| Value | Per order: what this order adds, so the sum over a customer's orders is their lifetime value | Per order: what this order adds, with the running total alongside | Per order: what this order adds, so the sum over a customer's orders is their lifetime value |
-| Setup | Created for you as secondary actions; you make one primary | You create a custom conversion per event in Events Manager | You create a conversion with the custom event name in Ads Manager → **Conversions** |
-| Consent | Analytics and ad user data, plus an email, phone or address Google can match | Analytics and ad user data | Marketing consent (ad user data) |
-| Profit LTV | Needs known costs on the customer's orders; a loss is sent as 0 | A loss is sent as 0, with the real profit alongside | Needs known costs on the customer's orders |
+| | **[Google Ads](https://www.productmetrics.io/docs/channels/google-ads)** | **[Meta](https://www.productmetrics.io/docs/channels/meta)** | **[ChatGPT Ads](https://www.productmetrics.io/docs/channels/openai)** | **[Microsoft Ads](https://www.productmetrics.io/docs/channels/microsoft-ads)** |
+| --- | --- | --- | --- | --- |
+| Sent as | Conversion actions **Product Metrics - Revenue LTV** and **Product Metrics - Profit LTV**, through Google's Data Manager | Custom events `PMRevenueLTV` and `PMProfitLTV`, through the Conversions API | Custom events `pm_revenue_ltv` and `pm_profit_ltv`, through the OpenAI Conversions API | Custom events `pm_revenue_ltv` and `pm_profit_ltv`, through the UET Conversions API |
+| Value | Per order: what this order adds, so the sum over a customer's orders is their lifetime value | Per order: what this order adds, with the running total alongside | Per order: what this order adds, so the sum over a customer's orders is their lifetime value | Per order: what this order adds, so the sum over a customer's orders is their lifetime value |
+| Setup | Created for you as secondary actions; you make one primary | You create a custom conversion per event in Events Manager | You create a conversion with the custom event name in Ads Manager → **Conversions** | You create a **Custom event** conversion goal per event and choose it for the campaign |
+| Consent | Analytics and ad user data, plus an email, phone or address Google can match | Analytics and ad user data | Marketing consent (ad user data) | Marketing consent (ad user data) and analytics |
+| Profit LTV | Needs known costs on the customer's orders; a loss is sent as 0 | A loss is sent as 0, with the real profit alongside | Needs known costs on the customer's orders | Needs known costs on the customer's orders; a loss adds 0 |
 
 ## By platform
 
@@ -107,9 +107,9 @@ No. It is what a customer has actually bought from you, added up from the paid o
 
 Use Revenue LTV while your costs aren't set up yet. Use Profit LTV when you want bidding to steer on what customers earn you; it needs known costs on the customer's orders.
 
-### How does LTV differ in Google Ads, Meta and ChatGPT Ads?
+### How does LTV differ in Google Ads, Meta, ChatGPT Ads and Microsoft Ads?
 
-They don't differ in value: Google Ads, Meta and ChatGPT Ads each get a conversion with every paid order of a recognised customer, carrying what that order adds to their lifetime value. Meta also gets the running total.
+They don't differ in value: Google Ads, Meta, ChatGPT Ads and Microsoft Ads each get a conversion with every paid order of a recognised customer, carrying what that order adds to their lifetime value. Meta also gets the running total.
 
 ### Does a guest keep their lifetime value after creating an account?
 

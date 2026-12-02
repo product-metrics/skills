@@ -88,7 +88,7 @@ From the cost stored on each Magento order item. For a product without one, Prod
 
 ### Can I bid on new customers in ChatGPT Ads?
 
-Yes. Product Metrics also sends `pm_new_customer` and `pm_new_customer_profit`. Create a conversion on one in **Ads Manager → Conversions** and select it as the campaign's conversion: ChatGPT Ads bids on the conversion you select. See [New customer bidding](https://www.productmetrics.io/docs/features/new-customer-bidding).
+Yes. Product Metrics also sends `pm_new_customer` and `pm_new_customer_profit`. Create a conversion on one in **Ads Manager → Conversions** and select it as the campaign's conversion: ChatGPT Ads bids on the conversion you select. See [New customer bidding on Magento in ChatGPT Ads](https://www.productmetrics.io/docs/bidding/new-customers/magento-openai).
 
 ### Should I keep the OpenAI Pixel on my store?
 

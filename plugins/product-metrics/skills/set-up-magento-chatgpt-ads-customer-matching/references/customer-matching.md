@@ -4,9 +4,11 @@ Source: https://www.productmetrics.io/docs/tracking/enhanced-conversions/magento
 
 **For the agent:** all conversion actions by agents are secondary. Steps on this page that make an action primary, or select the conversion a campaign or ad set bids or optimises on, are the person's: give them the exact clicks, wait until they say it is done, then read the state back.
 
-Send hashed customer data from Magento orders with each ChatGPT Ads event through the OpenAI Conversions API, so ChatGPT Ads can match conversions to people.
+Connect Magento to ChatGPT Ads: send hashed customer data from Magento orders with each ChatGPT Ads event through the OpenAI Conversions API, so ChatGPT Ads can match conversions to people.
 
 With the **OpenAI Conversions API**, every event Product Metrics sends to your ChatGPT Ads pixel carries the shopper's **customer data from the Magento order, plus the logged-in customer's details and the guest email the module passes**, hashed with **SHA-256**, and **browser references**, so ChatGPT Ads can match the conversion to the person who saw or clicked the ad. There is no separate switch: once ChatGPT Ads is connected, each event the visitor consented to includes it.
+
+To connect Magento to ChatGPT Ads, a developer installs the Product Metrics module once; you then add your Pixel ID and Conversions API key in Product Metrics, as in [server-side tracking for Magento in ChatGPT Ads](https://www.productmetrics.io/docs/tracking/server-side/magento-openai).
 
 ## Prerequisites
 
@@ -82,3 +84,7 @@ Yes. Product Metrics sends `pm_new_customer` and `pm_new_customer_profit` for ne
 ### Are past orders and refunds sent to ChatGPT Ads?
 
 No. OpenAI accepts events up to 7 days old, so historical orders aren't imported, and later refunds and cancellations don't revise events already sent.
+
+### How do I connect Magento to ChatGPT Ads?
+
+A developer installs the Product Metrics module once. You then add your Pixel ID and a Conversions API key from ChatGPT Ads Manager under **Tracking → OpenAI Conversions API → Connect OpenAI**.

@@ -76,6 +76,8 @@ The steps to connect the Shopware store and Meta aren't in `references/`: fetch 
 - `set-up-shopware-meta-poas-bidding`: POAS and ROAS bidding for Shopware in Meta
 - `set-up-shopware-meta-ltv-bidding`: LTV bidding for Shopware in Meta
 - `set-up-shopware-google-ads-returning-customer-bidding`: Returning customer bidding for Shopware in Google Ads
+- `set-up-shopware-chatgpt-ads-returning-customer-bidding`: Returning customer bidding for Shopware in ChatGPT Ads
+- `set-up-shopware-microsoft-ads-returning-customer-bidding`: Returning customer bidding for Shopware in Microsoft Ads
 - `bid-on-profit`: check POAS or ROAS bidding on any store
 - `product-metrics`: picks the right skill for any store and channel
 

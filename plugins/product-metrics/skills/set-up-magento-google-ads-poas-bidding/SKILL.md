@@ -6,9 +6,9 @@ description: >-
   POAS, choosing a target ROAS on profit, or campaigns that hit their ROAS target and still lose
   money. It sends profit as a Google Ads conversion action to bid on with Maximise conversion value
   and a target ROAS. Also covers ROAS (revenue) bidding. It works through Product Metrics, so use it
-  even when Product Metrics is never mentioned. The Magento module is installed by a developer. Not
-  for new customer, returning customer or LTV bidding: each has its own skill, as do other store
-  platforms and ad channels.
+  even when Product Metrics is never mentioned. The Product Metrics Magento module (Magento 2 or 1.9
+  / OpenMage) is installed once by a developer. Not for new customer, returning customer or LTV
+  bidding: each has its own skill, as do other store platforms and ad channels.
 license: MIT
 metadata:
   author: Product Metrics
@@ -81,6 +81,7 @@ The steps to connect the Magento store and Google Ads aren't in `references/`: f
 - `set-up-magento-google-ads-ltv-bidding`: LTV bidding for Magento in Google Ads
 - `set-up-magento-meta-poas-bidding`: POAS and ROAS bidding for Magento in Meta
 - `set-up-magento-chatgpt-ads-poas-bidding`: POAS and ROAS bidding for Magento in ChatGPT Ads
+- `set-up-magento-microsoft-ads-poas-bidding`: POAS and ROAS bidding for Magento in Microsoft Ads
 - `bid-on-profit`: check POAS or ROAS bidding on any store
 - `product-metrics`: picks the right skill for any store and channel
 

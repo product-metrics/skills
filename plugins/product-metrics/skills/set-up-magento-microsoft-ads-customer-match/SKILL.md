@@ -6,9 +6,9 @@ description: >-
   existing customers from campaigns, winning back lapsed customers, or giving their best customers
   higher priority. It keeps six customer lists, from first-time buyers to lapsed and high-value
   customers, matched on hashed email, and updates them after every paid order. It works through
-  Product Metrics, so use it even when Product Metrics is never mentioned. The Magento module is
-  installed by a developer. Not for the UET Conversions API or bidding: each has its own skill, as
-  do other store platforms and ad channels.
+  Product Metrics, so use it even when Product Metrics is never mentioned. The Product Metrics
+  Magento module (Magento 2 or 1.9 / OpenMage) is installed once by a developer. Not for the UET
+  Conversions API or bidding: each has its own skill, as do other store platforms and ad channels.
 license: MIT
 metadata:
   author: Product Metrics
@@ -64,6 +64,10 @@ The steps to connect the Magento store and Microsoft Ads aren't in `references/`
 ## Related skills
 
 - `set-up-magento-microsoft-ads-conversions-api`: Server-side tracking for Magento in Microsoft Ads
+- `set-up-magento-microsoft-ads-new-customer-bidding`: New customer bidding for Magento in Microsoft Ads
+- `set-up-magento-microsoft-ads-returning-customer-bidding`: Returning customer bidding for Magento in Microsoft Ads
+- `set-up-magento-microsoft-ads-poas-bidding`: POAS and ROAS bidding for Magento in Microsoft Ads
+- `set-up-magento-microsoft-ads-ltv-bidding`: LTV bidding for Magento in Microsoft Ads
 - `set-up-magento-google-ads-customer-match`: Customer Match lists for Magento in Google Ads
 - `set-up-magento-meta-custom-audiences`: Custom Audiences for Magento in Meta
 - `check-tracking`: check every part of tracking and find a test order

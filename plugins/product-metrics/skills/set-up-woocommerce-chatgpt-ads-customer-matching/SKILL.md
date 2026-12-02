@@ -62,6 +62,8 @@ The steps to connect the WooCommerce store and ChatGPT Ads aren't in `references
 ## Related skills
 
 - `set-up-woocommerce-chatgpt-ads-conversions-api`: Server-side tracking for WooCommerce in ChatGPT Ads
+- `set-up-woocommerce-chatgpt-ads-new-customer-bidding`: New customer bidding for WooCommerce in ChatGPT Ads
+- `set-up-woocommerce-chatgpt-ads-returning-customer-bidding`: Returning customer bidding for WooCommerce in ChatGPT Ads
 - `set-up-woocommerce-chatgpt-ads-poas-bidding`: POAS and ROAS bidding for WooCommerce in ChatGPT Ads
 - `set-up-woocommerce-chatgpt-ads-ltv-bidding`: LTV bidding for WooCommerce in ChatGPT Ads
 - `set-up-woocommerce-google-ads-enhanced-conversions`: Enhanced Conversions for WooCommerce in Google Ads

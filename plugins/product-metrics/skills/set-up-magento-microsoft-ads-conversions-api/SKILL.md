@@ -7,8 +7,9 @@ description: >-
   counting fewer conversions than the store has orders. It sends every paid order to the UET tag
   from the server, with revenue, profit, new and returning customer and lifetime value as pm_ custom
   events. It works through Product Metrics, so use it even when Product Metrics is never mentioned.
-  The Magento module is installed by a developer. Not for customer lists or bidding: each has its
-  own skill, as do other store platforms and ad channels.
+  The Product Metrics Magento module (Magento 2 or 1.9 / OpenMage) is installed once by a developer.
+  Not for customer lists or bidding: each has its own skill, as do other store platforms and ad
+  channels.
 license: MIT
 metadata:
   author: Product Metrics
@@ -64,6 +65,10 @@ The steps to connect the Magento store and Microsoft Ads aren't in `references/`
 ## Related skills
 
 - `set-up-magento-microsoft-ads-customer-match`: Customer lists for Magento in Microsoft Ads
+- `set-up-magento-microsoft-ads-new-customer-bidding`: New customer bidding for Magento in Microsoft Ads
+- `set-up-magento-microsoft-ads-returning-customer-bidding`: Returning customer bidding for Magento in Microsoft Ads
+- `set-up-magento-microsoft-ads-poas-bidding`: POAS and ROAS bidding for Magento in Microsoft Ads
+- `set-up-magento-microsoft-ads-ltv-bidding`: LTV bidding for Magento in Microsoft Ads
 - `set-up-magento-google-ads-conversion-tracking`: Server-side tracking for Magento in Google Ads
 - `set-up-magento-meta-conversions-api`: Server-side tracking for Magento in Meta
 - `set-up-magento-chatgpt-ads-conversions-api`: Server-side tracking for Magento in ChatGPT Ads

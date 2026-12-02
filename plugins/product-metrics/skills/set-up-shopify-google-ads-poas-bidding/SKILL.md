@@ -80,6 +80,7 @@ The steps to connect the Shopify store and Google Ads aren't in `references/`: f
 - `set-up-shopify-google-ads-ltv-bidding`: LTV bidding for Shopify in Google Ads
 - `set-up-shopify-meta-poas-bidding`: POAS and ROAS bidding for Shopify in Meta
 - `set-up-shopify-chatgpt-ads-poas-bidding`: POAS and ROAS bidding for Shopify in ChatGPT Ads
+- `set-up-shopify-microsoft-ads-poas-bidding`: POAS and ROAS bidding for Shopify in Microsoft Ads
 - `bid-on-profit`: check POAS or ROAS bidding on any store
 - `product-metrics`: picks the right skill for any store and channel
 

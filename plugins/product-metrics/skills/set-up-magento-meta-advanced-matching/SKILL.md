@@ -5,9 +5,10 @@ description: >-
   Meta to match more purchases to ad clicks: setting up Advanced Matching, or a low Event Match
   Quality score in Events Manager. It sends hashed email, phone, name and address from each paid
   order with its Conversions API purchase event, only with the visitor's consent. It works through
-  Product Metrics, so use it even when Product Metrics is never mentioned. The Magento module is
-  installed by a developer. Not for the Conversions API setup itself or bidding: each has its own
-  skill, as do other store platforms and ad channels.
+  Product Metrics, so use it even when Product Metrics is never mentioned. The Product Metrics
+  Magento module (Magento 2 or 1.9 / OpenMage) is installed once by a developer. Not for the
+  Conversions API setup itself or bidding: each has its own skill, as do other store platforms and
+  ad channels.
 license: MIT
 metadata:
   author: Product Metrics

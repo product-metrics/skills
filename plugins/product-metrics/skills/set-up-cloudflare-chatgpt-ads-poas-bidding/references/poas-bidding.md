@@ -86,7 +86,7 @@ Yes. Profit uses your **Product cost fallback (%)** of each line's revenue plus 
 
 ### Can I bid on new customers in ChatGPT Ads?
 
-Yes. Product Metrics also sends `pm_new_customer` and `pm_new_customer_profit`. Create a conversion on one in **Ads Manager → Conversions** and select it as the campaign's conversion: ChatGPT Ads bids on the conversion you select. See [New customer bidding](https://www.productmetrics.io/docs/features/new-customer-bidding).
+Not from website orders: Cloudflare Tracking can't confirm a first order, so `pm_new_customer` isn't sent. Bid on profit or on returning customers instead. See [New customer bidding on any website (Cloudflare) in ChatGPT Ads](https://www.productmetrics.io/docs/bidding/new-customers/cloudflare-openai).
 
 ### Should I keep the OpenAI Pixel on my website?
 

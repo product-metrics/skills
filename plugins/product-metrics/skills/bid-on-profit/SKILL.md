@@ -1,18 +1,18 @@
 ---
 name: bid-on-profit
 description: >-
-  Set up and check POAS (profit on ad spend) or ROAS bidding with Product Metrics in Google Ads and
-  Meta: confirm the profit conversion actions exist, additional costs are active, the right action
+  Set up and check POAS (profit on ad spend) or ROAS bidding with Product Metrics in Google Ads,
+  Meta, ChatGPT Ads and Microsoft Ads: confirm the profit conversion actions exist, additional costs are active, the right action
   is primary, and the target ROAS fits the value sent. Use it when someone asks to "bid on profit",
   "switch to POAS", "use Product Metrics - Profit", "what target ROAS should I use", or why profit
   conversions are empty or zero. Uses the productmetrics CLI or the Product Metrics MCP server for the checks;
-  making an action primary and setting a target ROAS are steps the person does in Google Ads or
-  Meta.
+  making an action primary and setting a target ROAS are steps the person does in Google Ads,
+  Meta, ChatGPT Ads or Microsoft Ads.
 ---
 
 # Bid on profit (POAS) or revenue (ROAS)
 
-Product Metrics sends every paid order twice: with its **revenue** and with its **profit**. Google Ads and Meta only know "conversion value", so the bid strategy steers on whichever value is primary. Docs: https://www.productmetrics.io/docs/features/poas-bidding.
+Product Metrics sends every paid order twice: with its **revenue** and with its **profit**. Google Ads, Meta, ChatGPT Ads and Microsoft Ads only know "conversion value", so the bid strategy steers on whichever value is primary or selected as the campaign's conversion. Docs: https://www.productmetrics.io/docs/features/poas-bidding.
 
 - **ROAS** = revenue ÷ ad spend, for example 4.2.
 - **POAS** = profit ÷ ad spend. €300 profit on €200 spend is POAS 1.5.

@@ -96,4 +96,4 @@ Marketing consent (ad user data) plus analytics consent, read from the banner yo
 
 ### Can ChatGPT Ads bid on new customers instead of LTV?
 
-Yes. Create a conversion on `pm_new_customer` and `pm_new_customer_profit` in **Ads Manager → Conversions** and select it instead of the LTV one: ChatGPT Ads bids on the conversion you select.
+Not from website orders: Cloudflare Tracking can't confirm a first order, so `pm_new_customer` isn't sent. Bid on profit or on returning customers instead. See [New customer bidding on any website (Cloudflare) in ChatGPT Ads](https://www.productmetrics.io/docs/bidding/new-customers/cloudflare-openai).

@@ -5,9 +5,9 @@ description: >-
   merchant wants ChatGPT Ads to match more conversions to people: sending customer data through the
   OpenAI Conversions API. It sends hashed customer data from each paid order with its ChatGPT Ads
   event, only with the visitor's consent. It works through Product Metrics, so use it even when
-  Product Metrics is never mentioned. The Magento module is installed by a developer. Not for the
-  tracking setup itself or bidding: each has its own skill, as do other store platforms and ad
-  channels.
+  Product Metrics is never mentioned. The Product Metrics Magento module (Magento 2 or 1.9 /
+  OpenMage) is installed once by a developer. Not for the tracking setup itself or bidding: each has
+  its own skill, as do other store platforms and ad channels.
 license: MIT
 metadata:
   author: Product Metrics
@@ -17,7 +17,7 @@ metadata:
 
 # Magento customer data for ChatGPT Ads (OpenAI Conversions API)
 
-Send hashed customer data from Magento orders with each ChatGPT Ads event through the OpenAI Conversions API, so ChatGPT Ads can match conversions to people. Matching matters because ChatGPT Ads can only credit a campaign with an order it can tie to the person who clicked; hashed customer data lets it match orders that cookies alone would miss.
+Connect Magento to ChatGPT Ads: send hashed customer data from Magento orders with each ChatGPT Ads event through the OpenAI Conversions API, so ChatGPT Ads can match conversions to people. Matching matters because ChatGPT Ads can only credit a campaign with an order it can tie to the person who clicked; hashed customer data lets it match orders that cookies alone would miss.
 
 You run the Product Metrics steps through its CLI or MCP server; the person does the steps in Magento and ChatGPT Ads. The rules below say how to work with both.
 
@@ -63,6 +63,8 @@ The steps to connect the Magento store and ChatGPT Ads aren't in `references/`: 
 ## Related skills
 
 - `set-up-magento-chatgpt-ads-conversions-api`: Server-side tracking for Magento in ChatGPT Ads
+- `set-up-magento-chatgpt-ads-new-customer-bidding`: New customer bidding for Magento in ChatGPT Ads
+- `set-up-magento-chatgpt-ads-returning-customer-bidding`: Returning customer bidding for Magento in ChatGPT Ads
 - `set-up-magento-chatgpt-ads-poas-bidding`: POAS and ROAS bidding for Magento in ChatGPT Ads
 - `set-up-magento-chatgpt-ads-ltv-bidding`: LTV bidding for Magento in ChatGPT Ads
 - `set-up-magento-google-ads-enhanced-conversions`: Enhanced Conversions for Magento in Google Ads

@@ -79,6 +79,7 @@ The steps to connect the WooCommerce store and Google Ads aren't in `references/
 - `set-up-woocommerce-google-ads-poas-bidding`: POAS and ROAS bidding for WooCommerce in Google Ads
 - `set-up-woocommerce-meta-ltv-bidding`: LTV bidding for WooCommerce in Meta
 - `set-up-woocommerce-chatgpt-ads-ltv-bidding`: LTV bidding for WooCommerce in ChatGPT Ads
+- `set-up-woocommerce-microsoft-ads-ltv-bidding`: LTV bidding for WooCommerce in Microsoft Ads
 - `bid-on-profit`: check POAS or ROAS bidding on any store
 - `product-metrics`: picks the right skill for any store and channel
 

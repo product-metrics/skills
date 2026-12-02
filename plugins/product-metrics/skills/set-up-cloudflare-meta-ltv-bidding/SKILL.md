@@ -79,6 +79,7 @@ The steps to connect the website and Meta aren't in `references/`: fetch the doc
 - `set-up-cloudflare-meta-poas-bidding`: POAS and ROAS bidding for any website on Cloudflare in Meta
 - `set-up-cloudflare-google-ads-ltv-bidding`: LTV bidding for any website on Cloudflare in Google Ads
 - `set-up-cloudflare-chatgpt-ads-ltv-bidding`: LTV bidding for any website on Cloudflare in ChatGPT Ads
+- `set-up-cloudflare-microsoft-ads-ltv-bidding`: LTV bidding for any website on Cloudflare in Microsoft Ads
 - `bid-on-profit`: check POAS or ROAS bidding on any store
 - `product-metrics`: picks the right skill for any store and channel
 

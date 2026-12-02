@@ -6,8 +6,9 @@ description: >-
   buy anyway: new customer acquisition, or campaigns that keep spending on existing customers. It
   sends each customer's first paid order as a separate new customer conversion, with its revenue or
   profit, to bid on. It works through Product Metrics, so use it even when Product Metrics is never
-  mentioned. The Magento module is installed by a developer. Not for POAS, returning customer or LTV
-  bidding: each has its own skill, as do other store platforms and ad channels.
+  mentioned. The Product Metrics Magento module (Magento 2 or 1.9 / OpenMage) is installed once by a
+  developer. Not for POAS, returning customer or LTV bidding: each has its own skill, as do other
+  store platforms and ad channels.
 license: MIT
 metadata:
   author: Product Metrics
@@ -78,6 +79,8 @@ The steps to connect the Magento store and Google Ads aren't in `references/`: f
 - `set-up-magento-google-ads-poas-bidding`: POAS and ROAS bidding for Magento in Google Ads
 - `set-up-magento-google-ads-ltv-bidding`: LTV bidding for Magento in Google Ads
 - `set-up-magento-meta-new-customer-bidding`: New customer bidding for Magento in Meta
+- `set-up-magento-chatgpt-ads-new-customer-bidding`: New customer bidding for Magento in ChatGPT Ads
+- `set-up-magento-microsoft-ads-new-customer-bidding`: New customer bidding for Magento in Microsoft Ads
 - `bid-on-profit`: check POAS or ROAS bidding on any store
 - `product-metrics`: picks the right skill for any store and channel
 

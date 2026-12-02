@@ -1,13 +1,13 @@
 ---
 name: bid-on-new-customers
 description: >-
-  Set up new customer bidding (new customer acquisition) in Google Ads, Meta and ChatGPT Ads: send
-  each customer's first paid order as a separate new customer conversion and bid on it, so campaigns
-  win new buyers instead of people who would buy anyway. Uses Product Metrics, which detects first
-  orders from the store's own order history (Shopify, WooCommerce, Lightspeed, Magento, Shopware or
-  any website on Cloudflare). Use this skill whenever someone asks about new customer acquisition,
-  bidding on new customers, new customer value, not paying for existing customers, or Customer Match
-  for new customer campaigns, even if they never name Product Metrics.
+  Set up new customer bidding (new customer acquisition) in Google Ads, Meta, ChatGPT Ads and
+  Microsoft Ads: send each customer's first paid order as a separate new customer conversion and bid
+  on it, so campaigns win new buyers instead of people who would buy anyway. Uses Product Metrics,
+  which detects first orders from the store's own order history (Shopify, WooCommerce, Lightspeed,
+  Magento, Shopware or any website on Cloudflare). Use this skill whenever someone asks about new
+  customer acquisition, bidding on new customers, new customer value, not paying for existing
+  customers, or Customer Match for new customer campaigns, even if they never name Product Metrics.
 license: MIT
 metadata:
   author: Product Metrics
@@ -15,9 +15,9 @@ metadata:
   docs: https://www.productmetrics.io/docs/features/new-customer-bidding
 ---
 
-# New customer bidding in Google Ads and Meta
+# New customer bidding in Google Ads, Meta, ChatGPT Ads and Microsoft Ads
 
-Send each customer's first paid order to Google Ads and Meta as a new customer conversion, and bid on new customer acquisition.
+Send each customer's first paid order to Google Ads, Meta, ChatGPT Ads and Microsoft Ads (Bing) as a new customer conversion, and bid on new customer acquisition.
 
 You run the Product Metrics steps through its CLI or MCP server; the person does the steps in the ad platform. The rules below say how to work with both.
 
@@ -41,21 +41,19 @@ You run the Product Metrics steps through its CLI or MCP server; the person does
 1. **Explain how it works** from `references/new-customer-bidding.md`: what counts, what is sent, and the rules. Read it before you answer questions about it.
 2. **Find the store platform and channel** with `productmetrics setup get-status --json` (MCP: `setup.get_status`).
 3. **Follow the steps for that store and channel**: the matching skill below if it is installed, otherwise its docs page (append `.md` for Markdown). The steps differ per store (where the order history comes from) and per channel (conversion action or event).
-4. **Hand the switch to the person.** Making the action primary in Google Ads (and the old purchase action secondary), or selecting the conversion a Meta ad set or ChatGPT Ads campaign optimises on, is their step: give them the exact clicks, wait until they say it is done, then read it back.
+4. **Hand the switch to the person.** Making the action primary in Google Ads (and the old purchase action secondary), selecting the conversion a Meta ad set or ChatGPT Ads campaign optimises on, or choosing the Microsoft Ads conversion goal a campaign bids on, is their step: give them the exact clicks, wait until they say it is done, then read it back.
 5. **Report back** which value the campaign bids on now and the exact steps left for the person.
 
 ## Steps for each store and channel
 
 | Store | Skill and docs page |
 | --- | --- |
-| Shopify | `set-up-shopify-google-ads-new-customer-bidding` (https://www.productmetrics.io/docs/bidding/new-customers/shopify-google-ads)<br>`set-up-shopify-meta-new-customer-bidding` (https://www.productmetrics.io/docs/bidding/new-customers/shopify-meta) |
-| WooCommerce | `set-up-woocommerce-google-ads-new-customer-bidding` (https://www.productmetrics.io/docs/bidding/new-customers/woocommerce-google-ads)<br>`set-up-woocommerce-meta-new-customer-bidding` (https://www.productmetrics.io/docs/bidding/new-customers/woocommerce-meta) |
-| Lightspeed | `set-up-lightspeed-google-ads-new-customer-bidding` (https://www.productmetrics.io/docs/bidding/new-customers/lightspeed-google-ads)<br>`set-up-lightspeed-meta-new-customer-bidding` (https://www.productmetrics.io/docs/bidding/new-customers/lightspeed-meta) |
-| Magento | `set-up-magento-google-ads-new-customer-bidding` (https://www.productmetrics.io/docs/bidding/new-customers/magento-google-ads)<br>`set-up-magento-meta-new-customer-bidding` (https://www.productmetrics.io/docs/bidding/new-customers/magento-meta) |
-| Shopware | `set-up-shopware-google-ads-new-customer-bidding` (https://www.productmetrics.io/docs/bidding/new-customers/shopware-google-ads)<br>`set-up-shopware-meta-new-customer-bidding` (https://www.productmetrics.io/docs/bidding/new-customers/shopware-meta) |
-| Cloudflare | `set-up-cloudflare-google-ads-new-customer-bidding` (https://www.productmetrics.io/docs/bidding/new-customers/cloudflare-google-ads)<br>`set-up-cloudflare-meta-new-customer-bidding` (https://www.productmetrics.io/docs/bidding/new-customers/cloudflare-meta) |
-
-**ChatGPT Ads** has no page per store yet. Connect it with https://www.productmetrics.io/docs/channels/openai, then follow the ChatGPT Ads part of `references/new-customer-bidding.md`: the person creates a conversion on the Product Metrics custom event in **Ads Manager → Conversions** and selects it as the campaign's conversion.
+| Shopify | `set-up-shopify-google-ads-new-customer-bidding` (https://www.productmetrics.io/docs/bidding/new-customers/shopify-google-ads)<br>`set-up-shopify-meta-new-customer-bidding` (https://www.productmetrics.io/docs/bidding/new-customers/shopify-meta)<br>`set-up-shopify-chatgpt-ads-new-customer-bidding` (https://www.productmetrics.io/docs/bidding/new-customers/shopify-openai)<br>`set-up-shopify-microsoft-ads-new-customer-bidding` (https://www.productmetrics.io/docs/bidding/new-customers/shopify-microsoft-ads) |
+| WooCommerce | `set-up-woocommerce-google-ads-new-customer-bidding` (https://www.productmetrics.io/docs/bidding/new-customers/woocommerce-google-ads)<br>`set-up-woocommerce-meta-new-customer-bidding` (https://www.productmetrics.io/docs/bidding/new-customers/woocommerce-meta)<br>`set-up-woocommerce-chatgpt-ads-new-customer-bidding` (https://www.productmetrics.io/docs/bidding/new-customers/woocommerce-openai)<br>`set-up-woocommerce-microsoft-ads-new-customer-bidding` (https://www.productmetrics.io/docs/bidding/new-customers/woocommerce-microsoft-ads) |
+| Lightspeed | `set-up-lightspeed-google-ads-new-customer-bidding` (https://www.productmetrics.io/docs/bidding/new-customers/lightspeed-google-ads)<br>`set-up-lightspeed-meta-new-customer-bidding` (https://www.productmetrics.io/docs/bidding/new-customers/lightspeed-meta)<br>`set-up-lightspeed-chatgpt-ads-new-customer-bidding` (https://www.productmetrics.io/docs/bidding/new-customers/lightspeed-openai)<br>`set-up-lightspeed-microsoft-ads-new-customer-bidding` (https://www.productmetrics.io/docs/bidding/new-customers/lightspeed-microsoft-ads) |
+| Magento | `set-up-magento-google-ads-new-customer-bidding` (https://www.productmetrics.io/docs/bidding/new-customers/magento-google-ads)<br>`set-up-magento-meta-new-customer-bidding` (https://www.productmetrics.io/docs/bidding/new-customers/magento-meta)<br>`set-up-magento-chatgpt-ads-new-customer-bidding` (https://www.productmetrics.io/docs/bidding/new-customers/magento-openai)<br>`set-up-magento-microsoft-ads-new-customer-bidding` (https://www.productmetrics.io/docs/bidding/new-customers/magento-microsoft-ads) |
+| Shopware | `set-up-shopware-google-ads-new-customer-bidding` (https://www.productmetrics.io/docs/bidding/new-customers/shopware-google-ads)<br>`set-up-shopware-meta-new-customer-bidding` (https://www.productmetrics.io/docs/bidding/new-customers/shopware-meta)<br>`set-up-shopware-chatgpt-ads-new-customer-bidding` (https://www.productmetrics.io/docs/bidding/new-customers/shopware-openai)<br>`set-up-shopware-microsoft-ads-new-customer-bidding` (https://www.productmetrics.io/docs/bidding/new-customers/shopware-microsoft-ads) |
+| Cloudflare | `set-up-cloudflare-google-ads-new-customer-bidding` (https://www.productmetrics.io/docs/bidding/new-customers/cloudflare-google-ads)<br>`set-up-cloudflare-meta-new-customer-bidding` (https://www.productmetrics.io/docs/bidding/new-customers/cloudflare-meta)<br>`set-up-cloudflare-chatgpt-ads-new-customer-bidding` (https://www.productmetrics.io/docs/bidding/new-customers/cloudflare-openai)<br>`set-up-cloudflare-microsoft-ads-new-customer-bidding` (https://www.productmetrics.io/docs/bidding/new-customers/cloudflare-microsoft-ads) |
 
 ## References
 

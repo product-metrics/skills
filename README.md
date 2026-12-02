@@ -52,14 +52,14 @@ Choose a skill by store platform, ad channel and task (`set-up-<store>-<channel>
 
 ## Skills by store platform
 
-All 134 skills are in the `product-metrics` plugin. Names follow `set-up-<platform>-<channel>-<task>`. Start with server-side tracking, add customer data for matching, then pick a bidding goal.
+All 170 skills are in the `product-metrics` plugin. Names follow `set-up-<platform>-<channel>-<task>`. Start with server-side tracking, add customer data for matching, then pick a bidding goal.
 
 ### Shopify
 
 | Skill | What it sets up |
 | --- | --- |
 | [`set-up-shopify-google-ads-conversion-tracking`](plugins/product-metrics/skills/set-up-shopify-google-ads-conversion-tracking/SKILL.md) | Server-side Google Ads conversion tracking for Shopify |
-| [`set-up-shopify-meta-conversions-api`](plugins/product-metrics/skills/set-up-shopify-meta-conversions-api/SKILL.md) | Meta Conversions API (CAPI) for Shopify |
+| [`set-up-shopify-meta-conversions-api`](plugins/product-metrics/skills/set-up-shopify-meta-conversions-api/SKILL.md) | Meta (Facebook) Conversions API (CAPI) for Shopify |
 | [`set-up-shopify-chatgpt-ads-conversions-api`](plugins/product-metrics/skills/set-up-shopify-chatgpt-ads-conversions-api/SKILL.md) | ChatGPT Ads conversion tracking for Shopify through the OpenAI Conversions API |
 | [`set-up-shopify-microsoft-ads-conversions-api`](plugins/product-metrics/skills/set-up-shopify-microsoft-ads-conversions-api/SKILL.md) | Microsoft Ads (Bing Ads) conversion tracking for Shopify through the UET Conversions API |
 | [`set-up-shopify-google-ads-enhanced-conversions`](plugins/product-metrics/skills/set-up-shopify-google-ads-enhanced-conversions/SKILL.md) | Google Ads Enhanced Conversions for Shopify |
@@ -70,21 +70,27 @@ All 134 skills are in the `product-metrics` plugin. Names follow `set-up-<platfo
 | [`set-up-shopify-microsoft-ads-customer-match`](plugins/product-metrics/skills/set-up-shopify-microsoft-ads-customer-match/SKILL.md) | Microsoft Ads customer lists (Customer Match) for Shopify |
 | [`set-up-shopify-google-ads-new-customer-bidding`](plugins/product-metrics/skills/set-up-shopify-google-ads-new-customer-bidding/SKILL.md) | New customer bidding (new customer acquisition) for Shopify in Google Ads |
 | [`set-up-shopify-meta-new-customer-bidding`](plugins/product-metrics/skills/set-up-shopify-meta-new-customer-bidding/SKILL.md) | New customer bidding (new customer acquisition) for Shopify in Meta |
+| [`set-up-shopify-chatgpt-ads-new-customer-bidding`](plugins/product-metrics/skills/set-up-shopify-chatgpt-ads-new-customer-bidding/SKILL.md) | New customer bidding (new customer acquisition) for Shopify in ChatGPT Ads |
+| [`set-up-shopify-microsoft-ads-new-customer-bidding`](plugins/product-metrics/skills/set-up-shopify-microsoft-ads-new-customer-bidding/SKILL.md) | New customer bidding (new customer acquisition) for Shopify in Microsoft Ads |
 | [`set-up-shopify-google-ads-returning-customer-bidding`](plugins/product-metrics/skills/set-up-shopify-google-ads-returning-customer-bidding/SKILL.md) | Returning customer bidding for Shopify in Google Ads |
 | [`set-up-shopify-meta-returning-customer-bidding`](plugins/product-metrics/skills/set-up-shopify-meta-returning-customer-bidding/SKILL.md) | Returning customer bidding for Shopify in Meta |
+| [`set-up-shopify-chatgpt-ads-returning-customer-bidding`](plugins/product-metrics/skills/set-up-shopify-chatgpt-ads-returning-customer-bidding/SKILL.md) | Returning customer bidding for Shopify in ChatGPT Ads |
+| [`set-up-shopify-microsoft-ads-returning-customer-bidding`](plugins/product-metrics/skills/set-up-shopify-microsoft-ads-returning-customer-bidding/SKILL.md) | Returning customer bidding for Shopify in Microsoft Ads |
 | [`set-up-shopify-google-ads-poas-bidding`](plugins/product-metrics/skills/set-up-shopify-google-ads-poas-bidding/SKILL.md) | POAS (profit on ad spend) bidding for Shopify in Google Ads |
 | [`set-up-shopify-meta-poas-bidding`](plugins/product-metrics/skills/set-up-shopify-meta-poas-bidding/SKILL.md) | POAS (profit on ad spend) bidding for Shopify in Meta |
 | [`set-up-shopify-chatgpt-ads-poas-bidding`](plugins/product-metrics/skills/set-up-shopify-chatgpt-ads-poas-bidding/SKILL.md) | POAS (profit on ad spend) bidding for Shopify in ChatGPT Ads |
+| [`set-up-shopify-microsoft-ads-poas-bidding`](plugins/product-metrics/skills/set-up-shopify-microsoft-ads-poas-bidding/SKILL.md) | POAS (profit on ad spend) bidding for Shopify in Microsoft Ads |
 | [`set-up-shopify-google-ads-ltv-bidding`](plugins/product-metrics/skills/set-up-shopify-google-ads-ltv-bidding/SKILL.md) | LTV (customer lifetime value) bidding for Shopify in Google Ads |
 | [`set-up-shopify-meta-ltv-bidding`](plugins/product-metrics/skills/set-up-shopify-meta-ltv-bidding/SKILL.md) | LTV (customer lifetime value) bidding for Shopify in Meta |
 | [`set-up-shopify-chatgpt-ads-ltv-bidding`](plugins/product-metrics/skills/set-up-shopify-chatgpt-ads-ltv-bidding/SKILL.md) | LTV (customer lifetime value) bidding for Shopify in ChatGPT Ads |
+| [`set-up-shopify-microsoft-ads-ltv-bidding`](plugins/product-metrics/skills/set-up-shopify-microsoft-ads-ltv-bidding/SKILL.md) | LTV (customer lifetime value) bidding for Shopify in Microsoft Ads |
 
 ### WooCommerce
 
 | Skill | What it sets up |
 | --- | --- |
 | [`set-up-woocommerce-google-ads-conversion-tracking`](plugins/product-metrics/skills/set-up-woocommerce-google-ads-conversion-tracking/SKILL.md) | Server-side Google Ads conversion tracking for WooCommerce (WordPress) |
-| [`set-up-woocommerce-meta-conversions-api`](plugins/product-metrics/skills/set-up-woocommerce-meta-conversions-api/SKILL.md) | Meta Conversions API (CAPI) for WooCommerce (WordPress) |
+| [`set-up-woocommerce-meta-conversions-api`](plugins/product-metrics/skills/set-up-woocommerce-meta-conversions-api/SKILL.md) | Meta (Facebook) Conversions API (CAPI) for WooCommerce (WordPress) |
 | [`set-up-woocommerce-chatgpt-ads-conversions-api`](plugins/product-metrics/skills/set-up-woocommerce-chatgpt-ads-conversions-api/SKILL.md) | ChatGPT Ads conversion tracking for WooCommerce (WordPress) through the OpenAI Conversions API |
 | [`set-up-woocommerce-microsoft-ads-conversions-api`](plugins/product-metrics/skills/set-up-woocommerce-microsoft-ads-conversions-api/SKILL.md) | Microsoft Ads (Bing Ads) conversion tracking for WooCommerce (WordPress) through the UET Conversions API |
 | [`set-up-woocommerce-google-ads-enhanced-conversions`](plugins/product-metrics/skills/set-up-woocommerce-google-ads-enhanced-conversions/SKILL.md) | Google Ads Enhanced Conversions for WooCommerce (WordPress) |
@@ -95,21 +101,27 @@ All 134 skills are in the `product-metrics` plugin. Names follow `set-up-<platfo
 | [`set-up-woocommerce-microsoft-ads-customer-match`](plugins/product-metrics/skills/set-up-woocommerce-microsoft-ads-customer-match/SKILL.md) | Microsoft Ads customer lists (Customer Match) for WooCommerce (WordPress) |
 | [`set-up-woocommerce-google-ads-new-customer-bidding`](plugins/product-metrics/skills/set-up-woocommerce-google-ads-new-customer-bidding/SKILL.md) | New customer bidding (new customer acquisition) for WooCommerce (WordPress) in Google Ads |
 | [`set-up-woocommerce-meta-new-customer-bidding`](plugins/product-metrics/skills/set-up-woocommerce-meta-new-customer-bidding/SKILL.md) | New customer bidding (new customer acquisition) for WooCommerce (WordPress) in Meta |
+| [`set-up-woocommerce-chatgpt-ads-new-customer-bidding`](plugins/product-metrics/skills/set-up-woocommerce-chatgpt-ads-new-customer-bidding/SKILL.md) | New customer bidding (new customer acquisition) for WooCommerce (WordPress) in ChatGPT Ads |
+| [`set-up-woocommerce-microsoft-ads-new-customer-bidding`](plugins/product-metrics/skills/set-up-woocommerce-microsoft-ads-new-customer-bidding/SKILL.md) | New customer bidding (new customer acquisition) for WooCommerce (WordPress) in Microsoft Ads |
 | [`set-up-woocommerce-google-ads-returning-customer-bidding`](plugins/product-metrics/skills/set-up-woocommerce-google-ads-returning-customer-bidding/SKILL.md) | Returning customer bidding for WooCommerce (WordPress) in Google Ads |
 | [`set-up-woocommerce-meta-returning-customer-bidding`](plugins/product-metrics/skills/set-up-woocommerce-meta-returning-customer-bidding/SKILL.md) | Returning customer bidding for WooCommerce (WordPress) in Meta |
+| [`set-up-woocommerce-chatgpt-ads-returning-customer-bidding`](plugins/product-metrics/skills/set-up-woocommerce-chatgpt-ads-returning-customer-bidding/SKILL.md) | Returning customer bidding for WooCommerce (WordPress) in ChatGPT Ads |
+| [`set-up-woocommerce-microsoft-ads-returning-customer-bidding`](plugins/product-metrics/skills/set-up-woocommerce-microsoft-ads-returning-customer-bidding/SKILL.md) | Returning customer bidding for WooCommerce (WordPress) in Microsoft Ads |
 | [`set-up-woocommerce-google-ads-poas-bidding`](plugins/product-metrics/skills/set-up-woocommerce-google-ads-poas-bidding/SKILL.md) | POAS (profit on ad spend) bidding for WooCommerce (WordPress) in Google Ads |
 | [`set-up-woocommerce-meta-poas-bidding`](plugins/product-metrics/skills/set-up-woocommerce-meta-poas-bidding/SKILL.md) | POAS (profit on ad spend) bidding for WooCommerce (WordPress) in Meta |
 | [`set-up-woocommerce-chatgpt-ads-poas-bidding`](plugins/product-metrics/skills/set-up-woocommerce-chatgpt-ads-poas-bidding/SKILL.md) | POAS (profit on ad spend) bidding for WooCommerce (WordPress) in ChatGPT Ads |
+| [`set-up-woocommerce-microsoft-ads-poas-bidding`](plugins/product-metrics/skills/set-up-woocommerce-microsoft-ads-poas-bidding/SKILL.md) | POAS (profit on ad spend) bidding for WooCommerce (WordPress) in Microsoft Ads |
 | [`set-up-woocommerce-google-ads-ltv-bidding`](plugins/product-metrics/skills/set-up-woocommerce-google-ads-ltv-bidding/SKILL.md) | LTV (customer lifetime value) bidding for WooCommerce (WordPress) in Google Ads |
 | [`set-up-woocommerce-meta-ltv-bidding`](plugins/product-metrics/skills/set-up-woocommerce-meta-ltv-bidding/SKILL.md) | LTV (customer lifetime value) bidding for WooCommerce (WordPress) in Meta |
 | [`set-up-woocommerce-chatgpt-ads-ltv-bidding`](plugins/product-metrics/skills/set-up-woocommerce-chatgpt-ads-ltv-bidding/SKILL.md) | LTV (customer lifetime value) bidding for WooCommerce (WordPress) in ChatGPT Ads |
+| [`set-up-woocommerce-microsoft-ads-ltv-bidding`](plugins/product-metrics/skills/set-up-woocommerce-microsoft-ads-ltv-bidding/SKILL.md) | LTV (customer lifetime value) bidding for WooCommerce (WordPress) in Microsoft Ads |
 
 ### Lightspeed
 
 | Skill | What it sets up |
 | --- | --- |
 | [`set-up-lightspeed-google-ads-conversion-tracking`](plugins/product-metrics/skills/set-up-lightspeed-google-ads-conversion-tracking/SKILL.md) | Server-side Google Ads conversion tracking for Lightspeed |
-| [`set-up-lightspeed-meta-conversions-api`](plugins/product-metrics/skills/set-up-lightspeed-meta-conversions-api/SKILL.md) | Meta Conversions API (CAPI) for Lightspeed |
+| [`set-up-lightspeed-meta-conversions-api`](plugins/product-metrics/skills/set-up-lightspeed-meta-conversions-api/SKILL.md) | Meta (Facebook) Conversions API (CAPI) for Lightspeed |
 | [`set-up-lightspeed-chatgpt-ads-conversions-api`](plugins/product-metrics/skills/set-up-lightspeed-chatgpt-ads-conversions-api/SKILL.md) | ChatGPT Ads conversion tracking for Lightspeed through the OpenAI Conversions API |
 | [`set-up-lightspeed-microsoft-ads-conversions-api`](plugins/product-metrics/skills/set-up-lightspeed-microsoft-ads-conversions-api/SKILL.md) | Microsoft Ads (Bing Ads) conversion tracking for Lightspeed through the UET Conversions API |
 | [`set-up-lightspeed-google-ads-enhanced-conversions`](plugins/product-metrics/skills/set-up-lightspeed-google-ads-enhanced-conversions/SKILL.md) | Google Ads Enhanced Conversions for Lightspeed |
@@ -120,21 +132,27 @@ All 134 skills are in the `product-metrics` plugin. Names follow `set-up-<platfo
 | [`set-up-lightspeed-microsoft-ads-customer-match`](plugins/product-metrics/skills/set-up-lightspeed-microsoft-ads-customer-match/SKILL.md) | Microsoft Ads customer lists (Customer Match) for Lightspeed |
 | [`set-up-lightspeed-google-ads-new-customer-bidding`](plugins/product-metrics/skills/set-up-lightspeed-google-ads-new-customer-bidding/SKILL.md) | New customer bidding (new customer acquisition) for Lightspeed in Google Ads |
 | [`set-up-lightspeed-meta-new-customer-bidding`](plugins/product-metrics/skills/set-up-lightspeed-meta-new-customer-bidding/SKILL.md) | New customer bidding (new customer acquisition) for Lightspeed in Meta |
+| [`set-up-lightspeed-chatgpt-ads-new-customer-bidding`](plugins/product-metrics/skills/set-up-lightspeed-chatgpt-ads-new-customer-bidding/SKILL.md) | New customer bidding (new customer acquisition) for Lightspeed in ChatGPT Ads |
+| [`set-up-lightspeed-microsoft-ads-new-customer-bidding`](plugins/product-metrics/skills/set-up-lightspeed-microsoft-ads-new-customer-bidding/SKILL.md) | New customer bidding (new customer acquisition) for Lightspeed in Microsoft Ads |
 | [`set-up-lightspeed-google-ads-returning-customer-bidding`](plugins/product-metrics/skills/set-up-lightspeed-google-ads-returning-customer-bidding/SKILL.md) | Returning customer bidding for Lightspeed in Google Ads |
 | [`set-up-lightspeed-meta-returning-customer-bidding`](plugins/product-metrics/skills/set-up-lightspeed-meta-returning-customer-bidding/SKILL.md) | Returning customer bidding for Lightspeed in Meta |
+| [`set-up-lightspeed-chatgpt-ads-returning-customer-bidding`](plugins/product-metrics/skills/set-up-lightspeed-chatgpt-ads-returning-customer-bidding/SKILL.md) | Returning customer bidding for Lightspeed in ChatGPT Ads |
+| [`set-up-lightspeed-microsoft-ads-returning-customer-bidding`](plugins/product-metrics/skills/set-up-lightspeed-microsoft-ads-returning-customer-bidding/SKILL.md) | Returning customer bidding for Lightspeed in Microsoft Ads |
 | [`set-up-lightspeed-google-ads-poas-bidding`](plugins/product-metrics/skills/set-up-lightspeed-google-ads-poas-bidding/SKILL.md) | POAS (profit on ad spend) bidding for Lightspeed in Google Ads |
 | [`set-up-lightspeed-meta-poas-bidding`](plugins/product-metrics/skills/set-up-lightspeed-meta-poas-bidding/SKILL.md) | POAS (profit on ad spend) bidding for Lightspeed in Meta |
 | [`set-up-lightspeed-chatgpt-ads-poas-bidding`](plugins/product-metrics/skills/set-up-lightspeed-chatgpt-ads-poas-bidding/SKILL.md) | POAS (profit on ad spend) bidding for Lightspeed in ChatGPT Ads |
+| [`set-up-lightspeed-microsoft-ads-poas-bidding`](plugins/product-metrics/skills/set-up-lightspeed-microsoft-ads-poas-bidding/SKILL.md) | POAS (profit on ad spend) bidding for Lightspeed in Microsoft Ads |
 | [`set-up-lightspeed-google-ads-ltv-bidding`](plugins/product-metrics/skills/set-up-lightspeed-google-ads-ltv-bidding/SKILL.md) | LTV (customer lifetime value) bidding for Lightspeed in Google Ads |
 | [`set-up-lightspeed-meta-ltv-bidding`](plugins/product-metrics/skills/set-up-lightspeed-meta-ltv-bidding/SKILL.md) | LTV (customer lifetime value) bidding for Lightspeed in Meta |
 | [`set-up-lightspeed-chatgpt-ads-ltv-bidding`](plugins/product-metrics/skills/set-up-lightspeed-chatgpt-ads-ltv-bidding/SKILL.md) | LTV (customer lifetime value) bidding for Lightspeed in ChatGPT Ads |
+| [`set-up-lightspeed-microsoft-ads-ltv-bidding`](plugins/product-metrics/skills/set-up-lightspeed-microsoft-ads-ltv-bidding/SKILL.md) | LTV (customer lifetime value) bidding for Lightspeed in Microsoft Ads |
 
 ### Magento
 
 | Skill | What it sets up |
 | --- | --- |
 | [`set-up-magento-google-ads-conversion-tracking`](plugins/product-metrics/skills/set-up-magento-google-ads-conversion-tracking/SKILL.md) | Server-side Google Ads conversion tracking for Magento (Adobe Commerce) |
-| [`set-up-magento-meta-conversions-api`](plugins/product-metrics/skills/set-up-magento-meta-conversions-api/SKILL.md) | Meta Conversions API (CAPI) for Magento (Adobe Commerce) |
+| [`set-up-magento-meta-conversions-api`](plugins/product-metrics/skills/set-up-magento-meta-conversions-api/SKILL.md) | Meta (Facebook) Conversions API (CAPI) for Magento (Adobe Commerce) |
 | [`set-up-magento-chatgpt-ads-conversions-api`](plugins/product-metrics/skills/set-up-magento-chatgpt-ads-conversions-api/SKILL.md) | ChatGPT Ads conversion tracking for Magento (Adobe Commerce) through the OpenAI Conversions API |
 | [`set-up-magento-microsoft-ads-conversions-api`](plugins/product-metrics/skills/set-up-magento-microsoft-ads-conversions-api/SKILL.md) | Microsoft Ads (Bing Ads) conversion tracking for Magento (Adobe Commerce) through the UET Conversions API |
 | [`set-up-magento-google-ads-enhanced-conversions`](plugins/product-metrics/skills/set-up-magento-google-ads-enhanced-conversions/SKILL.md) | Google Ads Enhanced Conversions for Magento (Adobe Commerce) |
@@ -145,21 +163,27 @@ All 134 skills are in the `product-metrics` plugin. Names follow `set-up-<platfo
 | [`set-up-magento-microsoft-ads-customer-match`](plugins/product-metrics/skills/set-up-magento-microsoft-ads-customer-match/SKILL.md) | Microsoft Ads customer lists (Customer Match) for Magento (Adobe Commerce) |
 | [`set-up-magento-google-ads-new-customer-bidding`](plugins/product-metrics/skills/set-up-magento-google-ads-new-customer-bidding/SKILL.md) | New customer bidding (new customer acquisition) for Magento (Adobe Commerce) in Google Ads |
 | [`set-up-magento-meta-new-customer-bidding`](plugins/product-metrics/skills/set-up-magento-meta-new-customer-bidding/SKILL.md) | New customer bidding (new customer acquisition) for Magento (Adobe Commerce) in Meta |
+| [`set-up-magento-chatgpt-ads-new-customer-bidding`](plugins/product-metrics/skills/set-up-magento-chatgpt-ads-new-customer-bidding/SKILL.md) | New customer bidding (new customer acquisition) for Magento (Adobe Commerce) in ChatGPT Ads |
+| [`set-up-magento-microsoft-ads-new-customer-bidding`](plugins/product-metrics/skills/set-up-magento-microsoft-ads-new-customer-bidding/SKILL.md) | New customer bidding (new customer acquisition) for Magento (Adobe Commerce) in Microsoft Ads |
 | [`set-up-magento-google-ads-returning-customer-bidding`](plugins/product-metrics/skills/set-up-magento-google-ads-returning-customer-bidding/SKILL.md) | Returning customer bidding for Magento (Adobe Commerce) in Google Ads |
 | [`set-up-magento-meta-returning-customer-bidding`](plugins/product-metrics/skills/set-up-magento-meta-returning-customer-bidding/SKILL.md) | Returning customer bidding for Magento (Adobe Commerce) in Meta |
+| [`set-up-magento-chatgpt-ads-returning-customer-bidding`](plugins/product-metrics/skills/set-up-magento-chatgpt-ads-returning-customer-bidding/SKILL.md) | Returning customer bidding for Magento (Adobe Commerce) in ChatGPT Ads |
+| [`set-up-magento-microsoft-ads-returning-customer-bidding`](plugins/product-metrics/skills/set-up-magento-microsoft-ads-returning-customer-bidding/SKILL.md) | Returning customer bidding for Magento (Adobe Commerce) in Microsoft Ads |
 | [`set-up-magento-google-ads-poas-bidding`](plugins/product-metrics/skills/set-up-magento-google-ads-poas-bidding/SKILL.md) | POAS (profit on ad spend) bidding for Magento (Adobe Commerce) in Google Ads |
 | [`set-up-magento-meta-poas-bidding`](plugins/product-metrics/skills/set-up-magento-meta-poas-bidding/SKILL.md) | POAS (profit on ad spend) bidding for Magento (Adobe Commerce) in Meta |
 | [`set-up-magento-chatgpt-ads-poas-bidding`](plugins/product-metrics/skills/set-up-magento-chatgpt-ads-poas-bidding/SKILL.md) | POAS (profit on ad spend) bidding for Magento (Adobe Commerce) in ChatGPT Ads |
+| [`set-up-magento-microsoft-ads-poas-bidding`](plugins/product-metrics/skills/set-up-magento-microsoft-ads-poas-bidding/SKILL.md) | POAS (profit on ad spend) bidding for Magento (Adobe Commerce) in Microsoft Ads |
 | [`set-up-magento-google-ads-ltv-bidding`](plugins/product-metrics/skills/set-up-magento-google-ads-ltv-bidding/SKILL.md) | LTV (customer lifetime value) bidding for Magento (Adobe Commerce) in Google Ads |
 | [`set-up-magento-meta-ltv-bidding`](plugins/product-metrics/skills/set-up-magento-meta-ltv-bidding/SKILL.md) | LTV (customer lifetime value) bidding for Magento (Adobe Commerce) in Meta |
 | [`set-up-magento-chatgpt-ads-ltv-bidding`](plugins/product-metrics/skills/set-up-magento-chatgpt-ads-ltv-bidding/SKILL.md) | LTV (customer lifetime value) bidding for Magento (Adobe Commerce) in ChatGPT Ads |
+| [`set-up-magento-microsoft-ads-ltv-bidding`](plugins/product-metrics/skills/set-up-magento-microsoft-ads-ltv-bidding/SKILL.md) | LTV (customer lifetime value) bidding for Magento (Adobe Commerce) in Microsoft Ads |
 
 ### Shopware
 
 | Skill | What it sets up |
 | --- | --- |
 | [`set-up-shopware-google-ads-conversion-tracking`](plugins/product-metrics/skills/set-up-shopware-google-ads-conversion-tracking/SKILL.md) | Server-side Google Ads conversion tracking for Shopware |
-| [`set-up-shopware-meta-conversions-api`](plugins/product-metrics/skills/set-up-shopware-meta-conversions-api/SKILL.md) | Meta Conversions API (CAPI) for Shopware |
+| [`set-up-shopware-meta-conversions-api`](plugins/product-metrics/skills/set-up-shopware-meta-conversions-api/SKILL.md) | Meta (Facebook) Conversions API (CAPI) for Shopware |
 | [`set-up-shopware-chatgpt-ads-conversions-api`](plugins/product-metrics/skills/set-up-shopware-chatgpt-ads-conversions-api/SKILL.md) | ChatGPT Ads conversion tracking for Shopware through the OpenAI Conversions API |
 | [`set-up-shopware-microsoft-ads-conversions-api`](plugins/product-metrics/skills/set-up-shopware-microsoft-ads-conversions-api/SKILL.md) | Microsoft Ads (Bing Ads) conversion tracking for Shopware through the UET Conversions API |
 | [`set-up-shopware-google-ads-enhanced-conversions`](plugins/product-metrics/skills/set-up-shopware-google-ads-enhanced-conversions/SKILL.md) | Google Ads Enhanced Conversions for Shopware |
@@ -170,21 +194,27 @@ All 134 skills are in the `product-metrics` plugin. Names follow `set-up-<platfo
 | [`set-up-shopware-microsoft-ads-customer-match`](plugins/product-metrics/skills/set-up-shopware-microsoft-ads-customer-match/SKILL.md) | Microsoft Ads customer lists (Customer Match) for Shopware |
 | [`set-up-shopware-google-ads-new-customer-bidding`](plugins/product-metrics/skills/set-up-shopware-google-ads-new-customer-bidding/SKILL.md) | New customer bidding (new customer acquisition) for Shopware in Google Ads |
 | [`set-up-shopware-meta-new-customer-bidding`](plugins/product-metrics/skills/set-up-shopware-meta-new-customer-bidding/SKILL.md) | New customer bidding (new customer acquisition) for Shopware in Meta |
+| [`set-up-shopware-chatgpt-ads-new-customer-bidding`](plugins/product-metrics/skills/set-up-shopware-chatgpt-ads-new-customer-bidding/SKILL.md) | New customer bidding (new customer acquisition) for Shopware in ChatGPT Ads |
+| [`set-up-shopware-microsoft-ads-new-customer-bidding`](plugins/product-metrics/skills/set-up-shopware-microsoft-ads-new-customer-bidding/SKILL.md) | New customer bidding (new customer acquisition) for Shopware in Microsoft Ads |
 | [`set-up-shopware-google-ads-returning-customer-bidding`](plugins/product-metrics/skills/set-up-shopware-google-ads-returning-customer-bidding/SKILL.md) | Returning customer bidding for Shopware in Google Ads |
 | [`set-up-shopware-meta-returning-customer-bidding`](plugins/product-metrics/skills/set-up-shopware-meta-returning-customer-bidding/SKILL.md) | Returning customer bidding for Shopware in Meta |
+| [`set-up-shopware-chatgpt-ads-returning-customer-bidding`](plugins/product-metrics/skills/set-up-shopware-chatgpt-ads-returning-customer-bidding/SKILL.md) | Returning customer bidding for Shopware in ChatGPT Ads |
+| [`set-up-shopware-microsoft-ads-returning-customer-bidding`](plugins/product-metrics/skills/set-up-shopware-microsoft-ads-returning-customer-bidding/SKILL.md) | Returning customer bidding for Shopware in Microsoft Ads |
 | [`set-up-shopware-google-ads-poas-bidding`](plugins/product-metrics/skills/set-up-shopware-google-ads-poas-bidding/SKILL.md) | POAS (profit on ad spend) bidding for Shopware in Google Ads |
 | [`set-up-shopware-meta-poas-bidding`](plugins/product-metrics/skills/set-up-shopware-meta-poas-bidding/SKILL.md) | POAS (profit on ad spend) bidding for Shopware in Meta |
 | [`set-up-shopware-chatgpt-ads-poas-bidding`](plugins/product-metrics/skills/set-up-shopware-chatgpt-ads-poas-bidding/SKILL.md) | POAS (profit on ad spend) bidding for Shopware in ChatGPT Ads |
+| [`set-up-shopware-microsoft-ads-poas-bidding`](plugins/product-metrics/skills/set-up-shopware-microsoft-ads-poas-bidding/SKILL.md) | POAS (profit on ad spend) bidding for Shopware in Microsoft Ads |
 | [`set-up-shopware-google-ads-ltv-bidding`](plugins/product-metrics/skills/set-up-shopware-google-ads-ltv-bidding/SKILL.md) | LTV (customer lifetime value) bidding for Shopware in Google Ads |
 | [`set-up-shopware-meta-ltv-bidding`](plugins/product-metrics/skills/set-up-shopware-meta-ltv-bidding/SKILL.md) | LTV (customer lifetime value) bidding for Shopware in Meta |
 | [`set-up-shopware-chatgpt-ads-ltv-bidding`](plugins/product-metrics/skills/set-up-shopware-chatgpt-ads-ltv-bidding/SKILL.md) | LTV (customer lifetime value) bidding for Shopware in ChatGPT Ads |
+| [`set-up-shopware-microsoft-ads-ltv-bidding`](plugins/product-metrics/skills/set-up-shopware-microsoft-ads-ltv-bidding/SKILL.md) | LTV (customer lifetime value) bidding for Shopware in Microsoft Ads |
 
 ### Any website (Cloudflare)
 
 | Skill | What it sets up |
 | --- | --- |
 | [`set-up-cloudflare-google-ads-conversion-tracking`](plugins/product-metrics/skills/set-up-cloudflare-google-ads-conversion-tracking/SKILL.md) | Server-side Google Ads conversion tracking for any website on Cloudflare (Cloudflare Tracking, no store plugin) |
-| [`set-up-cloudflare-meta-conversions-api`](plugins/product-metrics/skills/set-up-cloudflare-meta-conversions-api/SKILL.md) | Meta Conversions API (CAPI) for any website on Cloudflare (Cloudflare Tracking, no store plugin) |
+| [`set-up-cloudflare-meta-conversions-api`](plugins/product-metrics/skills/set-up-cloudflare-meta-conversions-api/SKILL.md) | Meta (Facebook) Conversions API (CAPI) for any website on Cloudflare (Cloudflare Tracking, no store plugin) |
 | [`set-up-cloudflare-chatgpt-ads-conversions-api`](plugins/product-metrics/skills/set-up-cloudflare-chatgpt-ads-conversions-api/SKILL.md) | ChatGPT Ads conversion tracking for any website on Cloudflare (Cloudflare Tracking, no store plugin) through the OpenAI Conversions API |
 | [`set-up-cloudflare-microsoft-ads-conversions-api`](plugins/product-metrics/skills/set-up-cloudflare-microsoft-ads-conversions-api/SKILL.md) | Microsoft Ads (Bing Ads) conversion tracking for any website on Cloudflare (Cloudflare Tracking, no store plugin) through the UET Conversions API |
 | [`set-up-cloudflare-google-ads-enhanced-conversions`](plugins/product-metrics/skills/set-up-cloudflare-google-ads-enhanced-conversions/SKILL.md) | Google Ads Enhanced Conversions for any website on Cloudflare (Cloudflare Tracking, no store plugin) |
@@ -195,14 +225,20 @@ All 134 skills are in the `product-metrics` plugin. Names follow `set-up-<platfo
 | [`set-up-cloudflare-microsoft-ads-customer-match`](plugins/product-metrics/skills/set-up-cloudflare-microsoft-ads-customer-match/SKILL.md) | Microsoft Ads customer lists (Customer Match) for any website on Cloudflare (Cloudflare Tracking, no store plugin) |
 | [`set-up-cloudflare-google-ads-new-customer-bidding`](plugins/product-metrics/skills/set-up-cloudflare-google-ads-new-customer-bidding/SKILL.md) | New customer bidding (new customer acquisition) for any website on Cloudflare (Cloudflare Tracking, no store plugin) in Google Ads |
 | [`set-up-cloudflare-meta-new-customer-bidding`](plugins/product-metrics/skills/set-up-cloudflare-meta-new-customer-bidding/SKILL.md) | New customer bidding (new customer acquisition) for any website on Cloudflare (Cloudflare Tracking, no store plugin) in Meta |
+| [`set-up-cloudflare-chatgpt-ads-new-customer-bidding`](plugins/product-metrics/skills/set-up-cloudflare-chatgpt-ads-new-customer-bidding/SKILL.md) | New customer bidding (new customer acquisition) for any website on Cloudflare (Cloudflare Tracking, no store plugin) in ChatGPT Ads |
+| [`set-up-cloudflare-microsoft-ads-new-customer-bidding`](plugins/product-metrics/skills/set-up-cloudflare-microsoft-ads-new-customer-bidding/SKILL.md) | New customer bidding (new customer acquisition) for any website on Cloudflare (Cloudflare Tracking, no store plugin) in Microsoft Ads |
 | [`set-up-cloudflare-google-ads-returning-customer-bidding`](plugins/product-metrics/skills/set-up-cloudflare-google-ads-returning-customer-bidding/SKILL.md) | Returning customer bidding for any website on Cloudflare (Cloudflare Tracking, no store plugin) in Google Ads |
 | [`set-up-cloudflare-meta-returning-customer-bidding`](plugins/product-metrics/skills/set-up-cloudflare-meta-returning-customer-bidding/SKILL.md) | Returning customer bidding for any website on Cloudflare (Cloudflare Tracking, no store plugin) in Meta |
+| [`set-up-cloudflare-chatgpt-ads-returning-customer-bidding`](plugins/product-metrics/skills/set-up-cloudflare-chatgpt-ads-returning-customer-bidding/SKILL.md) | Returning customer bidding for any website on Cloudflare (Cloudflare Tracking, no store plugin) in ChatGPT Ads |
+| [`set-up-cloudflare-microsoft-ads-returning-customer-bidding`](plugins/product-metrics/skills/set-up-cloudflare-microsoft-ads-returning-customer-bidding/SKILL.md) | Returning customer bidding for any website on Cloudflare (Cloudflare Tracking, no store plugin) in Microsoft Ads |
 | [`set-up-cloudflare-google-ads-poas-bidding`](plugins/product-metrics/skills/set-up-cloudflare-google-ads-poas-bidding/SKILL.md) | POAS (profit on ad spend) bidding for any website on Cloudflare (Cloudflare Tracking, no store plugin) in Google Ads |
 | [`set-up-cloudflare-meta-poas-bidding`](plugins/product-metrics/skills/set-up-cloudflare-meta-poas-bidding/SKILL.md) | POAS (profit on ad spend) bidding for any website on Cloudflare (Cloudflare Tracking, no store plugin) in Meta |
 | [`set-up-cloudflare-chatgpt-ads-poas-bidding`](plugins/product-metrics/skills/set-up-cloudflare-chatgpt-ads-poas-bidding/SKILL.md) | POAS (profit on ad spend) bidding for any website on Cloudflare (Cloudflare Tracking, no store plugin) in ChatGPT Ads |
+| [`set-up-cloudflare-microsoft-ads-poas-bidding`](plugins/product-metrics/skills/set-up-cloudflare-microsoft-ads-poas-bidding/SKILL.md) | POAS (profit on ad spend) bidding for any website on Cloudflare (Cloudflare Tracking, no store plugin) in Microsoft Ads |
 | [`set-up-cloudflare-google-ads-ltv-bidding`](plugins/product-metrics/skills/set-up-cloudflare-google-ads-ltv-bidding/SKILL.md) | LTV (customer lifetime value) bidding for any website on Cloudflare (Cloudflare Tracking, no store plugin) in Google Ads |
 | [`set-up-cloudflare-meta-ltv-bidding`](plugins/product-metrics/skills/set-up-cloudflare-meta-ltv-bidding/SKILL.md) | LTV (customer lifetime value) bidding for any website on Cloudflare (Cloudflare Tracking, no store plugin) in Meta |
 | [`set-up-cloudflare-chatgpt-ads-ltv-bidding`](plugins/product-metrics/skills/set-up-cloudflare-chatgpt-ads-ltv-bidding/SKILL.md) | LTV (customer lifetime value) bidding for any website on Cloudflare (Cloudflare Tracking, no store plugin) in ChatGPT Ads |
+| [`set-up-cloudflare-microsoft-ads-ltv-bidding`](plugins/product-metrics/skills/set-up-cloudflare-microsoft-ads-ltv-bidding/SKILL.md) | LTV (customer lifetime value) bidding for any website on Cloudflare (Cloudflare Tracking, no store plugin) in Microsoft Ads |
 
 ## Skills by task, on any store
 
@@ -211,12 +247,12 @@ Start with `product-metrics` if you are not sure which skill fits: it routes to 
 | Skill | What it does |
 | --- | --- |
 | [`analyse-google-ads`](plugins/product-metrics/skills/analyse-google-ads/SKILL.md) | Analyse a store's Google Ads performance through the Product Metrics MCP server |
-| [`bid-on-ltv`](plugins/product-metrics/skills/bid-on-ltv/SKILL.md) | Set up LTV bidding: send each customer's lifetime revenue and profit to Google Ads, Meta and ChatGPT Ads with every paid order, and bid on customer lifetime value instead of the first order |
-| [`bid-on-new-customers`](plugins/product-metrics/skills/bid-on-new-customers/SKILL.md) | Set up new customer bidding (new customer acquisition) in Google Ads, Meta and ChatGPT Ads: send each customer's first paid order as a separate new customer conversion and bid on it, so campaigns win new buyers instead of people who would buy anyway |
-| [`bid-on-profit`](plugins/product-metrics/skills/bid-on-profit/SKILL.md) | Set up and check POAS (profit on ad spend) or ROAS bidding with Product Metrics in Google Ads and Meta: confirm the profit conversion actions exist, additional costs are active, the right action is primary, and the target ROAS fits the value sent |
-| [`bid-on-returning-customers`](plugins/product-metrics/skills/bid-on-returning-customers/SKILL.md) | Set up returning customer bidding in Google Ads, Meta and ChatGPT Ads: send every paid repeat order as a separate returning customer conversion and bid on repeat buyers' revenue or profit, for retention and win-back campaigns |
+| [`bid-on-ltv`](plugins/product-metrics/skills/bid-on-ltv/SKILL.md) | Set up LTV bidding: send each customer's lifetime revenue and profit to Google Ads, Meta, ChatGPT Ads and Microsoft Ads with every paid order, and bid on customer lifetime value instead of the first order |
+| [`bid-on-new-customers`](plugins/product-metrics/skills/bid-on-new-customers/SKILL.md) | Set up new customer bidding (new customer acquisition) in Google Ads, Meta, ChatGPT Ads and Microsoft Ads: send each customer's first paid order as a separate new customer conversion and bid on it, so campaigns win new buyers instead of people who would buy anyway |
+| [`bid-on-profit`](plugins/product-metrics/skills/bid-on-profit/SKILL.md) | Set up and check POAS (profit on ad spend) or ROAS bidding with Product Metrics in Google Ads, Meta, ChatGPT Ads and Microsoft Ads: confirm the profit conversion actions exist, additional costs are active, the right action is primary, and the target ROAS fits the value sent |
+| [`bid-on-returning-customers`](plugins/product-metrics/skills/bid-on-returning-customers/SKILL.md) | Set up returning customer bidding in Google Ads, Meta, ChatGPT Ads and Microsoft Ads: send every paid repeat order as a separate returning customer conversion and bid on repeat buyers' revenue or profit, for retention and win-back campaigns |
 | [`check-campaign-structure`](plugins/product-metrics/skills/check-campaign-structure/SKILL.md) | Check whether Google Shopping and Performance Max campaigns are built on the Product Metrics product segments, and read the results of the campaign plan |
-| [`check-product-segments`](plugins/product-metrics/skills/check-product-segments/SKILL.md) | Product Metrics is a profit optimisation platform for ecommerce advertising: one app for server-side tracking, profit bidding, product segmentation and campaign planning across Google Ads, Meta and ChatGPT Ads |
+| [`check-product-segments`](plugins/product-metrics/skills/check-product-segments/SKILL.md) | Product Metrics is a profit optimisation platform for ecommerce advertising: one app for server-side tracking, profit bidding, product segmentation and campaign planning across Google Ads, Meta, ChatGPT Ads and Microsoft Ads |
 | [`check-stock-and-returns`](plugins/product-metrics/skills/check-stock-and-returns/SKILL.md) | Check stock and product returns against advertising with Product Metrics: products advertised while out of stock or about to run out, reorder dates and suggested quantities, slow movers with too much stock, Stars that will run out, and return rates per category |
 | [`check-tracking`](plugins/product-metrics/skills/check-tracking/SKILL.md) | Check that Product Metrics conversion tracking works for a store, with the productmetrics CLI or the Product Metrics MCP server: store connection active, store linked to the property, Google Ads conversion actions present, Enhanced Conversions accepted, Meta Conversions API destination connected, and the latest purchase received |
 | [`connect-google-ads`](plugins/product-metrics/skills/connect-google-ads/SKILL.md) | Connect a Google Ads account and its Merchant Center to Product Metrics with the productmetrics CLI or the Product Metrics MCP server (search and execute tools) |

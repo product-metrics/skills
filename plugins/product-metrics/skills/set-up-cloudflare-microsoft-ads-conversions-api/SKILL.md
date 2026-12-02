@@ -64,6 +64,10 @@ The steps to connect the website and Microsoft Ads aren't in `references/`: fetc
 ## Related skills
 
 - `set-up-cloudflare-microsoft-ads-customer-match`: Customer lists for any website on Cloudflare in Microsoft Ads
+- `set-up-cloudflare-microsoft-ads-new-customer-bidding`: New customer bidding for any website on Cloudflare in Microsoft Ads
+- `set-up-cloudflare-microsoft-ads-returning-customer-bidding`: Returning customer bidding for any website on Cloudflare in Microsoft Ads
+- `set-up-cloudflare-microsoft-ads-poas-bidding`: POAS and ROAS bidding for any website on Cloudflare in Microsoft Ads
+- `set-up-cloudflare-microsoft-ads-ltv-bidding`: LTV bidding for any website on Cloudflare in Microsoft Ads
 - `set-up-cloudflare-google-ads-conversion-tracking`: Server-side tracking for any website on Cloudflare in Google Ads
 - `set-up-cloudflare-meta-conversions-api`: Server-side tracking for any website on Cloudflare in Meta
 - `set-up-cloudflare-chatgpt-ads-conversions-api`: Server-side tracking for any website on Cloudflare in ChatGPT Ads

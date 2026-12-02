@@ -63,6 +63,10 @@ The steps to connect the Lightspeed store and Microsoft Ads aren't in `reference
 ## Related skills
 
 - `set-up-lightspeed-microsoft-ads-conversions-api`: Server-side tracking for Lightspeed in Microsoft Ads
+- `set-up-lightspeed-microsoft-ads-new-customer-bidding`: New customer bidding for Lightspeed in Microsoft Ads
+- `set-up-lightspeed-microsoft-ads-returning-customer-bidding`: Returning customer bidding for Lightspeed in Microsoft Ads
+- `set-up-lightspeed-microsoft-ads-poas-bidding`: POAS and ROAS bidding for Lightspeed in Microsoft Ads
+- `set-up-lightspeed-microsoft-ads-ltv-bidding`: LTV bidding for Lightspeed in Microsoft Ads
 - `set-up-lightspeed-google-ads-customer-match`: Customer Match lists for Lightspeed in Google Ads
 - `set-up-lightspeed-meta-custom-audiences`: Custom Audiences for Lightspeed in Meta
 - `check-tracking`: check every part of tracking and find a test order

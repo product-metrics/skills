@@ -1,13 +1,14 @@
 ---
 name: set-up-magento-meta-conversions-api
 description: >-
-  Meta Conversions API (CAPI) for Magento (Adobe Commerce). Use this skill when a Magento merchant
-  wants Meta (Facebook and Instagram) ads to see more of their purchases: setting up the Conversions
-  API or a server-side pixel, or Meta reporting fewer purchases or a lower ROAS than the store. It
-  sends every paid order to the Meta pixel from the server, with revenue, profit, new and returning
-  customer and lifetime value events. It works through Product Metrics, so use it even when Product
-  Metrics is never mentioned. The Magento module is installed by a developer. Not for Advanced
-  Matching or bidding: each has its own skill, as do other store platforms and ad channels.
+  Meta (Facebook) Conversions API (CAPI) for Magento (Adobe Commerce). Use this skill when a Magento
+  merchant wants Meta (Facebook and Instagram) ads to see more of their purchases: setting up the
+  Conversions API or a server-side pixel, or Meta reporting fewer purchases or a lower ROAS than the
+  store. It sends every paid order to the Meta pixel from the server, with revenue, profit, new and
+  returning customer and lifetime value events. It works through Product Metrics, so use it even
+  when Product Metrics is never mentioned. The Product Metrics Magento module (Magento 2 or 1.9 /
+  OpenMage) is installed once by a developer. Not for Advanced Matching or bidding: each has its own
+  skill, as do other store platforms and ad channels.
 license: MIT
 metadata:
   author: Product Metrics
@@ -15,9 +16,9 @@ metadata:
   docs: https://www.productmetrics.io/docs/tracking/server-side/magento-meta
 ---
 
-# Magento server-side tracking with the Meta Conversions API
+# Magento 2 server-side tracking with the Meta (Facebook) Conversions API
 
-Send every purchase from your Magento store view to Meta from the server through the Meta Conversions API, with Advanced Matching and the script served from your own domain. Server-side sending matters because a browser pixel misses the purchases that ad blockers and browser privacy rules block, and Meta can only optimise on the purchases it sees.
+Send every purchase from your Magento 2 (Adobe Commerce) or Magento 1.9 store view to Meta from the server through the Meta (Facebook) Conversions API, with Advanced Matching and the script served from your own domain. Server-side sending matters because a browser pixel misses the purchases that ad blockers and browser privacy rules block, and Meta can only optimise on the purchases it sees.
 
 You run the Product Metrics steps through its CLI or MCP server; the person does the steps in Magento and Meta. The rules below say how to work with both.
 

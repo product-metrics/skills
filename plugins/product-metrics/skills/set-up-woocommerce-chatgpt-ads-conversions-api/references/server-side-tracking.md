@@ -70,4 +70,4 @@ Yes. POAS and LTV bidding work on ChatGPT Ads: see [POAS bidding on WooCommerce 
 
 ### Does ChatGPT Ads get new and returning customers?
 
-Not yet. ChatGPT Ads gets revenue, profit (POAS) and LTV through the OpenAI Conversions API; new and returning customer bidding runs in Google Ads and Meta.
+Yes. Product Metrics sends `pm_new_customer` and `pm_new_customer_profit` for a customer's first paid order and `pm_returning_customer` and `pm_returning_customer_profit` for every repeat order, through the OpenAI Conversions API. See [New customer bidding on WooCommerce in ChatGPT Ads](https://www.productmetrics.io/docs/bidding/new-customers/woocommerce-openai) and [Returning customer bidding on WooCommerce in ChatGPT Ads](https://www.productmetrics.io/docs/bidding/returning-customers/woocommerce-openai).

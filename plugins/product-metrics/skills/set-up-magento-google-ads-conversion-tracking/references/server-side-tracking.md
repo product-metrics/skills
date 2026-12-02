@@ -1,10 +1,10 @@
-# Magento server-side tracking for Google Ads
+# Magento 2 server-side tracking for Google Ads (Adobe Commerce)
 
 Source: https://www.productmetrics.io/docs/tracking/server-side/magento-google-ads (the same page as Markdown: https://www.productmetrics.io/docs/tracking/server-side/magento-google-ads.md)
 
 **For the agent:** all conversion actions by agents are secondary. Steps on this page that make an action primary, or select the conversion a campaign or ad set bids or optimises on, are the person's: give them the exact clicks, wait until they say it is done, then read the state back.
 
-Send every purchase from your Magento store view to Google Ads from the server, with the script served from your own domain.
+Server-side Google Ads conversion tracking for Magento 2 (Adobe Commerce) and Magento 1.9: send every purchase from your store view to Google Ads from the server, with the script served from your own domain.
 
 Each purchase is confirmed from **your Magento orders** and sent to Google Ads [from the server](https://www.productmetrics.io/docs/concepts/server-side-tracking), through Google's **Data Manager**. Nothing in the browser talks to Google, so an [ad blocker](https://www.productmetrics.io/docs/features/ad-blocker-proof-tracking) has nothing to block.
 
@@ -43,7 +43,7 @@ Then [add your additional costs](https://www.productmetrics.io/docs/using/costs)
 
 **You should see:** under **Manage Magento**, the desired and active revision numbers are the same, and the order appears for the linked property. More checks: [Check tracking works](https://www.productmetrics.io/docs/using/check-tracking).
 
-## How it works on Magento
+## How Magento 2 server-side tracking works
 
 | | On Magento |
 | --- | --- |
@@ -77,3 +77,7 @@ No. Magento's own cookie restriction notice does not grant consent. Use OneTrust
 ### Are Magento refunds and cancellations sent to Google Ads?
 
 Yes. The module reports refunds and cancellations, and the Google Ads conversion is adjusted.
+
+### Does Magento 2 support server-side tracking?
+
+Yes. With the Product Metrics module, Magento 2.4, 2.0 and 1.9 / OpenMage send every paid order to Google Ads from the server through Google's Data Manager. A developer installs the module once.

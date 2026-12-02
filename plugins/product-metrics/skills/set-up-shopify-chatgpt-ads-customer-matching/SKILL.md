@@ -62,6 +62,8 @@ The steps to connect the Shopify store and ChatGPT Ads aren't in `references/`: 
 ## Related skills
 
 - `set-up-shopify-chatgpt-ads-conversions-api`: Server-side tracking for Shopify in ChatGPT Ads
+- `set-up-shopify-chatgpt-ads-new-customer-bidding`: New customer bidding for Shopify in ChatGPT Ads
+- `set-up-shopify-chatgpt-ads-returning-customer-bidding`: Returning customer bidding for Shopify in ChatGPT Ads
 - `set-up-shopify-chatgpt-ads-poas-bidding`: POAS and ROAS bidding for Shopify in ChatGPT Ads
 - `set-up-shopify-chatgpt-ads-ltv-bidding`: LTV bidding for Shopify in ChatGPT Ads
 - `set-up-shopify-google-ads-enhanced-conversions`: Enhanced Conversions for Shopify in Google Ads

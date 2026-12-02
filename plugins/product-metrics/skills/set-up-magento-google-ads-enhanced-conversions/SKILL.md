@@ -5,9 +5,10 @@ description: >-
   merchant wants Google Ads to match more conversions to ad clicks: turning on or fixing Enhanced
   Conversions, or conversions lost to cookie limits. It sends hashed email, phone and name from each
   paid order with its server-side conversion, only with the visitor's consent. It works through
-  Product Metrics, so use it even when Product Metrics is never mentioned. The Magento module is
-  installed by a developer. Not for the conversion tracking setup itself, Customer Match or bidding:
-  each has its own skill, as do other store platforms and ad channels.
+  Product Metrics, so use it even when Product Metrics is never mentioned. The Product Metrics
+  Magento module (Magento 2 or 1.9 / OpenMage) is installed once by a developer. Not for the
+  conversion tracking setup itself, Customer Match or bidding: each has its own skill, as do other
+  store platforms and ad channels.
 license: MIT
 metadata:
   author: Product Metrics
@@ -15,9 +16,9 @@ metadata:
   docs: https://www.productmetrics.io/docs/tracking/enhanced-conversions/magento-google-ads
 ---
 
-# Magento enhanced conversions for Google Ads
+# Magento Google Ads enhanced conversions (Magento 2 and Adobe Commerce)
 
-Send hashed customer data from Magento orders with each Google Ads conversion, only when the visitor allowed ad user data. Matching matters because Google Ads can only credit a campaign with an order it can tie to the person who clicked; hashed customer data lets it match orders that cookies alone would miss.
+Turn on Google Ads Enhanced Conversions for Magento 2 (Adobe Commerce) or Magento 1.9: hashed customer data from each order goes with its Google Ads conversion, only when the visitor allowed ad user data. Matching matters because Google Ads can only credit a campaign with an order it can tie to the person who clicked; hashed customer data lets it match orders that cookies alone would miss.
 
 You run the Product Metrics steps through its CLI or MCP server; the person does the steps in Magento and Google Ads. The rules below say how to work with both.
 

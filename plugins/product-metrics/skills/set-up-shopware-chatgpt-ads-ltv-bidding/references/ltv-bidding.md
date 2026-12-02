@@ -90,4 +90,4 @@ No. ChatGPT Ads accepts events up to 7 days old, so earlier orders aren't sent. 
 
 ### Can ChatGPT Ads bid on new customers instead of LTV?
 
-Yes. Create a conversion on `pm_new_customer` and `pm_new_customer_profit` in **Ads Manager → Conversions** and select it instead of the LTV one: ChatGPT Ads bids on the conversion you select.
+Yes. Create a conversion on `pm_new_customer` or `pm_new_customer_profit` in **Ads Manager → Conversions** and select it instead of the LTV one: ChatGPT Ads bids on the conversion you select. See [New customer bidding on Shopware in ChatGPT Ads](https://www.productmetrics.io/docs/bidding/new-customers/shopware-openai).

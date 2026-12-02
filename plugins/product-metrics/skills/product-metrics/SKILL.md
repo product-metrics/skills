@@ -6,10 +6,11 @@ description: >-
   Ads, Meta, ChatGPT Ads and Microsoft Ads. Use this skill for any Product Metrics task, and
   whenever someone wants server-side or ad-blocker-proof conversion tracking, the Meta or OpenAI
   Conversions API, Enhanced Conversions, Advanced Matching, the Microsoft UET Conversions API,
-  bidding on profit or POAS, new customer acquisition, LTV bidding, Customer Match lists, Meta
-  Custom Audiences or Microsoft Ads customer lists, product segmentation into custom labels for
-  Shopping and Performance Max, or finding products that lose money after ads, for an online store.
-  It routes to the right skill for the task, store platform and ad channel.
+  bidding on profit or POAS, new customer acquisition, returning customer bidding, LTV bidding,
+  Customer Match lists, Meta Custom Audiences or Microsoft Ads customer lists, product segmentation
+  into custom labels for Shopping and Performance Max, or finding products that lose money after
+  ads, for an online store. It routes to the right skill for the task, store platform and ad
+  channel.
 license: MIT
 metadata:
   author: Product Metrics
@@ -51,10 +52,10 @@ One skill per task, store platform and channel. Replace `<platform>` with `shopi
 | Server-side tracking | `set-up-<platform>-google-ads-conversion-tracking` | `set-up-<platform>-meta-conversions-api` | `set-up-<platform>-chatgpt-ads-conversions-api` | `set-up-<platform>-microsoft-ads-conversions-api` |
 | Enhanced Conversions | `set-up-<platform>-google-ads-enhanced-conversions` | `set-up-<platform>-meta-advanced-matching` | `set-up-<platform>-chatgpt-ads-customer-matching` | – |
 | Customer lists | `set-up-<platform>-google-ads-customer-match` | `set-up-<platform>-meta-custom-audiences` | – | `set-up-<platform>-microsoft-ads-customer-match` |
-| New customer bidding | `set-up-<platform>-google-ads-new-customer-bidding` | `set-up-<platform>-meta-new-customer-bidding` | – | – |
-| Returning customer bidding | `set-up-<platform>-google-ads-returning-customer-bidding` | `set-up-<platform>-meta-returning-customer-bidding` | – | – |
-| POAS and ROAS bidding | `set-up-<platform>-google-ads-poas-bidding` | `set-up-<platform>-meta-poas-bidding` | `set-up-<platform>-chatgpt-ads-poas-bidding` | – |
-| LTV bidding | `set-up-<platform>-google-ads-ltv-bidding` | `set-up-<platform>-meta-ltv-bidding` | `set-up-<platform>-chatgpt-ads-ltv-bidding` | – |
+| New customer bidding | `set-up-<platform>-google-ads-new-customer-bidding` | `set-up-<platform>-meta-new-customer-bidding` | `set-up-<platform>-chatgpt-ads-new-customer-bidding` | `set-up-<platform>-microsoft-ads-new-customer-bidding` |
+| Returning customer bidding | `set-up-<platform>-google-ads-returning-customer-bidding` | `set-up-<platform>-meta-returning-customer-bidding` | `set-up-<platform>-chatgpt-ads-returning-customer-bidding` | `set-up-<platform>-microsoft-ads-returning-customer-bidding` |
+| POAS and ROAS bidding | `set-up-<platform>-google-ads-poas-bidding` | `set-up-<platform>-meta-poas-bidding` | `set-up-<platform>-chatgpt-ads-poas-bidding` | `set-up-<platform>-microsoft-ads-poas-bidding` |
+| LTV bidding | `set-up-<platform>-google-ads-ltv-bidding` | `set-up-<platform>-meta-ltv-bidding` | `set-up-<platform>-chatgpt-ads-ltv-bidding` | `set-up-<platform>-microsoft-ads-ltv-bidding` |
 
 Order of work: server-side tracking first, then customer data for matching, then a bidding goal.
 
@@ -65,16 +66,16 @@ By task, on any store:
 | `set-up-tracking` | Go from nothing to tracking active: workspace, store, Google Ads, Meta, consent, costs, first purchase |
 | `connect-google-ads` | Connect Google Ads and Merchant Center, or fix a broken connection |
 | `check-tracking` | Check every part of tracking and find a test order (read only) |
-| `bid-on-profit` | Set up and check POAS or ROAS bidding in Google Ads and Meta |
+| `bid-on-profit` | Set up and check POAS or ROAS bidding in Google Ads, Meta, ChatGPT Ads and Microsoft Ads |
 | `analyse-google-ads` | Answer "how are my campaigns doing" and "why did ROAS drop" with real figures (read only) |
 | `check-product-segments` | Explain the six segments, what each holds, the budget on Drainers and why a product changed segment (read only) |
 | `find-unprofitable-products` | Find the products that lose money after ads, with their decision, margin and competitor prices |
 | `set-up-product-segmentation` | Choose the custom labels, tune segmentation settings and product rules, and generate the feed, after you confirm each change |
 | `check-campaign-structure` | Check that Shopping and Performance Max campaigns use the segments, and read the campaign plan results (read only) |
 | `check-stock-and-returns` | Find products advertised while out of stock, reorder dates, slow movers and return rates per category |
-| `bid-on-new-customers` | Set up new customer bidding (new customer acquisition) in Google Ads, Meta and ChatGPT Ads |
-| `bid-on-returning-customers` | Set up returning customer bidding in Google Ads, Meta and ChatGPT Ads |
-| `bid-on-ltv` | Set up LTV (customer lifetime value) bidding in Google Ads, Meta and ChatGPT Ads |
+| `bid-on-new-customers` | Set up new customer bidding (new customer acquisition) in Google Ads, Meta, ChatGPT Ads and Microsoft Ads |
+| `bid-on-returning-customers` | Set up returning customer bidding in Google Ads, Meta, ChatGPT Ads and Microsoft Ads |
+| `bid-on-ltv` | Set up LTV (customer lifetime value) bidding in Google Ads, Meta, ChatGPT Ads and Microsoft Ads |
 
 If the skill you need isn't installed, install it (`npx skills add product-metrics/skills --skill <name>`) or follow its docs page: every docs URL serves Markdown with `.md` appended, and https://www.productmetrics.io/docs/llms.txt lists them all.
 
@@ -84,7 +85,7 @@ If the skill you need isn't installed, install it (`npx skills add product-metri
 - All conversion actions by agents are secondary, as Product Metrics creates them. The person makes one primary in Google Ads (**Goals → Conversions**) and keeps one purchase action primary.
 - Profit is sent once the additional costs are active and every cost of the order is known; a loss is sent as 0. Costs: https://www.productmetrics.io/docs/using/costs.
 - Consent: Product Metrics reads the store's consent banner and sends only what the visitor allowed: https://www.productmetrics.io/docs/using/consent.
-- All four channels get revenue, profit, new and returning customer and lifetime value. On ChatGPT Ads, new and returning customer bidding has no per-store skill yet: use `bid-on-new-customers` or `bid-on-returning-customers`. On Microsoft Ads, bidding has no per-store skill yet: the person creates a Custom event conversion goal on the `pm_` event action and chooses which goal a campaign bids on (https://www.productmetrics.io/docs/channels/microsoft-ads). Customer lists go to Google Ads (Customer Match lists), Meta (Custom Audiences) and Microsoft Ads (customer lists), each with its own skill; ChatGPT Ads gets no lists.
+- All four channels (Google Ads, Meta, ChatGPT Ads and Microsoft Ads) get revenue, profit, new and returning customer and lifetime value, and every bidding goal has a skill per store and channel. Customer lists go to Google Ads (Customer Match lists), Meta (Custom Audiences) and Microsoft Ads (customer lists), each with its own skill; ChatGPT Ads gets no lists.
 
 ## MCP server
 

@@ -6,9 +6,9 @@ description: >-
   existing customers from prospecting ad sets, winning back lapsed customers, or lookalike audiences
   from their best customers. It keeps six Custom Audiences, from first-time buyers to lapsed and
   high-value customers, and updates them after every paid order. It works through Product Metrics,
-  so use it even when Product Metrics is never mentioned. The Magento module is installed by a
-  developer. Not for the Conversions API, Advanced Matching or bidding: each has its own skill, as
-  do other store platforms and ad channels.
+  so use it even when Product Metrics is never mentioned. The Product Metrics Magento module
+  (Magento 2 or 1.9 / OpenMage) is installed once by a developer. Not for the Conversions API,
+  Advanced Matching or bidding: each has its own skill, as do other store platforms and ad channels.
 license: MIT
 metadata:
   author: Product Metrics

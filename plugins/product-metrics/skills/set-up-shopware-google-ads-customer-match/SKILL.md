@@ -17,7 +17,7 @@ metadata:
 
 # Shopware Customer Match lists in Google Ads
 
-Create six Customer Match lists in Google Ads and keep them filled from Shopware, from first-time buyers to lapsed customers. Lists that update after every order matter because Google Ads' new customer settings and exclusions are only as good as its list of who already bought.
+Create six Google Ads Customer Match lists and keep them filled from Shopware through the API, with no CSV upload, from first-time buyers to lapsed customers. Lists that update after every order matter because Google Ads' new customer settings and exclusions are only as good as its list of who already bought.
 
 You run the Product Metrics steps through its CLI or MCP server; the person does the steps in Shopware and Google Ads. The rules below say how to work with both.
 

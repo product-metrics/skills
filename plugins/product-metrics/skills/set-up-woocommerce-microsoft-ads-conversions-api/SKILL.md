@@ -64,6 +64,10 @@ The steps to connect the WooCommerce store and Microsoft Ads aren't in `referenc
 ## Related skills
 
 - `set-up-woocommerce-microsoft-ads-customer-match`: Customer lists for WooCommerce in Microsoft Ads
+- `set-up-woocommerce-microsoft-ads-new-customer-bidding`: New customer bidding for WooCommerce in Microsoft Ads
+- `set-up-woocommerce-microsoft-ads-returning-customer-bidding`: Returning customer bidding for WooCommerce in Microsoft Ads
+- `set-up-woocommerce-microsoft-ads-poas-bidding`: POAS and ROAS bidding for WooCommerce in Microsoft Ads
+- `set-up-woocommerce-microsoft-ads-ltv-bidding`: LTV bidding for WooCommerce in Microsoft Ads
 - `set-up-woocommerce-google-ads-conversion-tracking`: Server-side tracking for WooCommerce in Google Ads
 - `set-up-woocommerce-meta-conversions-api`: Server-side tracking for WooCommerce in Meta
 - `set-up-woocommerce-chatgpt-ads-conversions-api`: Server-side tracking for WooCommerce in ChatGPT Ads

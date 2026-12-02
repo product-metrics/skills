@@ -4,9 +4,9 @@ Source: https://www.productmetrics.io/docs/tracking/customer-lists/magento-googl
 
 **For the agent:** all conversion actions by agents are secondary. Steps on this page that make an action primary, or select the conversion a campaign or ad set bids or optimises on, are the person's: give them the exact clicks, wait until they say it is done, then read the state back.
 
-Create six Customer Match lists in Google Ads and keep them filled from Magento, from first-time buyers to lapsed customers.
+Create six Google Ads Customer Match lists and keep them filled from Magento through the API, with no CSV upload, from first-time buyers to lapsed customers.
 
-Product Metrics creates six **Customer Match** lists in your Google Ads account and keeps them up to date from your Magento orders, moving each customer to the right lists after every paid order (for example from **First-time buyers** to **Second-time buyers**). You choose where to use them: Product Metrics never changes your campaigns.
+Product Metrics creates six [**Customer Match**](https://support.google.com/google-ads/answer/6379332) lists in your Google Ads account and keeps them up to date from your Magento orders, moving each customer to the right lists after every paid order (for example from **First-time buyers** to **Second-time buyers**). It syncs them through Google's API, so there is no CSV file or template to upload. You choose where to use them: Product Metrics never changes your campaigns.
 
 ## Prerequisites
 
@@ -34,7 +34,7 @@ In **Tracking → Configure consent**, choose the banner your shop shows: OneTru
 
 ### 3. Accept the Customer Match terms
 
-Google Ads only accepts customer lists once the account has accepted its Customer Match terms. You do this yourself in the Google Ads web interface.
+Google Ads only accepts customer lists once the account has accepted its Customer Match terms. You do this yourself in the Google Ads web interface. Google's [Customer Match policy](https://support.google.com/google-ads/answer/6299717) sets which accounts may use the lists.
 
 **You should see:** creating the lists in the next step doesn't fail with a Customer Match terms error.
 
@@ -93,3 +93,7 @@ Per store view: each store view is its own connection, so the same person buying
 ### Do cancelled Magento orders count?
 
 No. Only paid Magento orders count towards a customer's orders.
+
+### Do I need a Customer Match list template?
+
+No. Product Metrics syncs the six lists through Google's API from your Magento orders, so there is no template or CSV file to fill in or upload.

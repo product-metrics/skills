@@ -1,12 +1,12 @@
-# New customer bidding in Google Ads and Meta
+# New customer bidding in Google Ads, Meta, ChatGPT Ads and Microsoft Ads
 
 Source: https://www.productmetrics.io/docs/features/new-customer-bidding (the same page as Markdown: https://www.productmetrics.io/docs/features/new-customer-bidding.md)
 
 **For the agent:** all conversion actions by agents are secondary. Steps on this page that make an action primary, or select the conversion a campaign or ad set bids or optimises on, are the person's: give them the exact clicks, wait until they say it is done, then read the state back.
 
-Send each customer's first paid order to Google Ads and Meta as a new customer conversion, and bid on new customer acquisition.
+Send each customer's first paid order to Google Ads, Meta, ChatGPT Ads and Microsoft Ads (Bing) as a new customer conversion, and bid on new customer acquisition.
 
-Product Metrics reads every paid order from your store, checks the customer's history in that store and, for a **first paid order**, sends **Product Metrics - New Customer** (revenue) and **Product Metrics - New Customer Profit** (profit) to Google Ads, and the `PMNewCustomer` and `PMNewCustomerProfit` events to Meta.
+Product Metrics reads every paid order from your store, checks the customer's history in that store and, for a **first paid order**, sends **Product Metrics - New Customer** (revenue) and **Product Metrics - New Customer Profit** (profit) to Google Ads, the `PMNewCustomer` and `PMNewCustomerProfit` events to Meta, and the `pm_new_customer` and `pm_new_customer_profit` custom events to ChatGPT Ads and Microsoft Ads.
 
 Make one of them your campaign's goal and the campaign gives first orders higher priority than repeat orders.
 
@@ -14,14 +14,14 @@ Make one of them your campaign's goal and the campaign gives first orders higher
 
 One page per platform and channel: how that platform decides, which conversion carries it, the steps to bid on it and how to check it works.
 
-| Store | Google Ads | Meta |
-| --- | --- | --- |
-| Shopify | [Shopify + Google Ads](https://www.productmetrics.io/docs/bidding/new-customers/shopify-google-ads) | [Shopify + Meta](https://www.productmetrics.io/docs/bidding/new-customers/shopify-meta) |
-| WooCommerce | [WooCommerce + Google Ads](https://www.productmetrics.io/docs/bidding/new-customers/woocommerce-google-ads) | [WooCommerce + Meta](https://www.productmetrics.io/docs/bidding/new-customers/woocommerce-meta) |
-| Magento | [Magento + Google Ads](https://www.productmetrics.io/docs/bidding/new-customers/magento-google-ads) | [Magento + Meta](https://www.productmetrics.io/docs/bidding/new-customers/magento-meta) |
-| Lightspeed | [Lightspeed + Google Ads](https://www.productmetrics.io/docs/bidding/new-customers/lightspeed-google-ads) | [Lightspeed + Meta](https://www.productmetrics.io/docs/bidding/new-customers/lightspeed-meta) |
-| Shopware | [Shopware + Google Ads](https://www.productmetrics.io/docs/bidding/new-customers/shopware-google-ads) | [Shopware + Meta](https://www.productmetrics.io/docs/bidding/new-customers/shopware-meta) |
-| Any website (Cloudflare) | [Website + Google Ads](https://www.productmetrics.io/docs/bidding/new-customers/cloudflare-google-ads) | [Website + Meta](https://www.productmetrics.io/docs/bidding/new-customers/cloudflare-meta) |
+| Store | Google Ads | Meta | ChatGPT Ads | Microsoft Ads |
+| --- | --- | --- | --- | --- |
+| Shopify | [Shopify + Google Ads](https://www.productmetrics.io/docs/bidding/new-customers/shopify-google-ads) | [Shopify + Meta](https://www.productmetrics.io/docs/bidding/new-customers/shopify-meta) | [Shopify + ChatGPT Ads](https://www.productmetrics.io/docs/bidding/new-customers/shopify-openai) | [Shopify + Microsoft Ads](https://www.productmetrics.io/docs/bidding/new-customers/shopify-microsoft-ads) |
+| WooCommerce | [WooCommerce + Google Ads](https://www.productmetrics.io/docs/bidding/new-customers/woocommerce-google-ads) | [WooCommerce + Meta](https://www.productmetrics.io/docs/bidding/new-customers/woocommerce-meta) | [WooCommerce + ChatGPT Ads](https://www.productmetrics.io/docs/bidding/new-customers/woocommerce-openai) | [WooCommerce + Microsoft Ads](https://www.productmetrics.io/docs/bidding/new-customers/woocommerce-microsoft-ads) |
+| Magento | [Magento + Google Ads](https://www.productmetrics.io/docs/bidding/new-customers/magento-google-ads) | [Magento + Meta](https://www.productmetrics.io/docs/bidding/new-customers/magento-meta) | [Magento + ChatGPT Ads](https://www.productmetrics.io/docs/bidding/new-customers/magento-openai) | [Magento + Microsoft Ads](https://www.productmetrics.io/docs/bidding/new-customers/magento-microsoft-ads) |
+| Lightspeed | [Lightspeed + Google Ads](https://www.productmetrics.io/docs/bidding/new-customers/lightspeed-google-ads) | [Lightspeed + Meta](https://www.productmetrics.io/docs/bidding/new-customers/lightspeed-meta) | [Lightspeed + ChatGPT Ads](https://www.productmetrics.io/docs/bidding/new-customers/lightspeed-openai) | [Lightspeed + Microsoft Ads](https://www.productmetrics.io/docs/bidding/new-customers/lightspeed-microsoft-ads) |
+| Shopware | [Shopware + Google Ads](https://www.productmetrics.io/docs/bidding/new-customers/shopware-google-ads) | [Shopware + Meta](https://www.productmetrics.io/docs/bidding/new-customers/shopware-meta) | [Shopware + ChatGPT Ads](https://www.productmetrics.io/docs/bidding/new-customers/shopware-openai) | [Shopware + Microsoft Ads](https://www.productmetrics.io/docs/bidding/new-customers/shopware-microsoft-ads) |
+| Any website (Cloudflare) | [Website + Google Ads](https://www.productmetrics.io/docs/bidding/new-customers/cloudflare-google-ads) | [Website + Meta](https://www.productmetrics.io/docs/bidding/new-customers/cloudflare-meta) | [Website + ChatGPT Ads](https://www.productmetrics.io/docs/bidding/new-customers/cloudflare-openai) | [Website + Microsoft Ads](https://www.productmetrics.io/docs/bidding/new-customers/cloudflare-microsoft-ads) |
 
 On **Any website (Cloudflare)** the guides explain why new customer conversions aren't sent and what to bid on instead.
 
@@ -39,14 +39,14 @@ In Google Ads, make **Product Metrics - New Customer** or **Product Metrics - Ne
 
 **You should see:** the action you chose as primary under **Goals → Conversions**. To check, ask your assistant: *"How many of my last 20 orders were new customers?"*
 
-On Meta, you create the custom conversion yourself: see [By channel](#by-channel).
+On Meta, ChatGPT Ads and Microsoft Ads, you create the conversion yourself: see [By channel](#by-channel).
 
 ## How Product Metrics decides a customer is new
 
 A customer is **new** when Product Metrics finds no earlier paid order from them in your store before this one. It is **returning** when it finds one.
 
 1. **Only paid orders count.** An order is sent once your platform marks it paid. Pending orders aren't sent and don't count as history.
-2. **Once per customer.** The new customer conversion is sent for a customer's first order only. A later order from the same customer never sends it again, to Google Ads or to Meta.
+2. **Once per customer.** The new customer conversion is sent for a customer's first order only. A later order from the same customer never sends it again, to any channel.
 3. **Unknown stays out.** When Product Metrics can't tell, for example a guest order it can't match to earlier orders, the order is still sent as **Product Metrics - Revenue** and **Product Metrics - Profit**, but not as new or returning.
 4. **The store's own records decide.** History comes from your store platform: the customer account, or the guest email where the platform supports it.
 
@@ -60,25 +60,23 @@ The concept in full: [New and returning customers](https://www.productmetrics.io
 
 ## What each conversion carries
 
-| Conversion | Google Ads conversion action | Meta event (`pm_purpose`) | Value |
-| --- | --- | --- | --- |
-| New customer revenue | Product Metrics - New Customer | `PMNewCustomer` (`CUSTOMER_NEW`) | The order's revenue |
-| New customer profit | Product Metrics - New Customer Profit | `PMNewCustomerProfit` (`CUSTOMER_NEW_PROFIT`) | The order's profit, after product and additional costs |
+| Conversion | Google Ads conversion action | Meta event (`pm_purpose`) | ChatGPT Ads and Microsoft Ads event | Value |
+| --- | --- | --- | --- | --- |
+| New customer revenue | Product Metrics - New Customer | `PMNewCustomer` (`CUSTOMER_NEW`) | `pm_new_customer` | The order's revenue |
+| New customer profit | Product Metrics - New Customer Profit | `PMNewCustomerProfit` (`CUSTOMER_NEW_PROFIT`) | `pm_new_customer_profit` | The order's profit, after product and additional costs |
 
 The profit version is only sent once your additional costs are active and the order's costs are complete. How profit is worked out is on [Profit](https://www.productmetrics.io/docs/concepts/profit). See also [Conversion values](https://www.productmetrics.io/docs/concepts/conversion-values) and [Conversion actions and events](https://www.productmetrics.io/docs/concepts/conversion-actions-and-events).
 
 ## By channel
 
-| | [Google Ads](https://www.productmetrics.io/docs/channels/google-ads) | [Meta](https://www.productmetrics.io/docs/channels/meta) |
-| --- | --- | --- |
-| Conversion | **Product Metrics - New Customer** and **Product Metrics - New Customer Profit** | `PMNewCustomer` and `PMNewCustomerProfit` events |
-| Value | First order's revenue, or its profit | First order's revenue, or its profit; a loss is sent as 0 |
-| Setup | Product Metrics creates the actions as secondary; you make one primary and bid with a target ROAS (for example 300%) | You create a custom conversion with the `pm_purpose` rule |
-| Consent | Needs marketing (ad user data) and analytics consent | Needs marketing and analytics consent |
-| Refunds | Product Metrics adjusts the conversion when the order is refunded or cancelled | Later refunds don't change the event |
-| Past orders | Sent from the moment tracking is live | Not imported; Meta rejects events older than 7 days |
-
-On [ChatGPT Ads](https://www.productmetrics.io/docs/channels/openai), Product Metrics sends `pm_new_customer` and `pm_new_customer_profit` as custom events: create a conversion on one in **Ads Manager → Conversions** and select it as the campaign's conversion.
+| | [Google Ads](https://www.productmetrics.io/docs/channels/google-ads) | [Meta](https://www.productmetrics.io/docs/channels/meta) | [ChatGPT Ads](https://www.productmetrics.io/docs/channels/openai) | [Microsoft Ads](https://www.productmetrics.io/docs/channels/microsoft-ads) |
+| --- | --- | --- | --- | --- |
+| Conversion | **Product Metrics - New Customer** and **Product Metrics - New Customer Profit** | `PMNewCustomer` and `PMNewCustomerProfit` events | `pm_new_customer` and `pm_new_customer_profit` custom events, through the OpenAI Conversions API | `pm_new_customer` and `pm_new_customer_profit` custom events, through the UET Conversions API |
+| Value | First order's revenue, or its profit | First order's revenue, or its profit; a loss is sent as 0 | First order's revenue, or its profit; a loss is sent as 0 | First order's revenue, or its profit; a loss is sent as 0 |
+| Setup | Product Metrics creates the actions as secondary; you make one primary and bid with a target ROAS (for example 300%) | You create a custom conversion with the `pm_purpose` rule | You create a conversion in Ads Manager → **Conversions** and select it as the campaign's conversion | You create a **Custom event** conversion goal and choose it as the campaign's conversion goal |
+| Consent | Needs marketing (ad user data) and analytics consent | Needs marketing and analytics consent | Needs marketing (ad user data) and analytics consent | Needs marketing (ad user data) and analytics consent |
+| Refunds | Product Metrics adjusts the conversion when the order is refunded or cancelled | Later refunds don't change the event | Later refunds don't change the event | Later refunds don't change the event |
+| Past orders | Sent from the moment tracking is live | Not imported; Meta rejects events older than 7 days | Not imported; events up to 7 days old are sent | Not imported; events up to 7 days old are sent |
 
 In Google Ads you can also use the [customer acquisition setting](https://support.google.com/google-ads/answer/12080169) in Search, Performance Max, Shopping and Demand Gen campaigns. Google detects new customers itself, and the **All customers** list Product Metrics fills makes that more accurate. See [Customer list](https://www.productmetrics.io/docs/features/customer-list).
 
@@ -97,7 +95,7 @@ In Google Ads you can also use the [customer acquisition setting](https://suppor
 
 ### Is the new customer conversion sent more than once per customer?
 
-No. It is sent for a customer's first paid order only, to Google Ads and to Meta. Later orders are sent as returning customers.
+No. It is sent for a customer's first paid order only, to every channel. Later orders are sent as returning customers.
 
 ### Are guest orders counted as new customers?
 
@@ -107,6 +105,14 @@ Yes, where the platform matches guests by email: WooCommerce, Magento and Shopwa
 
 No. Product Metrics only sees the purchase on the page, not your order history, so it can't confirm a first order. Bid on returning customers or on profit instead.
 
+### How do I bid on new customers in Microsoft Ads (Bing)?
+
+Create a **Custom event** conversion goal on `pm_new_customer` (or `pm_new_customer_profit` for profit) on your UET tag, and choose it under the campaign's **Settings → Conversions → Choose conversion goals for this campaign**. The steps per platform are under [Pick your platform](#pick-your-platform).
+
+### Can I bid on new customers in ChatGPT Ads?
+
+Yes. Create a conversion on `pm_new_customer` or `pm_new_customer_profit` in **Ads Manager → Conversions** and select it as the campaign's conversion.
+
 ### What happens when a first order is refunded?
 
-In Google Ads, Product Metrics adjusts the conversion. In Meta, a later refund doesn't change the event.
+In Google Ads, Product Metrics adjusts the conversion. In Meta, ChatGPT Ads and Microsoft Ads, a later refund doesn't change the event.

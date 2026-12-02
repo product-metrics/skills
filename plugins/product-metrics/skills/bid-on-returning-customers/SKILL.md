@@ -1,13 +1,13 @@
 ---
 name: bid-on-returning-customers
 description: >-
-  Set up returning customer bidding in Google Ads, Meta and ChatGPT Ads: send every paid repeat
-  order as a separate returning customer conversion and bid on repeat buyers' revenue or profit, for
-  retention and win-back campaigns. Uses Product Metrics, which marks repeat orders from the store's
-  own order history (Shopify, WooCommerce, Lightspeed, Magento, Shopware or any website on
-  Cloudflare). Use this skill whenever someone asks about bidding on returning customers, retention
-  campaigns, repeat purchase conversions or winning back lapsed customers, even if they never name
-  Product Metrics.
+  Set up returning customer bidding in Google Ads, Meta, ChatGPT Ads and Microsoft Ads: send every
+  paid repeat order as a separate returning customer conversion and bid on repeat buyers' revenue or
+  profit, for retention and win-back campaigns. Uses Product Metrics, which marks repeat orders from
+  the store's own order history (Shopify, WooCommerce, Lightspeed, Magento, Shopware or any website
+  on Cloudflare). Use this skill whenever someone asks about bidding on returning customers,
+  retention campaigns, repeat purchase conversions or winning back lapsed customers, even if they
+  never name Product Metrics.
 license: MIT
 metadata:
   author: Product Metrics
@@ -15,9 +15,9 @@ metadata:
   docs: https://www.productmetrics.io/docs/features/returning-customer-bidding
 ---
 
-# Returning customer bidding in Google Ads and Meta
+# Returning customer bidding in Google Ads, Meta, ChatGPT Ads and Microsoft Ads
 
-Send every paid repeat order to Google Ads and Meta as a returning customer conversion, and bid on repeat buyers' revenue or profit.
+Send every paid repeat order to Google Ads, Meta, ChatGPT Ads and Microsoft Ads (Bing) as a returning customer conversion, and bid on repeat buyers' revenue or profit.
 
 You run the Product Metrics steps through its CLI or MCP server; the person does the steps in the ad platform. The rules below say how to work with both.
 
@@ -41,21 +41,19 @@ You run the Product Metrics steps through its CLI or MCP server; the person does
 1. **Explain how it works** from `references/returning-customer-bidding.md`: what counts, what is sent, and the rules. Read it before you answer questions about it.
 2. **Find the store platform and channel** with `productmetrics setup get-status --json` (MCP: `setup.get_status`).
 3. **Follow the steps for that store and channel**: the matching skill below if it is installed, otherwise its docs page (append `.md` for Markdown). The steps differ per store (where the order history comes from) and per channel (conversion action or event).
-4. **Hand the switch to the person.** Making the action primary in Google Ads (and the old purchase action secondary), or selecting the conversion a Meta ad set or ChatGPT Ads campaign optimises on, is their step: give them the exact clicks, wait until they say it is done, then read it back.
+4. **Hand the switch to the person.** Making the action primary in Google Ads (and the old purchase action secondary), selecting the conversion a Meta ad set or ChatGPT Ads campaign optimises on, or choosing the Microsoft Ads conversion goal a campaign bids on, is their step: give them the exact clicks, wait until they say it is done, then read it back.
 5. **Report back** which value the campaign bids on now and the exact steps left for the person.
 
 ## Steps for each store and channel
 
 | Store | Skill and docs page |
 | --- | --- |
-| Shopify | `set-up-shopify-google-ads-returning-customer-bidding` (https://www.productmetrics.io/docs/bidding/returning-customers/shopify-google-ads)<br>`set-up-shopify-meta-returning-customer-bidding` (https://www.productmetrics.io/docs/bidding/returning-customers/shopify-meta) |
-| WooCommerce | `set-up-woocommerce-google-ads-returning-customer-bidding` (https://www.productmetrics.io/docs/bidding/returning-customers/woocommerce-google-ads)<br>`set-up-woocommerce-meta-returning-customer-bidding` (https://www.productmetrics.io/docs/bidding/returning-customers/woocommerce-meta) |
-| Lightspeed | `set-up-lightspeed-google-ads-returning-customer-bidding` (https://www.productmetrics.io/docs/bidding/returning-customers/lightspeed-google-ads)<br>`set-up-lightspeed-meta-returning-customer-bidding` (https://www.productmetrics.io/docs/bidding/returning-customers/lightspeed-meta) |
-| Magento | `set-up-magento-google-ads-returning-customer-bidding` (https://www.productmetrics.io/docs/bidding/returning-customers/magento-google-ads)<br>`set-up-magento-meta-returning-customer-bidding` (https://www.productmetrics.io/docs/bidding/returning-customers/magento-meta) |
-| Shopware | `set-up-shopware-google-ads-returning-customer-bidding` (https://www.productmetrics.io/docs/bidding/returning-customers/shopware-google-ads)<br>`set-up-shopware-meta-returning-customer-bidding` (https://www.productmetrics.io/docs/bidding/returning-customers/shopware-meta) |
-| Cloudflare | `set-up-cloudflare-google-ads-returning-customer-bidding` (https://www.productmetrics.io/docs/bidding/returning-customers/cloudflare-google-ads)<br>`set-up-cloudflare-meta-returning-customer-bidding` (https://www.productmetrics.io/docs/bidding/returning-customers/cloudflare-meta) |
-
-**ChatGPT Ads** has no page per store yet. Connect it with https://www.productmetrics.io/docs/channels/openai, then follow the ChatGPT Ads part of `references/returning-customer-bidding.md`: the person creates a conversion on the Product Metrics custom event in **Ads Manager → Conversions** and selects it as the campaign's conversion.
+| Shopify | `set-up-shopify-google-ads-returning-customer-bidding` (https://www.productmetrics.io/docs/bidding/returning-customers/shopify-google-ads)<br>`set-up-shopify-meta-returning-customer-bidding` (https://www.productmetrics.io/docs/bidding/returning-customers/shopify-meta)<br>`set-up-shopify-chatgpt-ads-returning-customer-bidding` (https://www.productmetrics.io/docs/bidding/returning-customers/shopify-openai)<br>`set-up-shopify-microsoft-ads-returning-customer-bidding` (https://www.productmetrics.io/docs/bidding/returning-customers/shopify-microsoft-ads) |
+| WooCommerce | `set-up-woocommerce-google-ads-returning-customer-bidding` (https://www.productmetrics.io/docs/bidding/returning-customers/woocommerce-google-ads)<br>`set-up-woocommerce-meta-returning-customer-bidding` (https://www.productmetrics.io/docs/bidding/returning-customers/woocommerce-meta)<br>`set-up-woocommerce-chatgpt-ads-returning-customer-bidding` (https://www.productmetrics.io/docs/bidding/returning-customers/woocommerce-openai)<br>`set-up-woocommerce-microsoft-ads-returning-customer-bidding` (https://www.productmetrics.io/docs/bidding/returning-customers/woocommerce-microsoft-ads) |
+| Lightspeed | `set-up-lightspeed-google-ads-returning-customer-bidding` (https://www.productmetrics.io/docs/bidding/returning-customers/lightspeed-google-ads)<br>`set-up-lightspeed-meta-returning-customer-bidding` (https://www.productmetrics.io/docs/bidding/returning-customers/lightspeed-meta)<br>`set-up-lightspeed-chatgpt-ads-returning-customer-bidding` (https://www.productmetrics.io/docs/bidding/returning-customers/lightspeed-openai)<br>`set-up-lightspeed-microsoft-ads-returning-customer-bidding` (https://www.productmetrics.io/docs/bidding/returning-customers/lightspeed-microsoft-ads) |
+| Magento | `set-up-magento-google-ads-returning-customer-bidding` (https://www.productmetrics.io/docs/bidding/returning-customers/magento-google-ads)<br>`set-up-magento-meta-returning-customer-bidding` (https://www.productmetrics.io/docs/bidding/returning-customers/magento-meta)<br>`set-up-magento-chatgpt-ads-returning-customer-bidding` (https://www.productmetrics.io/docs/bidding/returning-customers/magento-openai)<br>`set-up-magento-microsoft-ads-returning-customer-bidding` (https://www.productmetrics.io/docs/bidding/returning-customers/magento-microsoft-ads) |
+| Shopware | `set-up-shopware-google-ads-returning-customer-bidding` (https://www.productmetrics.io/docs/bidding/returning-customers/shopware-google-ads)<br>`set-up-shopware-meta-returning-customer-bidding` (https://www.productmetrics.io/docs/bidding/returning-customers/shopware-meta)<br>`set-up-shopware-chatgpt-ads-returning-customer-bidding` (https://www.productmetrics.io/docs/bidding/returning-customers/shopware-openai)<br>`set-up-shopware-microsoft-ads-returning-customer-bidding` (https://www.productmetrics.io/docs/bidding/returning-customers/shopware-microsoft-ads) |
+| Cloudflare | `set-up-cloudflare-google-ads-returning-customer-bidding` (https://www.productmetrics.io/docs/bidding/returning-customers/cloudflare-google-ads)<br>`set-up-cloudflare-meta-returning-customer-bidding` (https://www.productmetrics.io/docs/bidding/returning-customers/cloudflare-meta)<br>`set-up-cloudflare-chatgpt-ads-returning-customer-bidding` (https://www.productmetrics.io/docs/bidding/returning-customers/cloudflare-openai)<br>`set-up-cloudflare-microsoft-ads-returning-customer-bidding` (https://www.productmetrics.io/docs/bidding/returning-customers/cloudflare-microsoft-ads) |
 
 ## References
 

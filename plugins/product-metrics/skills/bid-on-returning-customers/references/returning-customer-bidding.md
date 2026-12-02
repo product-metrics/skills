@@ -1,25 +1,25 @@
-# Returning customer bidding in Google Ads and Meta
+# Returning customer bidding in Google Ads, Meta, ChatGPT Ads and Microsoft Ads
 
 Source: https://www.productmetrics.io/docs/features/returning-customer-bidding (the same page as Markdown: https://www.productmetrics.io/docs/features/returning-customer-bidding.md)
 
 **For the agent:** all conversion actions by agents are secondary. Steps on this page that make an action primary, or select the conversion a campaign or ad set bids or optimises on, are the person's: give them the exact clicks, wait until they say it is done, then read the state back.
 
-Send every paid repeat order to Google Ads and Meta as a returning customer conversion, and bid on repeat buyers' revenue or profit.
+Send every paid repeat order to Google Ads, Meta, ChatGPT Ads and Microsoft Ads (Bing) as a returning customer conversion, and bid on repeat buyers' revenue or profit.
 
-Product Metrics reads every paid order from your store, checks the customer's history in that store and, for a **repeat order**, sends **Product Metrics - Returning Customer** (revenue) and **Product Metrics - Returning Customer Profit** (profit) to Google Ads, and the `PMReturningCustomer` and `PMReturningCustomerProfit` events to Meta. Make one of them the goal of the campaign that serves repeat buyers.
+Product Metrics reads every paid order from your store, checks the customer's history in that store and, for a **repeat order**, sends **Product Metrics - Returning Customer** (revenue) and **Product Metrics - Returning Customer Profit** (profit) to Google Ads, the `PMReturningCustomer` and `PMReturningCustomerProfit` events to Meta, and the `pm_returning_customer` and `pm_returning_customer_profit` custom events to ChatGPT Ads and Microsoft Ads. Make one of them the goal of the campaign that serves repeat buyers.
 
 ## Pick your platform
 
 One page per platform and channel: how that platform decides, which conversion carries it, the steps to bid on it and how to check it works.
 
-| Store | Google Ads | Meta |
-| --- | --- | --- |
-| Shopify | [Shopify + Google Ads](https://www.productmetrics.io/docs/bidding/returning-customers/shopify-google-ads) | [Shopify + Meta](https://www.productmetrics.io/docs/bidding/returning-customers/shopify-meta) |
-| WooCommerce | [WooCommerce + Google Ads](https://www.productmetrics.io/docs/bidding/returning-customers/woocommerce-google-ads) | [WooCommerce + Meta](https://www.productmetrics.io/docs/bidding/returning-customers/woocommerce-meta) |
-| Magento | [Magento + Google Ads](https://www.productmetrics.io/docs/bidding/returning-customers/magento-google-ads) | [Magento + Meta](https://www.productmetrics.io/docs/bidding/returning-customers/magento-meta) |
-| Lightspeed | [Lightspeed + Google Ads](https://www.productmetrics.io/docs/bidding/returning-customers/lightspeed-google-ads) | [Lightspeed + Meta](https://www.productmetrics.io/docs/bidding/returning-customers/lightspeed-meta) |
-| Shopware | [Shopware + Google Ads](https://www.productmetrics.io/docs/bidding/returning-customers/shopware-google-ads) | [Shopware + Meta](https://www.productmetrics.io/docs/bidding/returning-customers/shopware-meta) |
-| Any website (Cloudflare) | [Website + Google Ads](https://www.productmetrics.io/docs/bidding/returning-customers/cloudflare-google-ads) | [Website + Meta](https://www.productmetrics.io/docs/bidding/returning-customers/cloudflare-meta) |
+| Store | Google Ads | Meta | ChatGPT Ads | Microsoft Ads |
+| --- | --- | --- | --- | --- |
+| Shopify | [Shopify + Google Ads](https://www.productmetrics.io/docs/bidding/returning-customers/shopify-google-ads) | [Shopify + Meta](https://www.productmetrics.io/docs/bidding/returning-customers/shopify-meta) | [Shopify + ChatGPT Ads](https://www.productmetrics.io/docs/bidding/returning-customers/shopify-openai) | [Shopify + Microsoft Ads](https://www.productmetrics.io/docs/bidding/returning-customers/shopify-microsoft-ads) |
+| WooCommerce | [WooCommerce + Google Ads](https://www.productmetrics.io/docs/bidding/returning-customers/woocommerce-google-ads) | [WooCommerce + Meta](https://www.productmetrics.io/docs/bidding/returning-customers/woocommerce-meta) | [WooCommerce + ChatGPT Ads](https://www.productmetrics.io/docs/bidding/returning-customers/woocommerce-openai) | [WooCommerce + Microsoft Ads](https://www.productmetrics.io/docs/bidding/returning-customers/woocommerce-microsoft-ads) |
+| Magento | [Magento + Google Ads](https://www.productmetrics.io/docs/bidding/returning-customers/magento-google-ads) | [Magento + Meta](https://www.productmetrics.io/docs/bidding/returning-customers/magento-meta) | [Magento + ChatGPT Ads](https://www.productmetrics.io/docs/bidding/returning-customers/magento-openai) | [Magento + Microsoft Ads](https://www.productmetrics.io/docs/bidding/returning-customers/magento-microsoft-ads) |
+| Lightspeed | [Lightspeed + Google Ads](https://www.productmetrics.io/docs/bidding/returning-customers/lightspeed-google-ads) | [Lightspeed + Meta](https://www.productmetrics.io/docs/bidding/returning-customers/lightspeed-meta) | [Lightspeed + ChatGPT Ads](https://www.productmetrics.io/docs/bidding/returning-customers/lightspeed-openai) | [Lightspeed + Microsoft Ads](https://www.productmetrics.io/docs/bidding/returning-customers/lightspeed-microsoft-ads) |
+| Shopware | [Shopware + Google Ads](https://www.productmetrics.io/docs/bidding/returning-customers/shopware-google-ads) | [Shopware + Meta](https://www.productmetrics.io/docs/bidding/returning-customers/shopware-meta) | [Shopware + ChatGPT Ads](https://www.productmetrics.io/docs/bidding/returning-customers/shopware-openai) | [Shopware + Microsoft Ads](https://www.productmetrics.io/docs/bidding/returning-customers/shopware-microsoft-ads) |
+| Any website (Cloudflare) | [Website + Google Ads](https://www.productmetrics.io/docs/bidding/returning-customers/cloudflare-google-ads) | [Website + Meta](https://www.productmetrics.io/docs/bidding/returning-customers/cloudflare-meta) | [Website + ChatGPT Ads](https://www.productmetrics.io/docs/bidding/returning-customers/cloudflare-openai) | [Website + Microsoft Ads](https://www.productmetrics.io/docs/bidding/returning-customers/cloudflare-microsoft-ads) |
 
 ## In the app
 
@@ -35,7 +35,7 @@ In Google Ads, make **Product Metrics - Returning Customer** or **Product Metric
 
 **You should see:** the action you chose as that campaign's goal. To check, ask your assistant: *"How many of my last 20 orders came from returning customers?"*
 
-On Meta, you create the custom conversion yourself: see [By channel](#by-channel).
+On Meta, ChatGPT Ads and Microsoft Ads, you create the conversion yourself: see [By channel](#by-channel).
 
 ## How Product Metrics decides a customer is returning
 
@@ -56,10 +56,10 @@ The concept in full: [New and returning customers](https://www.productmetrics.io
 
 ## What each conversion carries
 
-| Conversion | Google Ads conversion action | Meta event (`pm_purpose`) | Value |
-| --- | --- | --- | --- |
-| Returning customer revenue | Product Metrics - Returning Customer | `PMReturningCustomer` (`CUSTOMER_RETURNING`) | The order's revenue |
-| Returning customer profit | Product Metrics - Returning Customer Profit | `PMReturningCustomerProfit` (`CUSTOMER_RETURNING_PROFIT`) | The order's profit, after product and additional costs |
+| Conversion | Google Ads conversion action | Meta event (`pm_purpose`) | ChatGPT Ads and Microsoft Ads event | Value |
+| --- | --- | --- | --- | --- |
+| Returning customer revenue | Product Metrics - Returning Customer | `PMReturningCustomer` (`CUSTOMER_RETURNING`) | `pm_returning_customer` | The order's revenue |
+| Returning customer profit | Product Metrics - Returning Customer Profit | `PMReturningCustomerProfit` (`CUSTOMER_RETURNING_PROFIT`) | `pm_returning_customer_profit` | The order's profit, after product and additional costs |
 
 The profit version is only sent once your additional costs are active and the order's costs are complete. How profit is worked out is on [Profit](https://www.productmetrics.io/docs/concepts/profit). Returning customer conversions carry each repeat order's own value; to value a customer by what the order adds to their lifetime value, see [LTV bidding](https://www.productmetrics.io/docs/features/ltv-bidding).
 
@@ -67,16 +67,18 @@ See also [Conversion values](https://www.productmetrics.io/docs/concepts/convers
 
 ## By channel
 
-| | [Google Ads](https://www.productmetrics.io/docs/channels/google-ads) | [Meta](https://www.productmetrics.io/docs/channels/meta) |
-| --- | --- | --- |
-| Conversion | **Product Metrics - Returning Customer** and **Product Metrics - Returning Customer Profit** | `PMReturningCustomer` and `PMReturningCustomerProfit` events |
-| Value | The repeat order's revenue, or its profit | The repeat order's revenue, or its profit; a loss is sent as 0 |
-| Setup | Product Metrics creates the actions as secondary; you make one the goal of your returning customer campaign and bid with a target ROAS (for example 500%) | You create a custom conversion with the `pm_purpose` rule |
-| Consent | Needs marketing (ad user data) and analytics consent | Needs marketing and analytics consent |
-| Refunds | Product Metrics adjusts the conversion when the order is refunded or cancelled | Later refunds don't change the event |
-| Past orders | Sent from the moment tracking is live | Not imported; Meta rejects events older than 7 days |
+| | [Google Ads](https://www.productmetrics.io/docs/channels/google-ads) | [Meta](https://www.productmetrics.io/docs/channels/meta) | [ChatGPT Ads](https://www.productmetrics.io/docs/channels/openai) | [Microsoft Ads](https://www.productmetrics.io/docs/channels/microsoft-ads) |
+| --- | --- | --- | --- | --- |
+| Conversion | **Product Metrics - Returning Customer** and **Product Metrics - Returning Customer Profit** | `PMReturningCustomer` and `PMReturningCustomerProfit` events | `pm_returning_customer` and `pm_returning_customer_profit` custom events, through the OpenAI Conversions API | `pm_returning_customer` and `pm_returning_customer_profit` custom events, through the UET Conversions API |
+| Value | The repeat order's revenue, or its profit | The repeat order's revenue, or its profit; a loss is sent as 0 | The repeat order's revenue, or its profit; a loss is sent as 0 | The repeat order's revenue, or its profit; a loss is sent as 0 |
+| Setup | Product Metrics creates the actions as secondary; you make one the goal of your returning customer campaign and bid with a target ROAS (for example 500%) | You create a custom conversion with the `pm_purpose` rule | You create a conversion in Ads Manager → **Conversions** and select it as the campaign's conversion | You create a **Custom event** conversion goal and choose it as the campaign's conversion goal |
+| Consent | Needs marketing (ad user data) and analytics consent | Needs marketing and analytics consent | Needs marketing (ad user data) and analytics consent | Needs marketing (ad user data) and analytics consent |
+| Refunds | Product Metrics adjusts the conversion when the order is refunded or cancelled | Later refunds don't change the event | Later refunds don't change the event | Later refunds don't change the event |
+| Past orders | Sent from the moment tracking is live | Not imported; Meta rejects events older than 7 days | Not imported; events up to 7 days old are sent | Not imported; events up to 7 days old are sent |
 
-On [ChatGPT Ads](https://www.productmetrics.io/docs/channels/openai), Product Metrics sends `pm_returning_customer` and `pm_returning_customer_profit` as custom events: create a conversion on one in **Ads Manager → Conversions** and select it as the campaign's conversion.
+On [ChatGPT Ads](https://www.productmetrics.io/docs/channels/openai), Product Metrics sends `pm_returning_customer` and `pm_returning_customer_profit` as custom events: create a conversion on one in **Ads Manager → Conversions** and select it as the campaign's conversion. Steps per platform: [Returning customer bidding on Shopify in ChatGPT Ads](https://www.productmetrics.io/docs/bidding/returning-customers/shopify-openai) and the other guides under [Pick your platform](#pick-your-platform).
+
+On [Microsoft Ads](https://www.productmetrics.io/docs/channels/microsoft-ads), Product Metrics sends the same `pm_returning_customer` and `pm_returning_customer_profit` custom events through the UET Conversions API: create a **Custom event** conversion goal on one and choose it as the campaign's conversion goal. Steps per platform: [Returning customer bidding on Shopify in Microsoft Ads](https://www.productmetrics.io/docs/bidding/returning-customers/shopify-microsoft-ads) and the other guides under [Pick your platform](#pick-your-platform).
 
 A common Google Ads split is one campaign for returning customers on this action and the others on new customers only, with the customer acquisition setting. Product Metrics keeps the customer lists that need. See [Customer list](https://www.productmetrics.io/docs/features/customer-list) and [New customer bidding](https://www.productmetrics.io/docs/features/new-customer-bidding).
 
@@ -108,3 +110,15 @@ Yes. A buyer is sent as returning when they are identified and Product Metrics h
 ### Should returning customers have their own Google Ads campaign?
 
 That is the common split: one campaign bids on returning customers, the others on new customers only with the customer acquisition setting.
+
+### How do I bid on returning customers in Microsoft Ads (Bing)?
+
+Create a **Custom event** conversion goal on `pm_returning_customer` (or `pm_returning_customer_profit` for profit) on your UET tag, and choose it under the campaign's **Settings → Conversions → Choose conversion goals for this campaign**. The steps per platform are under [Pick your platform](#pick-your-platform).
+
+### Can I bid on returning customers in ChatGPT Ads?
+
+Yes. Create a conversion on `pm_returning_customer` or `pm_returning_customer_profit` in **Ads Manager → Conversions** and select it as the campaign's conversion.
+
+### What happens when a repeat order is refunded?
+
+In Google Ads, Product Metrics adjusts the conversion. In Meta, ChatGPT Ads and Microsoft Ads, a later refund doesn't change the event.

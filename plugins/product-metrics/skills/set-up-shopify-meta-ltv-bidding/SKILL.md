@@ -78,6 +78,7 @@ The steps to connect the Shopify store and Meta aren't in `references/`: fetch t
 - `set-up-shopify-meta-poas-bidding`: POAS and ROAS bidding for Shopify in Meta
 - `set-up-shopify-google-ads-ltv-bidding`: LTV bidding for Shopify in Google Ads
 - `set-up-shopify-chatgpt-ads-ltv-bidding`: LTV bidding for Shopify in ChatGPT Ads
+- `set-up-shopify-microsoft-ads-ltv-bidding`: LTV bidding for Shopify in Microsoft Ads
 - `bid-on-profit`: check POAS or ROAS bidding on any store
 - `product-metrics`: picks the right skill for any store and channel
 

@@ -73,9 +73,12 @@ The steps to connect the Lightspeed store and ChatGPT Ads aren't in `references/
 
 - `set-up-lightspeed-chatgpt-ads-conversions-api`: Server-side tracking for Lightspeed in ChatGPT Ads
 - `set-up-lightspeed-chatgpt-ads-customer-matching`: Customer data matching for Lightspeed in ChatGPT Ads
+- `set-up-lightspeed-chatgpt-ads-new-customer-bidding`: New customer bidding for Lightspeed in ChatGPT Ads
+- `set-up-lightspeed-chatgpt-ads-returning-customer-bidding`: Returning customer bidding for Lightspeed in ChatGPT Ads
 - `set-up-lightspeed-chatgpt-ads-poas-bidding`: POAS and ROAS bidding for Lightspeed in ChatGPT Ads
 - `set-up-lightspeed-google-ads-ltv-bidding`: LTV bidding for Lightspeed in Google Ads
 - `set-up-lightspeed-meta-ltv-bidding`: LTV bidding for Lightspeed in Meta
+- `set-up-lightspeed-microsoft-ads-ltv-bidding`: LTV bidding for Lightspeed in Microsoft Ads
 - `bid-on-profit`: check POAS or ROAS bidding on any store
 - `product-metrics`: picks the right skill for any store and channel
 

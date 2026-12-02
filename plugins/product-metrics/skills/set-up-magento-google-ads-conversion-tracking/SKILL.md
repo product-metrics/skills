@@ -7,8 +7,9 @@ description: >-
   orders because of ad blockers and browser privacy. It sends every paid order to Google Ads from
   the server as conversion actions with revenue, profit, new and returning customer and lifetime
   value. It works through Product Metrics, so use it even when Product Metrics is never mentioned.
-  The Magento module is installed by a developer. Not for Enhanced Conversions, Customer Match or
-  bidding: each has its own skill, as do other store platforms and ad channels.
+  The Product Metrics Magento module (Magento 2 or 1.9 / OpenMage) is installed once by a developer.
+  Not for Enhanced Conversions, Customer Match or bidding: each has its own skill, as do other store
+  platforms and ad channels.
 license: MIT
 metadata:
   author: Product Metrics
@@ -16,9 +17,9 @@ metadata:
   docs: https://www.productmetrics.io/docs/tracking/server-side/magento-google-ads
 ---
 
-# Magento server-side tracking for Google Ads
+# Magento 2 server-side tracking for Google Ads (Adobe Commerce)
 
-Send every purchase from your Magento store view to Google Ads from the server, with the script served from your own domain. Server-side sending matters because a browser pixel misses the purchases that ad blockers and browser privacy rules block, and Google Ads can only optimise on the purchases it sees.
+Server-side Google Ads conversion tracking for Magento 2 (Adobe Commerce) and Magento 1.9: send every purchase from your store view to Google Ads from the server, with the script served from your own domain. Server-side sending matters because a browser pixel misses the purchases that ad blockers and browser privacy rules block, and Google Ads can only optimise on the purchases it sees.
 
 You run the Product Metrics steps through its CLI or MCP server; the person does the steps in Magento and Google Ads. The rules below say how to work with both.
 

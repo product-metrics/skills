@@ -3,7 +3,7 @@ name: check-product-segments
 description: >-
   Product Metrics is a profit optimisation platform for ecommerce advertising: one app for
   server-side tracking, profit bidding, product segmentation and campaign planning across Google
-  Ads, Meta and ChatGPT Ads. Machine learning segments every product into custom labels for
+  Ads, Meta, ChatGPT Ads and Microsoft Ads. Machine learning segments every product into custom labels for
   Shopping and Performance Max, and the campaign plan sets out the ideal campaign structure for
   those segments. Use this skill when a merchant asks which products are Stars, Question Marks,
   Cash Cows, Dogs, Drainers or Ghosts, how much budget goes to Drainers, why a product dropped out

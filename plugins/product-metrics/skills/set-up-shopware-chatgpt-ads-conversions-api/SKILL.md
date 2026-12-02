@@ -62,6 +62,8 @@ The steps to connect the Shopware store and ChatGPT Ads aren't in `references/`:
 ## Related skills
 
 - `set-up-shopware-chatgpt-ads-customer-matching`: Customer data matching for Shopware in ChatGPT Ads
+- `set-up-shopware-chatgpt-ads-new-customer-bidding`: New customer bidding for Shopware in ChatGPT Ads
+- `set-up-shopware-chatgpt-ads-returning-customer-bidding`: Returning customer bidding for Shopware in ChatGPT Ads
 - `set-up-shopware-chatgpt-ads-poas-bidding`: POAS and ROAS bidding for Shopware in ChatGPT Ads
 - `set-up-shopware-chatgpt-ads-ltv-bidding`: LTV bidding for Shopware in ChatGPT Ads
 - `set-up-shopware-google-ads-conversion-tracking`: Server-side tracking for Shopware in Google Ads

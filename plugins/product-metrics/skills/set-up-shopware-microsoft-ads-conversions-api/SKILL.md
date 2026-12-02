@@ -63,6 +63,10 @@ The steps to connect the Shopware store and Microsoft Ads aren't in `references/
 ## Related skills
 
 - `set-up-shopware-microsoft-ads-customer-match`: Customer lists for Shopware in Microsoft Ads
+- `set-up-shopware-microsoft-ads-new-customer-bidding`: New customer bidding for Shopware in Microsoft Ads
+- `set-up-shopware-microsoft-ads-returning-customer-bidding`: Returning customer bidding for Shopware in Microsoft Ads
+- `set-up-shopware-microsoft-ads-poas-bidding`: POAS and ROAS bidding for Shopware in Microsoft Ads
+- `set-up-shopware-microsoft-ads-ltv-bidding`: LTV bidding for Shopware in Microsoft Ads
 - `set-up-shopware-google-ads-conversion-tracking`: Server-side tracking for Shopware in Google Ads
 - `set-up-shopware-meta-conversions-api`: Server-side tracking for Shopware in Meta
 - `set-up-shopware-chatgpt-ads-conversions-api`: Server-side tracking for Shopware in ChatGPT Ads

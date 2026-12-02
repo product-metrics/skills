@@ -4,9 +4,10 @@ description: >-
   Returning customer bidding for Magento (Adobe Commerce) in Meta. Use this skill when a Magento
   merchant wants retention or win-back campaigns in Meta that value repeat orders. It sends every
   paid repeat order as a returning customer conversion, with its revenue or profit, to bid on. It
-  works through Product Metrics, so use it even when Product Metrics is never mentioned. The Magento
-  module is installed by a developer. Not for new customer, POAS or LTV bidding: each has its own
-  skill, as do other store platforms and ad channels.
+  works through Product Metrics, so use it even when Product Metrics is never mentioned. The Product
+  Metrics Magento module (Magento 2 or 1.9 / OpenMage) is installed once by a developer. Not for new
+  customer, POAS or LTV bidding: each has its own skill, as do other store platforms and ad
+  channels.
 license: MIT
 metadata:
   author: Product Metrics
@@ -77,6 +78,8 @@ The steps to connect the Magento store and Meta aren't in `references/`: fetch t
 - `set-up-magento-meta-poas-bidding`: POAS and ROAS bidding for Magento in Meta
 - `set-up-magento-meta-ltv-bidding`: LTV bidding for Magento in Meta
 - `set-up-magento-google-ads-returning-customer-bidding`: Returning customer bidding for Magento in Google Ads
+- `set-up-magento-chatgpt-ads-returning-customer-bidding`: Returning customer bidding for Magento in ChatGPT Ads
+- `set-up-magento-microsoft-ads-returning-customer-bidding`: Returning customer bidding for Magento in Microsoft Ads
 - `bid-on-profit`: check POAS or ROAS bidding on any store
 - `product-metrics`: picks the right skill for any store and channel
 

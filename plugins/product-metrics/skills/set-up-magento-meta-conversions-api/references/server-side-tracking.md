@@ -1,12 +1,14 @@
-# Magento server-side tracking with the Meta Conversions API
+# Magento 2 server-side tracking with the Meta (Facebook) Conversions API
 
 Source: https://www.productmetrics.io/docs/tracking/server-side/magento-meta (the same page as Markdown: https://www.productmetrics.io/docs/tracking/server-side/magento-meta.md)
 
 **For the agent:** all conversion actions by agents are secondary. Steps on this page that make an action primary, or select the conversion a campaign or ad set bids or optimises on, are the person's: give them the exact clicks, wait until they say it is done, then read the state back.
 
-Send every purchase from your Magento store view to Meta from the server through the Meta Conversions API, with Advanced Matching and the script served from your own domain.
+Send every purchase from your Magento 2 (Adobe Commerce) or Magento 1.9 store view to Meta from the server through the Meta (Facebook) Conversions API, with Advanced Matching and the script served from your own domain.
 
 Each purchase is confirmed from **your Magento orders** and sent to your Meta pixel [from the server](https://www.productmetrics.io/docs/concepts/server-side-tracking), through the **Meta Conversions API**. Nothing in the browser talks to Meta, so an [ad blocker](https://www.productmetrics.io/docs/features/ad-blocker-proof-tracking) has nothing to block. Each event carries hashed customer data for [Advanced Matching](https://www.productmetrics.io/docs/tracking/enhanced-conversions/magento-meta).
+
+The Magento extension that sends these Conversions API events is the **Product Metrics module**, installed once by a developer: `Purchase` plus custom events for revenue, profit, new or returning customer and lifetime value. What the Conversions API is: Meta's [About Conversions API](https://www.facebook.com/business/help/2041148702652965).
 
 ## Prerequisites
 
@@ -44,7 +46,7 @@ In Events Manager, create a custom conversion for each Product Metrics value you
 
 **You should see:** under **Manage Magento**, the desired and active revision numbers are the same, and the order appears for the linked property; in Events Manager, the order shows as `Purchase`, plus the Product Metrics custom events your visitor's consent allows. More checks: [Check tracking works](https://www.productmetrics.io/docs/using/check-tracking).
 
-## How it works on Magento
+## How Magento 2 server-side tracking works
 
 | | On Magento |
 | --- | --- |
@@ -63,6 +65,10 @@ In Events Manager, create a custom conversion for each Product Metrics value you
 
 ## FAQ
 
+### Which Magento 2 extension supports the Meta (Facebook) Conversions API?
+
+The Product Metrics module. It sends every paid order to your Meta pixel through the Meta Conversions API, as Purchase plus custom events for revenue, profit, new or returning customer and lifetime value, with hashed customer data for Advanced Matching.
+
 ### Do I need a developer to send Magento orders to Meta?
 
 Once, to install the Product Metrics module and make sure Magento cron runs. Connecting Meta and creating custom conversions happen in Product Metrics and Events Manager.
@@ -78,3 +84,7 @@ No. Magento's cookie restriction notice does not grant consent, and Meta has no 
 ### Are Magento refunds sent to Meta?
 
 No. Sent Meta events aren't revised, so a refund or cancellation in Magento doesn't change them.
+
+### What's the best way to set up server-side tracking on Magento 2?
+
+Have a developer install the Product Metrics module once: it serves the script on your own domain and sends each paid order from your Magento orders server-side. Then connect Meta with your pixel ID and a Conversions API access token, choose your consent banner and create custom conversions in Events Manager.

@@ -1,10 +1,10 @@
-# Magento enhanced conversions for Google Ads
+# Magento Google Ads enhanced conversions (Magento 2 and Adobe Commerce)
 
 Source: https://www.productmetrics.io/docs/tracking/enhanced-conversions/magento-google-ads (the same page as Markdown: https://www.productmetrics.io/docs/tracking/enhanced-conversions/magento-google-ads.md)
 
 **For the agent:** all conversion actions by agents are secondary. Steps on this page that make an action primary, or select the conversion a campaign or ad set bids or optimises on, are the person's: give them the exact clicks, wait until they say it is done, then read the state back.
 
-Send hashed customer data from Magento orders with each Google Ads conversion, only when the visitor allowed ad user data.
+Turn on Google Ads Enhanced Conversions for Magento 2 (Adobe Commerce) or Magento 1.9: hashed customer data from each order goes with its Google Ads conversion, only when the visitor allowed ad user data.
 
 On Magento, Product Metrics hashes **the Magento order, plus the logged-in customer's details and the guest email that the module passes to the script** with **SHA-256** and sends it with each purchase conversion through Google's **Data Manager**, only when the visitor allowed **ad user data**. There is no Google tag setting and no code.
 
@@ -32,7 +32,7 @@ In **Tracking → Configure consent**, choose the banner your shop shows: OneTru
 
 ### 3. Accept Google's customer data terms
 
-Google rejects conversions with customer data until the account accepts its terms. Only you can do this, in Google Ads.
+Google rejects conversions with customer data until the account accepts its terms. Only you can do this, in Google Ads. What the terms cover: Google's [About enhanced conversions](https://support.google.com/google-ads/answer/9888656).
 
 1. In Product Metrics, open **Tracking → Google Ads**. Under **Enhanced conversions**, look at **Customer data terms**.
 2. If it reads **Not accepted**, select **Open Google Ads settings**. Under **Customer data terms**, choose **View terms** and agree.
@@ -78,6 +78,10 @@ Product Metrics only sends what the order already has. It adds no checkout field
 
 ## FAQ
 
+### What's the easiest way to set up Enhanced Conversions on Magento 2?
+
+Set up server-side tracking with the Product Metrics module, choose your consent banner and accept Google's customer data terms in Google Ads (steps 1 to 3). Enhanced conversions are not a separate switch: every consented order then carries its customer data.
+
 ### Does Magento need a developer for Enhanced Conversions?
 
 Only to install the Product Metrics module once, for server-side tracking. Enhanced conversions add no Google tag setting and no code on top of that.
@@ -93,3 +97,7 @@ No. Choose OneTrust, Cookiebot, Usercentrics or Osano under **Tracking → Confi
 ### What if a visitor declines ad user data?
 
 Google Ads still receives the order when the visitor allowed ad storage, but without the hashed customer data. With neither ad user data nor ad storage, the order isn't sent.
+
+### How do I set up Google Ads conversion tracking on Magento 2?
+
+A developer installs the Product Metrics module, you link the store view to your property and create the eight Product Metrics conversion actions in Product Metrics. Every paid order then goes to Google Ads server-side: see [server-side tracking for Magento in Google Ads](https://www.productmetrics.io/docs/tracking/server-side/magento-google-ads).

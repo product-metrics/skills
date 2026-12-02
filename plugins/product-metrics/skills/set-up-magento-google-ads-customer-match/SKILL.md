@@ -6,9 +6,9 @@ description: >-
   customer campaigns, winning back lapsed customers, or telling Performance Max who their best
   customers are. It creates six Customer Match lists, from first-time buyers to lapsed and
   high-value customers, and updates them after every paid order. It works through Product Metrics,
-  so use it even when Product Metrics is never mentioned. The Magento module is installed by a
-  developer. Not for conversion tracking or bidding: each has its own skill, as do other store
-  platforms and ad channels.
+  so use it even when Product Metrics is never mentioned. The Product Metrics Magento module
+  (Magento 2 or 1.9 / OpenMage) is installed once by a developer. Not for conversion tracking or
+  bidding: each has its own skill, as do other store platforms and ad channels.
 license: MIT
 metadata:
   author: Product Metrics
@@ -18,7 +18,7 @@ metadata:
 
 # Magento Customer Match lists in Google Ads
 
-Create six Customer Match lists in Google Ads and keep them filled from Magento, from first-time buyers to lapsed customers. Lists that update after every order matter because Google Ads' new customer settings and exclusions are only as good as its list of who already bought.
+Create six Google Ads Customer Match lists and keep them filled from Magento through the API, with no CSV upload, from first-time buyers to lapsed customers. Lists that update after every order matter because Google Ads' new customer settings and exclusions are only as good as its list of who already bought.
 
 You run the Product Metrics steps through its CLI or MCP server; the person does the steps in Magento and Google Ads. The rules below say how to work with both.
 

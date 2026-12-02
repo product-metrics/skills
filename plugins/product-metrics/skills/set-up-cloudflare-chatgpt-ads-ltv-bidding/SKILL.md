@@ -73,9 +73,12 @@ The steps to connect the website and ChatGPT Ads aren't in `references/`: fetch 
 
 - `set-up-cloudflare-chatgpt-ads-conversions-api`: Server-side tracking for any website on Cloudflare in ChatGPT Ads
 - `set-up-cloudflare-chatgpt-ads-customer-matching`: Customer data matching for any website on Cloudflare in ChatGPT Ads
+- `set-up-cloudflare-chatgpt-ads-new-customer-bidding`: New customer bidding for any website on Cloudflare in ChatGPT Ads
+- `set-up-cloudflare-chatgpt-ads-returning-customer-bidding`: Returning customer bidding for any website on Cloudflare in ChatGPT Ads
 - `set-up-cloudflare-chatgpt-ads-poas-bidding`: POAS and ROAS bidding for any website on Cloudflare in ChatGPT Ads
 - `set-up-cloudflare-google-ads-ltv-bidding`: LTV bidding for any website on Cloudflare in Google Ads
 - `set-up-cloudflare-meta-ltv-bidding`: LTV bidding for any website on Cloudflare in Meta
+- `set-up-cloudflare-microsoft-ads-ltv-bidding`: LTV bidding for any website on Cloudflare in Microsoft Ads
 - `bid-on-profit`: check POAS or ROAS bidding on any store
 - `product-metrics`: picks the right skill for any store and channel
 

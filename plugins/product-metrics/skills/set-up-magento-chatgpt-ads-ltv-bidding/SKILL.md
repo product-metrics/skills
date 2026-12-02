@@ -5,9 +5,10 @@ description: >-
   when a Magento merchant wants ChatGPT Ads to value customers by what they spend over time: LTV or
   CLV bidding, or value-based bidding for repeat buyers. With every paid order it sends the
   customer's lifetime revenue and profit, so the campaign bids on customers who come back. It works
-  through Product Metrics, so use it even when Product Metrics is never mentioned. The Magento
-  module is installed by a developer. Not for POAS, new customer or returning customer bidding: each
-  has its own skill, as do other store platforms and ad channels.
+  through Product Metrics, so use it even when Product Metrics is never mentioned. The Product
+  Metrics Magento module (Magento 2 or 1.9 / OpenMage) is installed once by a developer. Not for
+  POAS, new customer or returning customer bidding: each has its own skill, as do other store
+  platforms and ad channels.
 license: MIT
 metadata:
   author: Product Metrics
@@ -73,9 +74,12 @@ The steps to connect the Magento store and ChatGPT Ads aren't in `references/`: 
 
 - `set-up-magento-chatgpt-ads-conversions-api`: Server-side tracking for Magento in ChatGPT Ads
 - `set-up-magento-chatgpt-ads-customer-matching`: Customer data matching for Magento in ChatGPT Ads
+- `set-up-magento-chatgpt-ads-new-customer-bidding`: New customer bidding for Magento in ChatGPT Ads
+- `set-up-magento-chatgpt-ads-returning-customer-bidding`: Returning customer bidding for Magento in ChatGPT Ads
 - `set-up-magento-chatgpt-ads-poas-bidding`: POAS and ROAS bidding for Magento in ChatGPT Ads
 - `set-up-magento-google-ads-ltv-bidding`: LTV bidding for Magento in Google Ads
 - `set-up-magento-meta-ltv-bidding`: LTV bidding for Magento in Meta
+- `set-up-magento-microsoft-ads-ltv-bidding`: LTV bidding for Magento in Microsoft Ads
 - `bid-on-profit`: check POAS or ROAS bidding on any store
 - `product-metrics`: picks the right skill for any store and channel
 
