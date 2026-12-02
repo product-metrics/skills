@@ -18,7 +18,7 @@ Product Metrics adds up each customer's paid Magento orders into a **lifetime va
 
 ### 1. Check your Magento store view recognises customers
 
-Ask your assistant: "Are my last five Magento orders from new or returning customers?" A guest who later orders with an account starts again under their account.
+Ask your assistant: "Are my last five Magento orders from new or returning customers?" A guest who later orders with an account and the same email stays the same customer.
 
 **You should see:** whether your test order's customer was recognised, as new or returning.
 
@@ -63,14 +63,14 @@ Open **Tracking → Conversion actions**. Then place a test order with consent a
 
 | | On Magento |
 | --- | --- |
-| **Customer** | The Magento **customer account**, else the guest email, else the phone number |
+| **Customer** | The order's email address, else the Magento **customer account**, else the phone number |
 | **History** | Each store view is its own connection, so a customer is counted per store view: the same person buying in two store views counts as two customers. |
 | **Revenue LTV** | Products and shipping of every paid order Product Metrics has seen from the customer |
 | **Profit LTV** | The same orders' profit. Costs: cost on each Magento order item (order currency = base currency), plus your additional costs |
 | **Sent as** | **Product Metrics - Revenue LTV** and **Product Metrics - Profit LTV**: one conversion with every paid order, worth what that order adds (a loss-making order's Profit LTV is sent as 0) |
 | **Consent** | OneTrust, Cookiebot, Usercentrics or Osano, or your own banner, passed on by your developer; needs analytics and ad user data |
 
-Orders from before you connected aren't imported, so lifetime value starts from the orders Product Metrics has seen.
+Lifetime value is added up from the paid orders Product Metrics has seen from the customer.
 
 ## Troubleshooting
 
@@ -82,7 +82,7 @@ Orders from before you connected aren't imported, so lifetime value starts from 
 
 ### How does Product Metrics recognise a returning Magento customer?
 
-By the Magento customer account, else the guest email, else the phone number. Each store view is its own connection, so the same person buying in two store views counts as two customers.
+By the order's email address, else the Magento customer account, else the phone number. Each store view is its own connection, so the same person buying in two store views counts as two customers.
 
 ### Does Google Ads get an LTV conversion for every repeat order?
 

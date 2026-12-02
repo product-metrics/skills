@@ -80,7 +80,7 @@ The profit version is only sent once your additional costs are active and the or
 
 On [ChatGPT Ads](https://www.productmetrics.io/docs/channels/openai), Product Metrics sends `pm_new_customer` and `pm_new_customer_profit` as custom events: create a conversion on one in **Ads Manager → Conversions** and select it as the campaign's conversion.
 
-In Google Ads you can also use the customer acquisition setting in Performance Max and Shopping: Product Metrics fills the **All customers** list it needs. See [Customer list](https://www.productmetrics.io/docs/features/customer-list).
+In Google Ads you can also use the [customer acquisition setting](https://support.google.com/google-ads/answer/12080169) in Search, Performance Max, Shopping and Demand Gen campaigns. Google detects new customers itself, and the **All customers** list Product Metrics fills makes that more accurate. See [Customer list](https://www.productmetrics.io/docs/features/customer-list).
 
 ## By platform
 

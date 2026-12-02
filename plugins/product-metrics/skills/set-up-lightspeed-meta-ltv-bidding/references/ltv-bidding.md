@@ -29,7 +29,7 @@ Then add the Meta destination:
 
 ### 2. Check your Lightspeed shop recognises customers
 
-Ask your assistant: "Are my last five Lightspeed orders from new or returning customers?" A guest who later orders with an account starts again under their account. The API key needs Read on **Customers**: without it, orders arrive without a customer and add nothing to lifetime value.
+Ask your assistant: "Are my last five Lightspeed orders from new or returning customers?" A guest who later orders with an account and the same email stays the same customer. The API key needs Read on **Customers**: without it, orders arrive without a customer and add nothing to lifetime value.
 
 **You should see:** whether your test order's customer was recognised, as new or returning.
 
@@ -72,13 +72,13 @@ Open **Tracking → Meta Conversions API** ([Check tracking](https://www.product
 
 | | On Lightspeed |
 | --- | --- |
-| **Customer** | The customer on the Lightspeed order, else its email address, else its phone number |
+| **Customer** | The order's email address, else the Lightspeed customer ID, else the phone number |
 | **History** | Each connected Lightspeed shop is counted on its own. |
 | **`PMRevenueLTV`** | This order's products and shipping; `pm_cumulative_ltv` is the running total |
 | **`PMProfitLTV`** | This order's profit, 0 for a loss. Costs: cost price on each Lightspeed order line, plus your additional costs (including payment fees) |
 | **Consent** | OneTrust, Cookiebot, Usercentrics or Osano; needs analytics and ad user data |
 
-Meta deduplicates on event name and order ID, so a resent order isn't counted twice. Events already sent aren't revised after a refund. Orders from before you connected aren't imported, so lifetime value starts from the orders Product Metrics has seen.
+Meta deduplicates on event name and order ID, so a resent order isn't counted twice. Events already sent aren't revised after a refund. Lifetime value is added up from the paid orders Product Metrics has seen from the customer.
 
 ## Troubleshooting
 
@@ -94,7 +94,7 @@ The events `PMRevenueLTV` and `PMProfitLTV`, sent through the Meta Conversions A
 
 ### How is a Lightspeed customer recognised for Meta?
 
-By the customer on the Lightspeed order, else its email address, else its phone number. The API key needs Read on **Customers**: without it, orders arrive without a customer and add nothing to lifetime value. Each event also carries hashed customer data for Advanced Matching, so Meta can match it to the person who clicked.
+By the order's email address, else the Lightspeed customer ID, else the phone number. The API key needs Read on **Customers**: without it, orders arrive without a customer and add nothing to lifetime value. Each event also carries hashed customer data for Advanced Matching, so Meta can match it to the person who clicked.
 
 ### Why is PMRevenueLTV missing from Meta's custom conversion selector?
 

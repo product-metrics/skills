@@ -10,7 +10,7 @@ Product Metrics creates six **Customer Match** lists in your Google Ads account 
 
 ## Prerequisites
 
-- **[Workspace admin](https://www.productmetrics.io/docs/using/team#1-choose-a-role)** in Product Metrics, with Pro (Full Signal Tracking). Google Ads needs [Merchant Center](https://www.productmetrics.io/docs/using/merchant-center) connected.
+- **[Workspace admin](https://www.productmetrics.io/docs/using/team#1-choose-a-role)** in Product Metrics. Google Ads needs [Merchant Center](https://www.productmetrics.io/docs/using/merchant-center) connected.
 - **Your WooCommerce store connected**: a WordPress administrator login, WordPress 6.4+ and PHP 8.1+ with WP-Cron running, and the shop at the root of an HTTPS domain (no subfolder, no custom port). You install the Product Metrics plugin, connect it with a one-time setup token, choose your paid order statuses and link the store to your property. See [WooCommerce](https://www.productmetrics.io/docs/platforms/woocommerce).
 - **Google Ads connected** to your property, with its conversion actions created and conversion tracking on in Google Ads, and a Google login allowed to manage the account, to accept the Customer Match terms. See [Google Ads](https://www.productmetrics.io/docs/channels/google-ads).
 
@@ -54,7 +54,7 @@ In Google Ads, the lists appear with your other audience lists as **Product Metr
 - Use **Lapsed customers** to win back customers who haven't ordered in six months.
 - Tell Performance Max who your **High-value customers** are.
 
-Customers join with their next paid order after the lists exist; the lists fill up from there.
+Your existing customers are added as well, and every paid order keeps the lists up to date.
 
 **You should see:** the lists show members in Google Ads.
 
@@ -62,13 +62,13 @@ Customers join with their next paid order after the lists exist; the lists fill 
 
 | | On WooCommerce |
 | --- | --- |
-| **Customer** | The WooCommerce **customer account**, else the billing email for guest orders, else the phone number |
+| **Customer** | The billing email, else the WooCommerce **customer account**, else the phone number |
 | **Counted orders** | WooCommerce orders in a status you marked as paid in the plugin (usually Processing and Completed) |
-| **History** | Each connected WooCommerce store is counted on its own. A guest who later orders with an account starts again under their account. |
+| **History** | Each connected WooCommerce store is counted on its own. A guest who later orders with an account and the same email stays the same customer. |
 | **Sent to Google** | Hashed email and phone and, when all four are known, hashed first and last name with unhashed country and postcode, from the WooCommerce order's billing details: email, phone, name, postcode and country |
 | **High-value threshold** | Profit when every order in the window has known costs, else revenue. Set once 50 customers ordered in the last 365 days; recalculated every 30 days |
 
-Each member stays on a list for 540 days. Everything is hashed with SHA-256 and sent through Google's Data Manager. A privacy request that deletes a customer's data removes them from every list.
+Each member stays on a list for 540 days. Everything is hashed with SHA-256 and sent through Google's Data Manager. A privacy request that deletes a customer's data removes them from every list. A refund doesn't take anyone off a list.
 
 ## Troubleshooting
 
@@ -80,7 +80,7 @@ Each member stays on a list for 540 days. Everything is hashed with SHA-256 and 
 
 ### Are my existing WooCommerce customers added to the lists?
 
-No. Customers join with their next paid order after the lists exist, and the lists fill up from there.
+Yes. Your existing customers are added to the lists, and every paid order after that keeps them up to date.
 
 ### Which WooCommerce order statuses count as paid?
 
@@ -88,7 +88,7 @@ The statuses you marked as paid in the plugin under **Orders & product data**, u
 
 ### Are WooCommerce guest orders counted?
 
-Yes. Without a customer account, the billing email identifies the customer, else the phone number. A guest who later orders with an account starts again under that account.
+Yes. The billing email identifies the customer first, with or without an account, else the phone number. A guest who later orders with an account and the same billing email stays the same customer.
 
 ### What if my cookie banner isn't OneTrust, Cookiebot, Usercentrics or Osano?
 

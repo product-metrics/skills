@@ -28,7 +28,7 @@ Then add the Meta destination:
 
 ### 2. Check your Magento store view recognises customers
 
-Ask your assistant: "Are my last five Magento orders from new or returning customers?" A guest who later orders with an account starts again under their account.
+Ask your assistant: "Are my last five Magento orders from new or returning customers?" A guest who later orders with an account and the same email stays the same customer.
 
 **You should see:** whether your test order's customer was recognised, as new or returning.
 
@@ -71,13 +71,13 @@ Open **Tracking → Meta Conversions API** ([Check tracking](https://www.product
 
 | | On Magento |
 | --- | --- |
-| **Customer** | The Magento **customer account**, else the guest email, else the phone number |
+| **Customer** | The order's email address, else the Magento **customer account**, else the phone number |
 | **History** | Each store view is its own connection, so a customer is counted per store view: the same person buying in two store views counts as two customers. |
 | **`PMRevenueLTV`** | This order's products and shipping; `pm_cumulative_ltv` is the running total |
 | **`PMProfitLTV`** | This order's profit, 0 for a loss. Costs: cost on each Magento order item (order currency = base currency), plus your additional costs |
 | **Consent** | OneTrust, Cookiebot, Usercentrics or Osano, or your own banner, passed on by your developer; needs analytics and ad user data |
 
-Meta deduplicates on event name and order ID, so a resent order isn't counted twice. Events already sent aren't revised after a refund. Orders from before you connected aren't imported, so lifetime value starts from the orders Product Metrics has seen.
+Meta deduplicates on event name and order ID, so a resent order isn't counted twice. Events already sent aren't revised after a refund. Lifetime value is added up from the paid orders Product Metrics has seen from the customer.
 
 ## Troubleshooting
 
@@ -93,7 +93,7 @@ The events `PMRevenueLTV` and `PMProfitLTV`, sent through the Meta Conversions A
 
 ### How is a Magento customer recognised for Meta?
 
-By the Magento customer account, else the guest email, else the phone number. Each store view is its own connection, so the same person buying in two store views counts as two customers. Each event also carries hashed customer data for Advanced Matching, so Meta can match it to the person who clicked.
+By the order's email address, else the Magento customer account, else the phone number. Each store view is its own connection, so the same person buying in two store views counts as two customers. Each event also carries hashed customer data for Advanced Matching, so Meta can match it to the person who clicked.
 
 ### Why is PMRevenueLTV missing from Meta's custom conversion selector?
 

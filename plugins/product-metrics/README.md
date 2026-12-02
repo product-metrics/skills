@@ -1,10 +1,10 @@
 # Product Metrics
 
-Product Metrics is a profit optimisation platform for ecommerce advertising: one app for server-side tracking, profit bidding, product segmentation and campaign planning across Google Ads, Meta and ChatGPT Ads. It sends each order’s profit, new or returning status and lifetime value to the ad platforms, so merchants can bid on POAS, new customers and LTV. Machine learning segments every product into custom labels for Shopping and Performance Max, and the campaign plan sets out the ideal campaign structure for those segments. A dashboard shows profit, customers, stock and returns.
+Product Metrics is a profit optimisation platform for ecommerce advertising: one app for server-side tracking, profit bidding, product segmentation and campaign planning across Google Ads, Meta, ChatGPT Ads and Microsoft Ads. It sends each order’s profit, new or returning status and lifetime value to the ad platforms, so merchants can bid on POAS, new customers and LTV. Machine learning segments every product into custom labels for Shopping and Performance Max, and the campaign plan sets out the ideal campaign structure for those segments. A dashboard shows profit, customers, stock and returns.
 
-Use the skills to connect your store and ad channels, check tracking, set up bidding, analyse products and campaigns, tune segmentation and product rules, and check stock and returns through the Product Metrics MCP server or CLI. Store integrations: Shopify, WooCommerce, Lightspeed, Magento, Shopware and any website on Cloudflare. Ad channels: Google Ads, Meta (Conversions API) and ChatGPT Ads (OpenAI Conversions API).
+Use the skills to connect your store and ad channels, check tracking, set up bidding, analyse products and campaigns, tune segmentation and product rules, and check stock and returns through the Product Metrics MCP server or CLI. Store integrations: Shopify, WooCommerce, Lightspeed, Magento, Shopware and any website on Cloudflare. Ad channels: Google Ads, Meta (Conversions API), ChatGPT Ads (OpenAI Conversions API) and Microsoft Ads (UET Conversions API).
 
-This plugin holds every Product Metrics skill (116) and connects the [Product Metrics MCP server](https://www.productmetrics.io/docs/mcp/overview). The skills follow the [Agent Skills](https://agentskills.io) format. Each one is a short `SKILL.md` with the workflow and the rules, plus a `references/` folder with the full steps for its goal, store and channel, generated from the [Product Metrics docs](https://www.productmetrics.io/docs).
+This plugin holds every Product Metrics skill (134) and connects the [Product Metrics MCP server](https://www.productmetrics.io/docs/mcp/overview). The skills follow the [Agent Skills](https://agentskills.io) format. Each one is a short `SKILL.md` with the workflow and the rules, plus a `references/` folder with the full steps for its goal, generated from the [Product Metrics docs](https://www.productmetrics.io/docs). The steps to connect a store or channel are the same for every skill, so a skill names those docs pages for the agent to fetch instead of copying them.
 
 ## Install
 
@@ -46,11 +46,11 @@ Every skill is also served as an MCP resource, `skill://<name>`, by the open doc
 
 Connect your Product Metrics account to use the plugin, or create one through the plugin when you sign in. The agent connects through the MCP server or the [`productmetrics` CLI](https://www.productmetrics.io/docs/cli/overview).
 
-**What it runs and sends.** No hooks, scripts or telemetry. The plugin adds the Product Metrics MCP server (`https://www.productmetrics.io/mcp`, remote, OAuth sign-in): when the agent calls it, it reads and changes your own Product Metrics account (stores, tracking setup, Google Ads, Meta and ChatGPT Ads connections, reports). The skills may also tell the agent to run the `productmetrics` CLI if you have it installed, and to fetch public pages from https://www.productmetrics.io/docs. Privacy: https://www.productmetrics.io/privacy. Terms: https://www.productmetrics.io/terms. Support: https://www.productmetrics.io/contact.
+**What it runs and sends.** No hooks, scripts or telemetry. The plugin adds the Product Metrics MCP server (`https://www.productmetrics.io/mcp`, remote, OAuth sign-in): when the agent calls it, it reads and changes your own Product Metrics account (stores, tracking setup, Google Ads, Meta, ChatGPT Ads and Microsoft Ads connections, reports). The skills may also tell the agent to run the `productmetrics` CLI if you have it installed, and to fetch public pages from https://www.productmetrics.io/docs. Privacy: https://www.productmetrics.io/privacy. Terms: https://www.productmetrics.io/terms. Support: https://www.productmetrics.io/contact.
 
 ## Skills by store platform
 
-All 116 skills are in the `product-metrics` plugin. Names follow `set-up-<platform>-<channel>-<task>`. Start with server-side tracking, add customer data for matching, then pick a bidding goal.
+All 134 skills are in the `product-metrics` plugin. Names follow `set-up-<platform>-<channel>-<task>`. Start with server-side tracking, add customer data for matching, then pick a bidding goal.
 
 ### Shopify
 
@@ -59,10 +59,13 @@ All 116 skills are in the `product-metrics` plugin. Names follow `set-up-<platfo
 | [`set-up-shopify-google-ads-conversion-tracking`](skills/set-up-shopify-google-ads-conversion-tracking/SKILL.md) | Server-side Google Ads conversion tracking for Shopify |
 | [`set-up-shopify-meta-conversions-api`](skills/set-up-shopify-meta-conversions-api/SKILL.md) | Meta Conversions API (CAPI) for Shopify |
 | [`set-up-shopify-chatgpt-ads-conversions-api`](skills/set-up-shopify-chatgpt-ads-conversions-api/SKILL.md) | ChatGPT Ads conversion tracking for Shopify through the OpenAI Conversions API |
+| [`set-up-shopify-microsoft-ads-conversions-api`](skills/set-up-shopify-microsoft-ads-conversions-api/SKILL.md) | Microsoft Ads (Bing Ads) conversion tracking for Shopify through the UET Conversions API |
 | [`set-up-shopify-google-ads-enhanced-conversions`](skills/set-up-shopify-google-ads-enhanced-conversions/SKILL.md) | Google Ads Enhanced Conversions for Shopify |
 | [`set-up-shopify-meta-advanced-matching`](skills/set-up-shopify-meta-advanced-matching/SKILL.md) | Meta Advanced Matching for Shopify |
 | [`set-up-shopify-chatgpt-ads-customer-matching`](skills/set-up-shopify-chatgpt-ads-customer-matching/SKILL.md) | Customer data matching for ChatGPT Ads on Shopify |
 | [`set-up-shopify-google-ads-customer-match`](skills/set-up-shopify-google-ads-customer-match/SKILL.md) | Google Ads Customer Match lists for Shopify |
+| [`set-up-shopify-meta-custom-audiences`](skills/set-up-shopify-meta-custom-audiences/SKILL.md) | Meta Custom Audiences (customer lists) for Shopify |
+| [`set-up-shopify-microsoft-ads-customer-match`](skills/set-up-shopify-microsoft-ads-customer-match/SKILL.md) | Microsoft Ads customer lists (Customer Match) for Shopify |
 | [`set-up-shopify-google-ads-new-customer-bidding`](skills/set-up-shopify-google-ads-new-customer-bidding/SKILL.md) | New customer bidding (new customer acquisition) for Shopify in Google Ads |
 | [`set-up-shopify-meta-new-customer-bidding`](skills/set-up-shopify-meta-new-customer-bidding/SKILL.md) | New customer bidding (new customer acquisition) for Shopify in Meta |
 | [`set-up-shopify-google-ads-returning-customer-bidding`](skills/set-up-shopify-google-ads-returning-customer-bidding/SKILL.md) | Returning customer bidding for Shopify in Google Ads |
@@ -81,10 +84,13 @@ All 116 skills are in the `product-metrics` plugin. Names follow `set-up-<platfo
 | [`set-up-woocommerce-google-ads-conversion-tracking`](skills/set-up-woocommerce-google-ads-conversion-tracking/SKILL.md) | Server-side Google Ads conversion tracking for WooCommerce (WordPress) |
 | [`set-up-woocommerce-meta-conversions-api`](skills/set-up-woocommerce-meta-conversions-api/SKILL.md) | Meta Conversions API (CAPI) for WooCommerce (WordPress) |
 | [`set-up-woocommerce-chatgpt-ads-conversions-api`](skills/set-up-woocommerce-chatgpt-ads-conversions-api/SKILL.md) | ChatGPT Ads conversion tracking for WooCommerce (WordPress) through the OpenAI Conversions API |
+| [`set-up-woocommerce-microsoft-ads-conversions-api`](skills/set-up-woocommerce-microsoft-ads-conversions-api/SKILL.md) | Microsoft Ads (Bing Ads) conversion tracking for WooCommerce (WordPress) through the UET Conversions API |
 | [`set-up-woocommerce-google-ads-enhanced-conversions`](skills/set-up-woocommerce-google-ads-enhanced-conversions/SKILL.md) | Google Ads Enhanced Conversions for WooCommerce (WordPress) |
 | [`set-up-woocommerce-meta-advanced-matching`](skills/set-up-woocommerce-meta-advanced-matching/SKILL.md) | Meta Advanced Matching for WooCommerce (WordPress) |
 | [`set-up-woocommerce-chatgpt-ads-customer-matching`](skills/set-up-woocommerce-chatgpt-ads-customer-matching/SKILL.md) | Customer data matching for ChatGPT Ads on WooCommerce (WordPress) |
 | [`set-up-woocommerce-google-ads-customer-match`](skills/set-up-woocommerce-google-ads-customer-match/SKILL.md) | Google Ads Customer Match lists for WooCommerce (WordPress) |
+| [`set-up-woocommerce-meta-custom-audiences`](skills/set-up-woocommerce-meta-custom-audiences/SKILL.md) | Meta Custom Audiences (customer lists) for WooCommerce (WordPress) |
+| [`set-up-woocommerce-microsoft-ads-customer-match`](skills/set-up-woocommerce-microsoft-ads-customer-match/SKILL.md) | Microsoft Ads customer lists (Customer Match) for WooCommerce (WordPress) |
 | [`set-up-woocommerce-google-ads-new-customer-bidding`](skills/set-up-woocommerce-google-ads-new-customer-bidding/SKILL.md) | New customer bidding (new customer acquisition) for WooCommerce (WordPress) in Google Ads |
 | [`set-up-woocommerce-meta-new-customer-bidding`](skills/set-up-woocommerce-meta-new-customer-bidding/SKILL.md) | New customer bidding (new customer acquisition) for WooCommerce (WordPress) in Meta |
 | [`set-up-woocommerce-google-ads-returning-customer-bidding`](skills/set-up-woocommerce-google-ads-returning-customer-bidding/SKILL.md) | Returning customer bidding for WooCommerce (WordPress) in Google Ads |
@@ -103,10 +109,13 @@ All 116 skills are in the `product-metrics` plugin. Names follow `set-up-<platfo
 | [`set-up-lightspeed-google-ads-conversion-tracking`](skills/set-up-lightspeed-google-ads-conversion-tracking/SKILL.md) | Server-side Google Ads conversion tracking for Lightspeed |
 | [`set-up-lightspeed-meta-conversions-api`](skills/set-up-lightspeed-meta-conversions-api/SKILL.md) | Meta Conversions API (CAPI) for Lightspeed |
 | [`set-up-lightspeed-chatgpt-ads-conversions-api`](skills/set-up-lightspeed-chatgpt-ads-conversions-api/SKILL.md) | ChatGPT Ads conversion tracking for Lightspeed through the OpenAI Conversions API |
+| [`set-up-lightspeed-microsoft-ads-conversions-api`](skills/set-up-lightspeed-microsoft-ads-conversions-api/SKILL.md) | Microsoft Ads (Bing Ads) conversion tracking for Lightspeed through the UET Conversions API |
 | [`set-up-lightspeed-google-ads-enhanced-conversions`](skills/set-up-lightspeed-google-ads-enhanced-conversions/SKILL.md) | Google Ads Enhanced Conversions for Lightspeed |
 | [`set-up-lightspeed-meta-advanced-matching`](skills/set-up-lightspeed-meta-advanced-matching/SKILL.md) | Meta Advanced Matching for Lightspeed |
 | [`set-up-lightspeed-chatgpt-ads-customer-matching`](skills/set-up-lightspeed-chatgpt-ads-customer-matching/SKILL.md) | Customer data matching for ChatGPT Ads on Lightspeed |
 | [`set-up-lightspeed-google-ads-customer-match`](skills/set-up-lightspeed-google-ads-customer-match/SKILL.md) | Google Ads Customer Match lists for Lightspeed |
+| [`set-up-lightspeed-meta-custom-audiences`](skills/set-up-lightspeed-meta-custom-audiences/SKILL.md) | Meta Custom Audiences (customer lists) for Lightspeed |
+| [`set-up-lightspeed-microsoft-ads-customer-match`](skills/set-up-lightspeed-microsoft-ads-customer-match/SKILL.md) | Microsoft Ads customer lists (Customer Match) for Lightspeed |
 | [`set-up-lightspeed-google-ads-new-customer-bidding`](skills/set-up-lightspeed-google-ads-new-customer-bidding/SKILL.md) | New customer bidding (new customer acquisition) for Lightspeed in Google Ads |
 | [`set-up-lightspeed-meta-new-customer-bidding`](skills/set-up-lightspeed-meta-new-customer-bidding/SKILL.md) | New customer bidding (new customer acquisition) for Lightspeed in Meta |
 | [`set-up-lightspeed-google-ads-returning-customer-bidding`](skills/set-up-lightspeed-google-ads-returning-customer-bidding/SKILL.md) | Returning customer bidding for Lightspeed in Google Ads |
@@ -125,10 +134,13 @@ All 116 skills are in the `product-metrics` plugin. Names follow `set-up-<platfo
 | [`set-up-magento-google-ads-conversion-tracking`](skills/set-up-magento-google-ads-conversion-tracking/SKILL.md) | Server-side Google Ads conversion tracking for Magento (Adobe Commerce) |
 | [`set-up-magento-meta-conversions-api`](skills/set-up-magento-meta-conversions-api/SKILL.md) | Meta Conversions API (CAPI) for Magento (Adobe Commerce) |
 | [`set-up-magento-chatgpt-ads-conversions-api`](skills/set-up-magento-chatgpt-ads-conversions-api/SKILL.md) | ChatGPT Ads conversion tracking for Magento (Adobe Commerce) through the OpenAI Conversions API |
+| [`set-up-magento-microsoft-ads-conversions-api`](skills/set-up-magento-microsoft-ads-conversions-api/SKILL.md) | Microsoft Ads (Bing Ads) conversion tracking for Magento (Adobe Commerce) through the UET Conversions API |
 | [`set-up-magento-google-ads-enhanced-conversions`](skills/set-up-magento-google-ads-enhanced-conversions/SKILL.md) | Google Ads Enhanced Conversions for Magento (Adobe Commerce) |
 | [`set-up-magento-meta-advanced-matching`](skills/set-up-magento-meta-advanced-matching/SKILL.md) | Meta Advanced Matching for Magento (Adobe Commerce) |
 | [`set-up-magento-chatgpt-ads-customer-matching`](skills/set-up-magento-chatgpt-ads-customer-matching/SKILL.md) | Customer data matching for ChatGPT Ads on Magento (Adobe Commerce) |
 | [`set-up-magento-google-ads-customer-match`](skills/set-up-magento-google-ads-customer-match/SKILL.md) | Google Ads Customer Match lists for Magento (Adobe Commerce) |
+| [`set-up-magento-meta-custom-audiences`](skills/set-up-magento-meta-custom-audiences/SKILL.md) | Meta Custom Audiences (customer lists) for Magento (Adobe Commerce) |
+| [`set-up-magento-microsoft-ads-customer-match`](skills/set-up-magento-microsoft-ads-customer-match/SKILL.md) | Microsoft Ads customer lists (Customer Match) for Magento (Adobe Commerce) |
 | [`set-up-magento-google-ads-new-customer-bidding`](skills/set-up-magento-google-ads-new-customer-bidding/SKILL.md) | New customer bidding (new customer acquisition) for Magento (Adobe Commerce) in Google Ads |
 | [`set-up-magento-meta-new-customer-bidding`](skills/set-up-magento-meta-new-customer-bidding/SKILL.md) | New customer bidding (new customer acquisition) for Magento (Adobe Commerce) in Meta |
 | [`set-up-magento-google-ads-returning-customer-bidding`](skills/set-up-magento-google-ads-returning-customer-bidding/SKILL.md) | Returning customer bidding for Magento (Adobe Commerce) in Google Ads |
@@ -147,10 +159,13 @@ All 116 skills are in the `product-metrics` plugin. Names follow `set-up-<platfo
 | [`set-up-shopware-google-ads-conversion-tracking`](skills/set-up-shopware-google-ads-conversion-tracking/SKILL.md) | Server-side Google Ads conversion tracking for Shopware |
 | [`set-up-shopware-meta-conversions-api`](skills/set-up-shopware-meta-conversions-api/SKILL.md) | Meta Conversions API (CAPI) for Shopware |
 | [`set-up-shopware-chatgpt-ads-conversions-api`](skills/set-up-shopware-chatgpt-ads-conversions-api/SKILL.md) | ChatGPT Ads conversion tracking for Shopware through the OpenAI Conversions API |
+| [`set-up-shopware-microsoft-ads-conversions-api`](skills/set-up-shopware-microsoft-ads-conversions-api/SKILL.md) | Microsoft Ads (Bing Ads) conversion tracking for Shopware through the UET Conversions API |
 | [`set-up-shopware-google-ads-enhanced-conversions`](skills/set-up-shopware-google-ads-enhanced-conversions/SKILL.md) | Google Ads Enhanced Conversions for Shopware |
 | [`set-up-shopware-meta-advanced-matching`](skills/set-up-shopware-meta-advanced-matching/SKILL.md) | Meta Advanced Matching for Shopware |
 | [`set-up-shopware-chatgpt-ads-customer-matching`](skills/set-up-shopware-chatgpt-ads-customer-matching/SKILL.md) | Customer data matching for ChatGPT Ads on Shopware |
 | [`set-up-shopware-google-ads-customer-match`](skills/set-up-shopware-google-ads-customer-match/SKILL.md) | Google Ads Customer Match lists for Shopware |
+| [`set-up-shopware-meta-custom-audiences`](skills/set-up-shopware-meta-custom-audiences/SKILL.md) | Meta Custom Audiences (customer lists) for Shopware |
+| [`set-up-shopware-microsoft-ads-customer-match`](skills/set-up-shopware-microsoft-ads-customer-match/SKILL.md) | Microsoft Ads customer lists (Customer Match) for Shopware |
 | [`set-up-shopware-google-ads-new-customer-bidding`](skills/set-up-shopware-google-ads-new-customer-bidding/SKILL.md) | New customer bidding (new customer acquisition) for Shopware in Google Ads |
 | [`set-up-shopware-meta-new-customer-bidding`](skills/set-up-shopware-meta-new-customer-bidding/SKILL.md) | New customer bidding (new customer acquisition) for Shopware in Meta |
 | [`set-up-shopware-google-ads-returning-customer-bidding`](skills/set-up-shopware-google-ads-returning-customer-bidding/SKILL.md) | Returning customer bidding for Shopware in Google Ads |
@@ -169,10 +184,13 @@ All 116 skills are in the `product-metrics` plugin. Names follow `set-up-<platfo
 | [`set-up-cloudflare-google-ads-conversion-tracking`](skills/set-up-cloudflare-google-ads-conversion-tracking/SKILL.md) | Server-side Google Ads conversion tracking for any website on Cloudflare (Cloudflare Tracking, no store plugin) |
 | [`set-up-cloudflare-meta-conversions-api`](skills/set-up-cloudflare-meta-conversions-api/SKILL.md) | Meta Conversions API (CAPI) for any website on Cloudflare (Cloudflare Tracking, no store plugin) |
 | [`set-up-cloudflare-chatgpt-ads-conversions-api`](skills/set-up-cloudflare-chatgpt-ads-conversions-api/SKILL.md) | ChatGPT Ads conversion tracking for any website on Cloudflare (Cloudflare Tracking, no store plugin) through the OpenAI Conversions API |
+| [`set-up-cloudflare-microsoft-ads-conversions-api`](skills/set-up-cloudflare-microsoft-ads-conversions-api/SKILL.md) | Microsoft Ads (Bing Ads) conversion tracking for any website on Cloudflare (Cloudflare Tracking, no store plugin) through the UET Conversions API |
 | [`set-up-cloudflare-google-ads-enhanced-conversions`](skills/set-up-cloudflare-google-ads-enhanced-conversions/SKILL.md) | Google Ads Enhanced Conversions for any website on Cloudflare (Cloudflare Tracking, no store plugin) |
 | [`set-up-cloudflare-meta-advanced-matching`](skills/set-up-cloudflare-meta-advanced-matching/SKILL.md) | Meta Advanced Matching for any website on Cloudflare (Cloudflare Tracking, no store plugin) |
 | [`set-up-cloudflare-chatgpt-ads-customer-matching`](skills/set-up-cloudflare-chatgpt-ads-customer-matching/SKILL.md) | Customer data matching for ChatGPT Ads on any website on Cloudflare (Cloudflare Tracking, no store plugin) |
 | [`set-up-cloudflare-google-ads-customer-match`](skills/set-up-cloudflare-google-ads-customer-match/SKILL.md) | Google Ads Customer Match lists for any website on Cloudflare (Cloudflare Tracking, no store plugin) |
+| [`set-up-cloudflare-meta-custom-audiences`](skills/set-up-cloudflare-meta-custom-audiences/SKILL.md) | Meta Custom Audiences (customer lists) for any website on Cloudflare (Cloudflare Tracking, no store plugin) |
+| [`set-up-cloudflare-microsoft-ads-customer-match`](skills/set-up-cloudflare-microsoft-ads-customer-match/SKILL.md) | Microsoft Ads customer lists (Customer Match) for any website on Cloudflare (Cloudflare Tracking, no store plugin) |
 | [`set-up-cloudflare-google-ads-new-customer-bidding`](skills/set-up-cloudflare-google-ads-new-customer-bidding/SKILL.md) | New customer bidding (new customer acquisition) for any website on Cloudflare (Cloudflare Tracking, no store plugin) in Google Ads |
 | [`set-up-cloudflare-meta-new-customer-bidding`](skills/set-up-cloudflare-meta-new-customer-bidding/SKILL.md) | New customer bidding (new customer acquisition) for any website on Cloudflare (Cloudflare Tracking, no store plugin) in Meta |
 | [`set-up-cloudflare-google-ads-returning-customer-bidding`](skills/set-up-cloudflare-google-ads-returning-customer-bidding/SKILL.md) | Returning customer bidding for any website on Cloudflare (Cloudflare Tracking, no store plugin) in Google Ads |
@@ -201,7 +219,7 @@ Start with `product-metrics` if you are not sure which skill fits: it routes to 
 | [`check-tracking`](skills/check-tracking/SKILL.md) | Check that Product Metrics conversion tracking works for a store, with the productmetrics CLI or the Product Metrics MCP server: store connection active, store linked to the property, Google Ads conversion actions present, Enhanced Conversions accepted, Meta Conversions API destination connected, and the latest purchase received |
 | [`connect-google-ads`](skills/connect-google-ads/SKILL.md) | Connect a Google Ads account and its Merchant Center to Product Metrics with the productmetrics CLI or the Product Metrics MCP server (search and execute tools) |
 | [`find-unprofitable-products`](skills/find-unprofitable-products/SKILL.md) | Find the products that lose money after ads, with Product Metrics: products whose POAS (profit on ad spend) is below break-even, products priced above competitors while they are advertised, and products whose results fell, each with Product Metrics' decision (push, hold, reduce or pause) |
-| [`product-metrics`](skills/product-metrics/SKILL.md) | Product Metrics is a profit optimisation platform for ecommerce advertising: one app for server-side tracking, profit bidding, product segmentation and campaign planning across Google Ads, Meta and ChatGPT Ads |
+| [`product-metrics`](skills/product-metrics/SKILL.md) | Product Metrics is a profit optimisation platform for ecommerce advertising: one app for server-side tracking, profit bidding, product segmentation and campaign planning across Google Ads, Meta, ChatGPT Ads and Microsoft Ads |
 | [`set-up-product-segmentation`](skills/set-up-product-segmentation/SKILL.md) | Set up and tune Product Segmentation in Product Metrics for Google Shopping and Performance Max: which Merchant Center custom label carries the segments and the category priority, the segmentation settings (date range, category column, excluded campaigns, margin or POAS, a target ROAS anchor, seasonality and competitor prices), product rules that set or lock a segment, and generating the supplemental feed |
 | [`set-up-tracking`](skills/set-up-tracking/SKILL.md) | Set up Product Metrics server-side conversion tracking end to end for a store owner, with the productmetrics CLI or the Product Metrics MCP server (search and execute tools): sign in, create or pick the workspace, connect the store (Shopify, WooCommerce, Shopware, Lightspeed, Magento or any website through Cloudflare Tracking), connect Google Ads and Meta, create the conversion actions, set consent and additional costs, and confirm the first purchase arrives |
 

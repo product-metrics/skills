@@ -18,7 +18,7 @@ Product Metrics adds up each customer's paid WooCommerce orders into a **lifetim
 
 ### 1. Check your WooCommerce store recognises customers
 
-Ask your assistant: "Are my last five WooCommerce orders from new or returning customers?" A guest who later orders with an account starts again under their account. Only the order statuses you marked as paid under **Orders & product data** count: if you leave out a status your store really uses, those orders add nothing to lifetime value.
+Ask your assistant: "Are my last five WooCommerce orders from new or returning customers?" A guest who later orders with an account and the same email stays the same customer. Only the order statuses you marked as paid under **Orders & product data** count: if you leave out a status your store really uses, those orders add nothing to lifetime value.
 
 **You should see:** whether your test order's customer was recognised, as new or returning.
 
@@ -63,14 +63,14 @@ Open **Tracking → Conversion actions**. Then place a test order with consent a
 
 | | On WooCommerce |
 | --- | --- |
-| **Customer** | The WooCommerce **customer account**, else the billing email for guest orders, else the phone number |
+| **Customer** | The billing email, else the WooCommerce **customer account**, else the phone number |
 | **History** | Each connected WooCommerce store is counted on its own. |
 | **Revenue LTV** | Products and shipping of every paid order Product Metrics has seen from the customer |
 | **Profit LTV** | The same orders' profit. Costs: WooCommerce Core COGS or your product meta key, plus your additional costs |
 | **Sent as** | **Product Metrics - Revenue LTV** and **Product Metrics - Profit LTV**: one conversion with every paid order, worth what that order adds (a loss-making order's Profit LTV is sent as 0) |
 | **Consent** | OneTrust, Cookiebot, Usercentrics or Osano; needs analytics and ad user data |
 
-Orders from before you connected aren't imported, so lifetime value starts from the orders Product Metrics has seen.
+Lifetime value is added up from the paid orders Product Metrics has seen from the customer.
 
 ## Troubleshooting
 
@@ -82,7 +82,7 @@ Orders from before you connected aren't imported, so lifetime value starts from 
 
 ### How does Product Metrics recognise a returning WooCommerce customer?
 
-By the WooCommerce customer account, else the billing email for guest orders, else the phone number. Only orders with a status you marked as paid under **Orders & product data** count.
+By the billing email, else the WooCommerce customer account, else the phone number. Only orders with a status you marked as paid under **Orders & product data** count.
 
 ### Does Google Ads get an LTV conversion for every repeat order?
 

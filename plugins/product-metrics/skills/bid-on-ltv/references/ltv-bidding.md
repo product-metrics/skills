@@ -66,11 +66,11 @@ Profit is built the same way as for [POAS bidding](https://www.productmetrics.io
 
 ## Rules
 
-1. **A recognised customer.** By customer ID, else email address, else phone number, read from the store's order. An order without any of these gets no lifetime value.
+1. **A recognised customer.** By email address, else customer ID, else phone number, read from the store's order. An order without any of these gets no lifetime value.
 2. **Paid orders only.** A cancelled order adds nothing. Revenue LTV counts products and shipping, and a refund lowers it.
-3. **Observed, not imported.** Lifetime value starts from the orders Product Metrics has seen since you connected, and Meta's events are marked as observed.
+3. **Observed, not predicted.** Lifetime value is added up from the paid orders Product Metrics has seen, and Meta's events are marked as observed.
 4. **One store at a time.** Each connection is counted on its own: a Magento store view or a Shopware sales channel has its own customers.
-5. **A guest who later orders with an account starts again**, because their customer ID replaces their email as the key.
+5. **A guest who later orders with an account stays the same customer** when they use the same email, because the email comes first.
 6. **One currency for the total.** The running total is only sent when all of a customer's orders are in one currency.
 7. **Consent.** The visitor must allow analytics and ad user data. See [Consent](https://www.productmetrics.io/docs/concepts/consent).
 
@@ -88,11 +88,11 @@ Profit is built the same way as for [POAS bidding](https://www.productmetrics.io
 
 | Platform | Customer recognised by | History |
 | --- | --- | --- |
-| [Shopify](https://www.productmetrics.io/docs/platforms/shopify) | Shopify customer ID, else email, else phone | Per store |
-| [WooCommerce](https://www.productmetrics.io/docs/platforms/woocommerce) | Customer account, else billing email | Per store; only statuses you marked as paid |
-| [Magento](https://www.productmetrics.io/docs/platforms/magento) | Customer account, else guest email | Per store view; cancelled orders don't count |
-| [Lightspeed](https://www.productmetrics.io/docs/platforms/lightspeed) | Customer on the order, else email | Per shop; the API key needs Read on Customers |
-| [Shopware](https://www.productmetrics.io/docs/platforms/shopware) | Customer account, else guest email | Per sales channel |
+| [Shopify](https://www.productmetrics.io/docs/platforms/shopify) | Email, else Shopify customer ID, else phone | Per store |
+| [WooCommerce](https://www.productmetrics.io/docs/platforms/woocommerce) | Billing email, else customer account, else phone | Per store; only statuses you marked as paid |
+| [Magento](https://www.productmetrics.io/docs/platforms/magento) | Email, else customer account, else phone | Per store view; cancelled orders don't count |
+| [Lightspeed](https://www.productmetrics.io/docs/platforms/lightspeed) | Email, else Lightspeed customer ID, else phone | Per shop; the API key needs Read on Customers |
+| [Shopware](https://www.productmetrics.io/docs/platforms/shopware) | Email, else customer account, else phone | Per sales channel |
 | [Any website (Cloudflare)](https://www.productmetrics.io/docs/platforms/cloudflare) | The email address your purchase page passes | From the first purchase Product Metrics receives; refunds count |
 
 Profit LTV uses each order's profit, with product costs per platform as on [Profit](https://www.productmetrics.io/docs/concepts/profit#product-costs-per-platform).
@@ -101,7 +101,7 @@ Profit LTV uses each order's profit, with product costs per platform as on [Prof
 
 ### Is lifetime value a prediction of future spend?
 
-No. It is what a customer has actually bought from you, added up from the paid orders Product Metrics has seen since you connected. Older orders aren't imported.
+No. It is what a customer has actually bought from you, added up from the paid orders Product Metrics has seen.
 
 ### Should I bid on Revenue LTV or Profit LTV?
 
@@ -111,6 +111,6 @@ Use Revenue LTV while your costs aren't set up yet. Use Profit LTV when you want
 
 They don't differ in value: Google Ads, Meta and ChatGPT Ads each get a conversion with every paid order of a recognised customer, carrying what that order adds to their lifetime value. Meta also gets the running total.
 
-### Why does a customer's lifetime value start again?
+### Does a guest keep their lifetime value after creating an account?
 
-A guest who later orders with an account starts again, because their customer ID replaces their email as the key. Each store connection also counts its own customers, so a Magento store view or Shopware sales channel has its own.
+Yes, when they order with the same email: the email comes first, so their guest and account orders are one customer. Each store connection counts its own customers, so a Magento store view or Shopware sales channel has its own.

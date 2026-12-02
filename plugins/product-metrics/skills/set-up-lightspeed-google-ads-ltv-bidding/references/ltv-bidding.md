@@ -19,7 +19,7 @@ Product Metrics adds up each customer's paid Lightspeed orders into a **lifetime
 
 ### 1. Check your Lightspeed shop recognises customers
 
-Ask your assistant: "Are my last five Lightspeed orders from new or returning customers?" A guest who later orders with an account starts again under their account. The API key needs Read on **Customers**: without it, orders arrive without a customer and add nothing to lifetime value.
+Ask your assistant: "Are my last five Lightspeed orders from new or returning customers?" A guest who later orders with an account and the same email stays the same customer. The API key needs Read on **Customers**: without it, orders arrive without a customer and add nothing to lifetime value.
 
 **You should see:** whether your test order's customer was recognised, as new or returning.
 
@@ -62,14 +62,14 @@ Open **Tracking → Conversion actions**. Then place a test order with consent a
 
 | | On Lightspeed |
 | --- | --- |
-| **Customer** | The customer on the Lightspeed order, else its email address, else its phone number |
+| **Customer** | The order's email address, else the Lightspeed customer ID, else the phone number |
 | **History** | Each connected Lightspeed shop is counted on its own. |
 | **Revenue LTV** | Products and shipping of every paid order Product Metrics has seen from the customer |
 | **Profit LTV** | The same orders' profit. Costs: cost price on each Lightspeed order line, plus your additional costs (including payment fees) |
 | **Sent as** | **Product Metrics - Revenue LTV** and **Product Metrics - Profit LTV**: one conversion with every paid order, worth what that order adds (a loss-making order's Profit LTV is sent as 0) |
 | **Consent** | OneTrust, Cookiebot, Usercentrics or Osano; needs analytics and ad user data |
 
-Orders from before you connected aren't imported, so lifetime value starts from the orders Product Metrics has seen.
+Lifetime value is added up from the paid orders Product Metrics has seen from the customer.
 
 ## Troubleshooting
 
@@ -81,7 +81,7 @@ Orders from before you connected aren't imported, so lifetime value starts from 
 
 ### How does Product Metrics recognise a returning Lightspeed customer?
 
-By the customer on the Lightspeed order, else its email address, else its phone number. The API key needs Read on **Customers**: without it, orders arrive without a customer and add nothing to lifetime value.
+By the order's email address, else the Lightspeed customer ID, else the phone number. The API key needs Read on **Customers**: without it, orders arrive without a customer and add nothing to lifetime value.
 
 ### Does Google Ads get an LTV conversion for every repeat order?
 

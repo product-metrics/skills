@@ -18,7 +18,7 @@ Product Metrics adds up each customer's paid Shopware orders into a **lifetime v
 
 ### 1. Check your Shopware sales channel recognises customers
 
-Ask your assistant: "Are my last five Shopware orders from new or returning customers?" A guest who later orders with an account starts again under their account.
+Ask your assistant: "Are my last five Shopware orders from new or returning customers?" A guest who later orders with an account and the same email stays the same customer.
 
 **You should see:** whether your test order's customer was recognised, as new or returning.
 
@@ -63,14 +63,14 @@ Open **Tracking → Conversion actions**. Then place a test order with consent a
 
 | | On Shopware |
 | --- | --- |
-| **Customer** | The Shopware **customer account**, else the guest email, else the phone number |
+| **Customer** | The order's email address, else the Shopware **customer account**, else the phone number |
 | **History** | One installation tracks one sales channel, so a customer is counted within the paired sales channel. |
 | **Revenue LTV** | Products and shipping of every paid order Product Metrics has seen from the customer |
 | **Profit LTV** | The same orders' profit. Costs: purchase price on each Shopware order line, plus your additional costs |
 | **Sent as** | **Product Metrics - Revenue LTV** and **Product Metrics - Profit LTV**: one conversion with every paid order, worth what that order adds (a loss-making order's Profit LTV is sent as 0) |
 | **Consent** | Shopware's own cookie manager (**Product Metrics advertising attribution**), or OneTrust, Cookiebot, Usercentrics or Osano; needs analytics and ad user data |
 
-Orders from before you connected aren't imported, so lifetime value starts from the orders Product Metrics has seen.
+Lifetime value is added up from the paid orders Product Metrics has seen from the customer.
 
 ## Troubleshooting
 
@@ -82,7 +82,7 @@ Orders from before you connected aren't imported, so lifetime value starts from 
 
 ### How does Product Metrics recognise a returning Shopware customer?
 
-By the Shopware customer account, else the guest email, else the phone number. One installation tracks one sales channel, so a customer is counted within the paired sales channel.
+By the order's email address, else the Shopware customer account, else the phone number. One installation tracks one sales channel, so a customer is counted within the paired sales channel.
 
 ### Does Google Ads get an LTV conversion for every repeat order?
 

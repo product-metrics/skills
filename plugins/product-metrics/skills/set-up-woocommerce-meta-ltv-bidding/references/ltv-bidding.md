@@ -28,7 +28,7 @@ Then add the Meta destination:
 
 ### 2. Check your WooCommerce store recognises customers
 
-Ask your assistant: "Are my last five WooCommerce orders from new or returning customers?" A guest who later orders with an account starts again under their account. Only the order statuses you marked as paid under **Orders & product data** count: if you leave out a status your store really uses, those orders add nothing to lifetime value.
+Ask your assistant: "Are my last five WooCommerce orders from new or returning customers?" A guest who later orders with an account and the same email stays the same customer. Only the order statuses you marked as paid under **Orders & product data** count: if you leave out a status your store really uses, those orders add nothing to lifetime value.
 
 **You should see:** whether your test order's customer was recognised, as new or returning.
 
@@ -71,13 +71,13 @@ Open **Tracking → Meta Conversions API** ([Check tracking](https://www.product
 
 | | On WooCommerce |
 | --- | --- |
-| **Customer** | The WooCommerce **customer account**, else the billing email for guest orders, else the phone number |
+| **Customer** | The billing email, else the WooCommerce **customer account**, else the phone number |
 | **History** | Each connected WooCommerce store is counted on its own. |
 | **`PMRevenueLTV`** | This order's products and shipping; `pm_cumulative_ltv` is the running total |
 | **`PMProfitLTV`** | This order's profit, 0 for a loss. Costs: WooCommerce Core COGS or your product meta key, plus your additional costs |
 | **Consent** | OneTrust, Cookiebot, Usercentrics or Osano; needs analytics and ad user data |
 
-Meta deduplicates on event name and order ID, so a resent order isn't counted twice. Events already sent aren't revised after a refund. Orders from before you connected aren't imported, so lifetime value starts from the orders Product Metrics has seen.
+Meta deduplicates on event name and order ID, so a resent order isn't counted twice. Events already sent aren't revised after a refund. Lifetime value is added up from the paid orders Product Metrics has seen from the customer.
 
 ## Troubleshooting
 
@@ -93,7 +93,7 @@ The events `PMRevenueLTV` and `PMProfitLTV`, sent through the Meta Conversions A
 
 ### How is a WooCommerce customer recognised for Meta?
 
-By the WooCommerce customer account, else the billing email for guest orders, else the phone number. Only orders with a status you marked as paid under **Orders & product data** count. Each event also carries hashed customer data for Advanced Matching, so Meta can match it to the person who clicked.
+By the billing email, else the WooCommerce customer account, else the phone number. Only orders with a status you marked as paid under **Orders & product data** count. Each event also carries hashed customer data for Advanced Matching, so Meta can match it to the person who clicked.
 
 ### Why is PMRevenueLTV missing from Meta's custom conversion selector?
 

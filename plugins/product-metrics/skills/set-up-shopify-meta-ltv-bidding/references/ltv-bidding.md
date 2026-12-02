@@ -28,7 +28,7 @@ Then add the Meta destination:
 
 ### 2. Check your Shopify store recognises customers
 
-Ask your assistant: "Are my last five Shopify orders from new or returning customers?" A guest who later checks out with a customer account starts again under their customer ID.
+Ask your assistant: "Are my last five Shopify orders from new or returning customers?" A guest who later checks out with a customer account and the same email stays the same customer.
 
 **You should see:** whether your test order's customer was recognised, as new or returning.
 
@@ -71,13 +71,13 @@ Open **Tracking → Meta Conversions API** ([Check tracking](https://www.product
 
 | | On Shopify |
 | --- | --- |
-| **Customer** | The **Shopify customer ID** on the order, else its email address, else its phone number |
+| **Customer** | The order's email address, else the **Shopify customer ID**, else the phone number |
 | **History** | Each Shopify store is counted on its own. |
 | **`PMRevenueLTV`** | This order's products and shipping; `pm_cumulative_ltv` is the running total |
 | **`PMProfitLTV`** | This order's profit, 0 for a loss. Costs: variant cost per item in Shopify, plus your additional costs |
 | **Consent** | Shopify Customer Privacy, or OneTrust, Cookiebot, Usercentrics or Osano; needs analytics and ad user data |
 
-Meta deduplicates on event name and order ID, so a resent order isn't counted twice. Events already sent aren't revised after a refund. Orders from before you connected aren't imported, so lifetime value starts from the orders Product Metrics has seen.
+Meta deduplicates on event name and order ID, so a resent order isn't counted twice. Events already sent aren't revised after a refund. Lifetime value is added up from the paid orders Product Metrics has seen from the customer.
 
 ## Troubleshooting
 
@@ -93,7 +93,7 @@ The events `PMRevenueLTV` and `PMProfitLTV`, sent through the Meta Conversions A
 
 ### How is a Shopify customer recognised for Meta?
 
-By the Shopify customer ID on the order, else its email address, else its phone number. A guest who later checks out with a customer account starts again under their customer ID. Each event also carries hashed customer data for Advanced Matching, so Meta can match it to the person who clicked.
+By the order's email address, else the Shopify customer ID, else the phone number. A guest who later checks out with a customer account and the same email stays the same customer. Each event also carries hashed customer data for Advanced Matching, so Meta can match it to the person who clicked.
 
 ### Why is PMRevenueLTV missing from Meta's custom conversion selector?
 

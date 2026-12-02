@@ -3,12 +3,13 @@ name: product-metrics
 description: >-
   Product Metrics is a profit optimisation platform for ecommerce advertising: one app for
   server-side tracking, profit bidding, product segmentation and campaign planning across Google
-  Ads, Meta and ChatGPT Ads. Use this skill for any Product Metrics task, and whenever someone wants
-  server-side or ad-blocker-proof conversion tracking, the Meta or OpenAI Conversions API, Enhanced
-  Conversions, Advanced Matching, bidding on profit or POAS, new customer acquisition, LTV bidding,
-  Customer Match lists, product segmentation into custom labels for Shopping and Performance Max, or
-  finding products that lose money after ads, for an online store. It routes to the right skill for
-  the task, store platform and ad channel.
+  Ads, Meta, ChatGPT Ads and Microsoft Ads. Use this skill for any Product Metrics task, and
+  whenever someone wants server-side or ad-blocker-proof conversion tracking, the Meta or OpenAI
+  Conversions API, Enhanced Conversions, Advanced Matching, the Microsoft UET Conversions API,
+  bidding on profit or POAS, new customer acquisition, LTV bidding, Customer Match lists, Meta
+  Custom Audiences or Microsoft Ads customer lists, product segmentation into custom labels for
+  Shopping and Performance Max, or finding products that lose money after ads, for an online store.
+  It routes to the right skill for the task, store platform and ad channel.
 license: MIT
 metadata:
   author: Product Metrics
@@ -18,20 +19,20 @@ metadata:
 
 # Product Metrics
 
-Product Metrics is a profit optimisation platform for ecommerce advertising: one app for server-side tracking, profit bidding, product segmentation and campaign planning across Google Ads, Meta and ChatGPT Ads. It sends each order’s profit, new or returning status and lifetime value to the ad platforms, so merchants can bid on POAS, new customers and LTV. Machine learning segments every product into custom labels for Shopping and Performance Max, and the campaign plan sets out the ideal campaign structure for those segments. A dashboard shows profit, customers, stock and returns. Docs: https://www.productmetrics.io/docs (index for agents: https://www.productmetrics.io/docs/llms.txt).
+Product Metrics is a profit optimisation platform for ecommerce advertising: one app for server-side tracking, profit bidding, product segmentation and campaign planning across Google Ads, Meta, ChatGPT Ads and Microsoft Ads. It sends each order’s profit, new or returning status and lifetime value to the ad platforms, so merchants can bid on POAS, new customers and LTV. Machine learning segments every product into custom labels for Shopping and Performance Max, and the campaign plan sets out the ideal campaign structure for those segments. A dashboard shows profit, customers, stock and returns. Docs: https://www.productmetrics.io/docs (index for agents: https://www.productmetrics.io/docs/llms.txt).
 
 This skill picks the right one for the job. Follow the rules below from your first command.
 
 ## Rules
 
-- **All conversion actions by agents are secondary**, the status Product Metrics creates its actions with. Choosing what a campaign bids or optimises on (making an action primary, or picking the Meta or ChatGPT Ads conversion) is the person's step, by every route and also when they ask: give them the exact clicks, wait until they say it is done, then read it back.
+- **All conversion actions by agents are secondary**, the status Product Metrics creates its actions with. Choosing what a campaign bids or optimises on (making an action primary, or picking the Meta or ChatGPT Ads conversion or the Microsoft Ads goal) is the person's step, by every route and also when they ask: give them the exact clicks, wait until they say it is done, then read it back.
 - **Pick the interface in this order:** the `productmetrics` CLI (check with `productmetrics status --json`, pass `--json` to every command, and run `productmetrics <group> <command> --help --json` before one you have not used); then the Product Metrics MCP server (`https://www.productmetrics.io/mcp`: `search` the API spec, then `execute`; never guess a path or body); otherwise the app steps in https://app.productmetrics.io.
 - **Read where setup stands first:** `productmetrics setup get-status --json` (MCP: `setup.get_status`). Read `journey_stage` and the `next_action` fields, read it again with `--company-id` and `--property-id` once you know them, skip every step that is done and tell the person which ones are.
 - **Discover ids, never invent them.** `company_id`, `property_id`, installation and scope ids come from earlier results.
 - **Writes:** pass `--auto-idempotency-key` (MCP: `idempotencyKey: crypto.randomUUID()`) where the command's `--help` lists it, and retry a failed write with the key the error hint names. Other writes take no key: read the state before you retry.
 - **Browser steps:** exit code 4 or `next_action: { "type": "browser", "url": … }` means the person opens the URL. Say what they will see, wait until they say they are done, then read the state again. A WooCommerce or Shopware 6 store returns `"type": "store_plugin"` instead: the person pastes the setup token into the Product Metrics plugin in their store admin before it expires.
 - **Steps in the store admin or ad platform are the person's:** give them the exact labels from the reference or docs page.
-- **Secrets:** never ask for, print or store passwords, tokens or API keys, except a credential the API needs from the person (the Lightspeed API key and secret, the Meta Conversions API access token, the OpenAI Conversions API key). Pass it straight to the command and never repeat it, log it or put it in a summary.
+- **Secrets:** never ask for, print or store passwords, tokens or API keys, except a credential the API needs from the person (the Lightspeed API key and secret, the Meta Conversions API access token, the OpenAI Conversions API key, the Microsoft Advertising Conversions API token). Pass it straight to the command and never repeat it, log it or put it in a summary.
 - **Deletes** only when the person explicitly asks.
 - **"Ask your assistant" steps are yours.** Answer them with `productmetrics orders list --company-id <company_id> --storefront-scope-id <scope_id> --json` (MCP: `orders.list`, newest first) and `productmetrics orders get --company-id <company_id> --order-id <order_id> --storefront-scope-id <scope_id> --json` (MCP: `orders.get`), which shows an order's margin and whether its customer was new or returning.
 - **Talk to a store owner, not a developer:** short sentences, what you did, what they need to do, what comes next. ROAS is a plain number (4.2); a target ROAS is a percentage (420%). Recommend increasing or lowering priority, never "raise or cut bids".
@@ -45,15 +46,15 @@ Ask, or read it with `productmetrics setup get-status --json` (MCP: `setup.get_s
 
 One skill per task, store platform and channel. Replace `<platform>` with `shopify`, `woocommerce`, `lightspeed`, `magento`, `shopware` or `cloudflare` (any website):
 
-| Task | Google Ads | Meta | ChatGPT Ads |
-| --- | --- | --- | --- |
-| Server-side tracking | `set-up-<platform>-google-ads-conversion-tracking` | `set-up-<platform>-meta-conversions-api` | `set-up-<platform>-chatgpt-ads-conversions-api` |
-| Enhanced Conversions | `set-up-<platform>-google-ads-enhanced-conversions` | `set-up-<platform>-meta-advanced-matching` | `set-up-<platform>-chatgpt-ads-customer-matching` |
-| Customer lists | `set-up-<platform>-google-ads-customer-match` | – | – |
-| New customer bidding | `set-up-<platform>-google-ads-new-customer-bidding` | `set-up-<platform>-meta-new-customer-bidding` | – |
-| Returning customer bidding | `set-up-<platform>-google-ads-returning-customer-bidding` | `set-up-<platform>-meta-returning-customer-bidding` | – |
-| POAS and ROAS bidding | `set-up-<platform>-google-ads-poas-bidding` | `set-up-<platform>-meta-poas-bidding` | `set-up-<platform>-chatgpt-ads-poas-bidding` |
-| LTV bidding | `set-up-<platform>-google-ads-ltv-bidding` | `set-up-<platform>-meta-ltv-bidding` | `set-up-<platform>-chatgpt-ads-ltv-bidding` |
+| Task | Google Ads | Meta | ChatGPT Ads | Microsoft Ads |
+| --- | --- | --- | --- | --- |
+| Server-side tracking | `set-up-<platform>-google-ads-conversion-tracking` | `set-up-<platform>-meta-conversions-api` | `set-up-<platform>-chatgpt-ads-conversions-api` | `set-up-<platform>-microsoft-ads-conversions-api` |
+| Enhanced Conversions | `set-up-<platform>-google-ads-enhanced-conversions` | `set-up-<platform>-meta-advanced-matching` | `set-up-<platform>-chatgpt-ads-customer-matching` | – |
+| Customer lists | `set-up-<platform>-google-ads-customer-match` | `set-up-<platform>-meta-custom-audiences` | – | `set-up-<platform>-microsoft-ads-customer-match` |
+| New customer bidding | `set-up-<platform>-google-ads-new-customer-bidding` | `set-up-<platform>-meta-new-customer-bidding` | – | – |
+| Returning customer bidding | `set-up-<platform>-google-ads-returning-customer-bidding` | `set-up-<platform>-meta-returning-customer-bidding` | – | – |
+| POAS and ROAS bidding | `set-up-<platform>-google-ads-poas-bidding` | `set-up-<platform>-meta-poas-bidding` | `set-up-<platform>-chatgpt-ads-poas-bidding` | – |
+| LTV bidding | `set-up-<platform>-google-ads-ltv-bidding` | `set-up-<platform>-meta-ltv-bidding` | `set-up-<platform>-chatgpt-ads-ltv-bidding` | – |
 
 Order of work: server-side tracking first, then customer data for matching, then a bidding goal.
 
@@ -83,7 +84,7 @@ If the skill you need isn't installed, install it (`npx skills add product-metri
 - All conversion actions by agents are secondary, as Product Metrics creates them. The person makes one primary in Google Ads (**Goals → Conversions**) and keeps one purchase action primary.
 - Profit is sent once the additional costs are active and every cost of the order is known; a loss is sent as 0. Costs: https://www.productmetrics.io/docs/using/costs.
 - Consent: Product Metrics reads the store's consent banner and sends only what the visitor allowed: https://www.productmetrics.io/docs/using/consent.
-- All three channels get revenue, profit, new and returning customer and lifetime value. On ChatGPT Ads, new and returning customer bidding has no per-store skill yet: use `bid-on-new-customers` or `bid-on-returning-customers`. Customer Match lists are Google Ads only.
+- All four channels get revenue, profit, new and returning customer and lifetime value. On ChatGPT Ads, new and returning customer bidding has no per-store skill yet: use `bid-on-new-customers` or `bid-on-returning-customers`. On Microsoft Ads, bidding has no per-store skill yet: the person creates a Custom event conversion goal on the `pm_` event action and chooses which goal a campaign bids on (https://www.productmetrics.io/docs/channels/microsoft-ads). Customer lists go to Google Ads (Customer Match lists), Meta (Custom Audiences) and Microsoft Ads (customer lists), each with its own skill; ChatGPT Ads gets no lists.
 
 ## MCP server
 

@@ -50,9 +50,11 @@ In Google Ads, make your chosen action primary and your old purchase action seco
 
 Use **Maximise conversion value** with a **target ROAS**. Google Ads steers on the value you send, so the campaign values first orders and gives no value to the rest. Write the target as a percentage of that value: for example 300% on revenue, or 100% on profit to break even on first orders.
 
-**Or use Google Ads' customer acquisition setting.** Performance Max and Shopping campaigns can bid for new customers only, or give new customers a higher value. Google needs to know your existing customers for that: Product Metrics fills the **All customers** list from your orders.
+**Or use Google Ads' [customer acquisition setting](https://support.google.com/google-ads/answer/12080169).** Search, Performance Max, Shopping and Demand Gen campaigns can bid for new customers only, or give new customers a higher value.
 
-See [Customer list](https://www.productmetrics.io/docs/features/customer-list). In Standard Shopping, which has no customer acquisition setting, exclude that list instead.
+Google detects new customers itself by default. Your customer lists make that more accurate, and Google's high-value modes need them: Product Metrics fills the **All customers** list (customer type **Purchasers**) from your orders.
+
+See [Customer list](https://www.productmetrics.io/docs/features/customer-list). In a campaign that doesn't use the setting, you can exclude that list instead.
 
 **You should see:** the campaign on **Maximise conversion value** with your target ROAS. To confirm, ask your assistant: "Which bid strategy and target ROAS does my new customer campaign use, and which conversion goal does it bid on?"
 
@@ -96,4 +98,4 @@ Write it as a percentage of the value you send. For example 300% on **Product Me
 
 ### Can I use Google Ads' new customer acquisition setting instead?
 
-Yes. Performance Max and Shopping campaigns can bid for new customers only, and Product Metrics fills the **All customers** list Google Ads needs for that from your orders. See [Customer list](https://www.productmetrics.io/docs/features/customer-list).
+Yes. Search, Performance Max, Shopping and Demand Gen campaigns can bid for new customers only, or give new customers a higher value. Google detects new customers itself, and the **All customers** list Product Metrics fills from your orders makes that more accurate. See [Customer list](https://www.productmetrics.io/docs/features/customer-list).

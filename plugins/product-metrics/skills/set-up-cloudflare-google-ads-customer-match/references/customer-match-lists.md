@@ -10,7 +10,7 @@ Product Metrics creates six **Customer Match** lists in your Google Ads account 
 
 ## Prerequisites
 
-- **[Workspace admin](https://www.productmetrics.io/docs/using/team#1-choose-a-role)** in Product Metrics, with Pro (Full Signal Tracking). Google Ads needs [Merchant Center](https://www.productmetrics.io/docs/using/merchant-center) connected.
+- **[Workspace admin](https://www.productmetrics.io/docs/using/team#1-choose-a-role)** in Product Metrics. Google Ads needs [Merchant Center](https://www.productmetrics.io/docs/using/merchant-center) connected.
 - **Your website on Cloudflare Tracking**: its domain on Cloudflare DNS with the record proxied (the orange cloud), a workspace admin who signs in to Cloudflare and approves Product Metrics (that is the whole setup), and the website linked to your property. See [Any website (Cloudflare)](https://www.productmetrics.io/docs/platforms/cloudflare).
 - **Google Ads connected** to your property, with its conversion actions created and conversion tracking on in Google Ads, and a Google login allowed to manage the account, to accept the Customer Match terms. See [Google Ads](https://www.productmetrics.io/docs/channels/google-ads).
 
@@ -52,7 +52,7 @@ In Google Ads, the lists appear with your other audience lists as **Product Metr
 - Use **Lapsed customers** to win back customers who haven't ordered in six months.
 - Tell Performance Max who your **High-value customers** are.
 
-Customers join with their next purchase after the lists exist; the lists fill up from there.
+Your existing customers are added as well, and every purchase keeps the lists up to date.
 
 **You should see:** the lists show members in Google Ads.
 
@@ -66,7 +66,7 @@ Customers join with their next purchase after the lists exist; the lists fill up
 | **Sent to Google** | Hashed email and phone and, when all four are known, hashed first and last name with unhashed country and postcode, from what your purchase page passes to Product Metrics |
 | **High-value threshold** | Profit when every order in the window has known costs, else revenue. Set once 50 customers ordered in the last 365 days; recalculated every 30 days |
 
-Each member stays on a list for 540 days. Everything is hashed with SHA-256 and sent through Google's Data Manager. A privacy request that deletes a customer's data removes them from every list.
+Each member stays on a list for 540 days. Everything is hashed with SHA-256 and sent through Google's Data Manager. A privacy request that deletes a customer's data removes them from every list. A refund doesn't take anyone off a list.
 
 ## Troubleshooting
 
@@ -78,7 +78,7 @@ Each member stays on a list for 540 days. Everything is hashed with SHA-256 and 
 
 ### Are refunds and cancellations reflected in the lists?
 
-Yes. Product Metrics tracks refunds and cancellations on your website, and a refund removes the customer from the list.
+Product Metrics tracks refunds and cancellations on your website, but a refund doesn't take a customer off a list: a refunded order still counts as a paid order.
 
 ### Do my customers' earlier orders count?
 
@@ -90,4 +90,4 @@ OneTrust, Cookiebot, Usercentrics or Osano. A customer joins a list only when th
 
 ### Can I use these customer lists in Meta?
 
-No. Customer lists are Google Ads only: Product Metrics doesn't create Meta Custom Audiences.
+Yes. Product Metrics keeps the same six lists as Custom Audiences in Meta, and as customer lists in Microsoft Ads. See [Customer lists from any website (Cloudflare) in Meta](https://www.productmetrics.io/docs/tracking/customer-lists/cloudflare-meta) and [Microsoft Ads](https://www.productmetrics.io/docs/features/customer-list#microsoft-ads).

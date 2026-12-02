@@ -10,7 +10,7 @@ Product Metrics creates six **Customer Match** lists in your Google Ads account 
 
 ## Prerequisites
 
-- **[Workspace admin](https://www.productmetrics.io/docs/using/team#1-choose-a-role)** in Product Metrics, with Pro (Full Signal Tracking). Google Ads needs [Merchant Center](https://www.productmetrics.io/docs/using/merchant-center) connected.
+- **[Workspace admin](https://www.productmetrics.io/docs/using/team#1-choose-a-role)** in Product Metrics. Google Ads needs [Merchant Center](https://www.productmetrics.io/docs/using/merchant-center) connected.
 - **Your Lightspeed eCom (C-Series) shop connected**: a back-office administrator login (an API key can't sign in), the shop's cluster, hostname and numeric Shop ID, and an enabled API key with its secret that has Read on Content, Products, Customers and Orders, and Read and Write on Settings and Tracking. The shop can't already be connected to another workspace, and it reads **Active** with **Configuration is current** before you link your property. See [Lightspeed](https://www.productmetrics.io/docs/platforms/lightspeed).
 - **Your shop domain on Cloudflare**, with its DNS record proxied (the orange cloud), and a workspace admin who signs in to Cloudflare once.
 - **Google Ads connected** to your property, with its conversion actions created and conversion tracking on in Google Ads, and a Google login allowed to manage the account, to accept the Customer Match terms. See [Google Ads](https://www.productmetrics.io/docs/channels/google-ads).
@@ -51,7 +51,7 @@ In Google Ads, the lists appear with your other audience lists as **Product Metr
 - Use **Lapsed customers** to win back customers who haven't ordered in six months.
 - Tell Performance Max who your **High-value customers** are.
 
-Customers join with their next paid order after the lists exist; the lists fill up from there.
+Your existing customers are added as well, and every paid order keeps the lists up to date.
 
 **You should see:** the lists show members in Google Ads.
 
@@ -59,13 +59,13 @@ Customers join with their next paid order after the lists exist; the lists fill 
 
 | | On Lightspeed |
 | --- | --- |
-| **Customer** | The customer on the Lightspeed order, else its email address, else its phone number |
+| **Customer** | The order's email address, else the Lightspeed customer ID, else the phone number. Earlier orders in Lightspeed itself are found by the Lightspeed customer ID only |
 | **Counted orders** | Paid Lightspeed orders |
-| **History** | Each connected Lightspeed shop is counted on its own. A guest who later orders with an account starts again under their account. |
+| **History** | Each connected Lightspeed shop is counted on its own. A guest who later orders with an account and the same email stays the same customer. |
 | **Sent to Google** | Hashed email and phone and, when all four are known, hashed first and last name with unhashed country and postcode, from the Lightspeed order (the API key needs Read on **Customers**) |
 | **High-value threshold** | Profit when every order in the window has known costs, else revenue. Set once 50 customers ordered in the last 365 days; recalculated every 30 days |
 
-Each member stays on a list for 540 days. Everything is hashed with SHA-256 and sent through Google's Data Manager. A privacy request that deletes a customer's data removes them from every list.
+Each member stays on a list for 540 days. Everything is hashed with SHA-256 and sent through Google's Data Manager. A privacy request that deletes a customer's data removes them from every list. A refund doesn't take anyone off a list.
 
 ## Troubleshooting
 
@@ -77,7 +77,7 @@ Each member stays on a list for 540 days. Everything is hashed with SHA-256 and 
 
 ### Are my existing Lightspeed customers added to the lists?
 
-No. Customers join with their next paid order after the lists exist, and the lists fill up from there.
+Yes. Your existing customers are added to the lists, and every paid order after that keeps them up to date.
 
 ### Which Lightspeed API key permissions do the lists need?
 
@@ -85,7 +85,7 @@ The same key that connects the shop: Read on Content, Products, Customers and Or
 
 ### How is a returning Lightspeed customer recognised?
 
-By the customer on the Lightspeed order, else its email address, else its phone number. Each connected Lightspeed shop is counted on its own.
+By the order's email address, else the Lightspeed customer ID, else the phone number. Earlier orders in Lightspeed itself are found by the customer ID only, and each connected Lightspeed shop is counted on its own.
 
 ### Which cookie banners work with Lightspeed customer lists?
 

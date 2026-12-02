@@ -66,7 +66,7 @@ Open **Tracking → OpenAI Conversions API**, then ask your assistant about your
 
 | | On Shopify | Sent as |
 | --- | --- | --- |
-| **Customer recognised by** | The customer ID on the Shopify order, else email address, else phone number | No customer, no LTV event |
+| **Customer recognised by** | The email address on the Shopify order, else the Shopify customer ID, else the phone number | No customer, no LTV event |
 | **Revenue LTV** | Products and shipping this order adds | `pm_revenue_ltv` |
 | **Profit LTV** | Profit this order adds, once costs are known | `pm_profit_ltv`; 0 for a loss |
 | **Earlier orders** | Only orders Product Metrics has seen count | Not imported |
@@ -88,11 +88,11 @@ The custom events `pm_revenue_ltv` and `pm_profit_ltv`, sent server-side through
 
 ### Which Shopify orders get an LTV event?
 
-Orders from a recognised customer: the Shopify customer ID on the order, else its email address, else its phone number. An order without a customer gets no LTV event.
+Orders from a recognised customer: the order's email address, else the Shopify customer ID, else the phone number. An order without a customer gets no LTV event.
 
 ### Are orders from before I connected sent to ChatGPT Ads?
 
-No. Orders from before you connected aren't imported, and ChatGPT Ads accepts events up to 7 days old, so lifetime value starts from the orders Product Metrics has seen.
+No. ChatGPT Ads accepts events up to 7 days old, so earlier orders aren't sent. Lifetime value is added up from the paid orders Product Metrics has seen from the customer.
 
 ### Can ChatGPT Ads bid on new customers instead of LTV?
 

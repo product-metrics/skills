@@ -10,7 +10,7 @@ Product Metrics creates six **Customer Match** lists in your Google Ads account 
 
 ## Prerequisites
 
-- **[Workspace admin](https://www.productmetrics.io/docs/using/team#1-choose-a-role)** in Product Metrics, with Pro (Full Signal Tracking). Google Ads needs [Merchant Center](https://www.productmetrics.io/docs/using/merchant-center) connected.
+- **[Workspace admin](https://www.productmetrics.io/docs/using/team#1-choose-a-role)** in Product Metrics. Google Ads needs [Merchant Center](https://www.productmetrics.io/docs/using/merchant-center) connected.
 - **Your Magento store view connected**: Magento 2.4, 2.0 or 1.9 / OpenMage, Magento Admin access, the public HTTPS shop address and the **store-view ID**, and a **developer** with access to your server who installs the Product Metrics module (Composer or ZIP), adds the store view's private configuration file and keeps Magento cron running. The connection reads **Active** before you link your property. See [Magento](https://www.productmetrics.io/docs/platforms/magento).
 - **Google Ads connected** to your property, with its conversion actions created and conversion tracking on in Google Ads, and a Google login allowed to manage the account, to accept the Customer Match terms. See [Google Ads](https://www.productmetrics.io/docs/channels/google-ads).
 
@@ -54,7 +54,7 @@ In Google Ads, the lists appear with your other audience lists as **Product Metr
 - Use **Lapsed customers** to win back customers who haven't ordered in six months.
 - Tell Performance Max who your **High-value customers** are.
 
-Customers join with their next paid order after the lists exist; the lists fill up from there.
+Your existing customers are added as well, and every paid order keeps the lists up to date.
 
 **You should see:** the lists show members in Google Ads.
 
@@ -62,13 +62,13 @@ Customers join with their next paid order after the lists exist; the lists fill 
 
 | | On Magento |
 | --- | --- |
-| **Customer** | The Magento **customer account**, else the guest email, else the phone number |
+| **Customer** | The order's email address, else the Magento **customer account**, else the phone number |
 | **Counted orders** | Paid Magento orders; cancelled orders don't count |
-| **History** | Each store view is its own connection, so a customer is counted per store view: the same person buying in two store views counts as two customers. A guest who later orders with an account starts again under their account. |
+| **History** | Each store view is its own connection, so a customer is counted per store view: the same person buying in two store views counts as two customers. A guest who later orders with an account and the same email stays the same customer. |
 | **Sent to Google** | Hashed email and phone and, when all four are known, hashed first and last name with unhashed country and postcode, from the Magento order, plus the logged-in customer's details and guest email the module passes on |
 | **High-value threshold** | Profit when every order in the window has known costs, else revenue. Set once 50 customers ordered in the last 365 days; recalculated every 30 days |
 
-Each member stays on a list for 540 days. Everything is hashed with SHA-256 and sent through Google's Data Manager. A privacy request that deletes a customer's data removes them from every list.
+Each member stays on a list for 540 days. Everything is hashed with SHA-256 and sent through Google's Data Manager. A privacy request that deletes a customer's data removes them from every list. A refund doesn't take anyone off a list.
 
 ## Troubleshooting
 
@@ -80,7 +80,7 @@ Each member stays on a list for 540 days. Everything is hashed with SHA-256 and 
 
 ### Are my existing Magento customers added to the lists?
 
-No. Customers join with their next paid order after the lists exist, and the lists fill up from there.
+Yes. Your existing customers are added to the lists, and every paid order after that keeps them up to date.
 
 ### Does Magento's cookie restriction notice count as consent?
 

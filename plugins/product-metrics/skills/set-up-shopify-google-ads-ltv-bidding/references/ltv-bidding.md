@@ -18,7 +18,7 @@ Product Metrics adds up each customer's paid Shopify orders into a **lifetime va
 
 ### 1. Check your Shopify store recognises customers
 
-Ask your assistant: "Are my last five Shopify orders from new or returning customers?" A guest who later checks out with a customer account starts again under their customer ID.
+Ask your assistant: "Are my last five Shopify orders from new or returning customers?" A guest who later checks out with a customer account and the same email stays the same customer.
 
 **You should see:** whether your test order's customer was recognised, as new or returning.
 
@@ -61,14 +61,14 @@ Open **Tracking → Conversion actions**. Then place a test order with consent a
 
 | | On Shopify |
 | --- | --- |
-| **Customer** | The **Shopify customer ID** on the order, else its email address, else its phone number |
+| **Customer** | The order's email address, else the **Shopify customer ID**, else the phone number |
 | **History** | Each Shopify store is counted on its own. |
 | **Revenue LTV** | Products and shipping of every paid order Product Metrics has seen from the customer |
 | **Profit LTV** | The same orders' profit. Costs: variant cost per item in Shopify, plus your additional costs |
 | **Sent as** | **Product Metrics - Revenue LTV** and **Product Metrics - Profit LTV**: one conversion with every paid order, worth what that order adds (a loss-making order's Profit LTV is sent as 0) |
 | **Consent** | Shopify Customer Privacy, or OneTrust, Cookiebot, Usercentrics or Osano; needs analytics and ad user data |
 
-Orders from before you connected aren't imported, so lifetime value starts from the orders Product Metrics has seen.
+Lifetime value is added up from the paid orders Product Metrics has seen from the customer.
 
 ## Troubleshooting
 
@@ -80,7 +80,7 @@ Orders from before you connected aren't imported, so lifetime value starts from 
 
 ### How does Product Metrics recognise a returning Shopify customer?
 
-By the Shopify customer ID on the order, else its email address, else its phone number. A guest who later checks out with a customer account starts again under their customer ID.
+By the order's email address, else the Shopify customer ID, else the phone number. A guest who later checks out with a customer account and the same email stays the same customer.
 
 ### Does Google Ads get an LTV conversion for every repeat order?
 

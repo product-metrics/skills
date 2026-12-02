@@ -50,7 +50,7 @@ In Google Ads, the lists appear with your other audience lists as **Product Metr
 - Use **Lapsed customers** to win back customers who haven't ordered in six months.
 - Tell Performance Max who your **High-value customers** are.
 
-Customers join with their next paid order after the lists exist; the lists fill up from there.
+Your existing customers are added as well, and every paid order keeps the lists up to date.
 
 **You should see:** the lists show members in Google Ads.
 
@@ -58,13 +58,13 @@ Customers join with their next paid order after the lists exist; the lists fill 
 
 | | On Shopify |
 | --- | --- |
-| **Customer** | The **Shopify customer ID** on the order, else its email address, else its phone number |
+| **Customer** | The order's email address, else the **Shopify customer ID**, else the phone number |
 | **Counted orders** | Paid Shopify orders |
-| **History** | Each Shopify store is counted on its own. A guest who later checks out with a customer account starts again under their customer ID. |
+| **History** | Each Shopify store is counted on its own. A guest who later orders with an account and the same email stays the same customer. |
 | **Sent to Google** | Hashed email and phone and, when all four are known, hashed first and last name with unhashed country and postcode, from the Shopify order |
 | **High-value threshold** | Profit when every order in the window has known costs, else revenue. Set once 50 customers ordered in the last 365 days; recalculated every 30 days |
 
-Each member stays on a list for 540 days. Everything is hashed with SHA-256 and sent through Google's Data Manager. A privacy request that deletes a customer's data removes them from every list.
+Each member stays on a list for 540 days. Everything is hashed with SHA-256 and sent through Google's Data Manager. A privacy request that deletes a customer's data removes them from every list. A refund doesn't take anyone off a list.
 
 ## Troubleshooting
 
@@ -76,11 +76,11 @@ Each member stays on a list for 540 days. Everything is hashed with SHA-256 and 
 
 ### Are my existing Shopify customers added to the lists?
 
-No. Customers join with their next paid order after the lists exist, and the lists fill up from there.
+Yes. Your existing customers are added to the lists, and every paid order after that keeps them up to date.
 
 ### How is a returning Shopify customer recognised?
 
-By the Shopify customer ID on the order, else its email address, else its phone number. A guest who later checks out with a customer account starts again under their customer ID.
+By the order's email address, else the Shopify customer ID, else the phone number. A guest who later checks out with a customer account and the same email stays the same customer.
 
 ### Does a customer need to consent to join a list?
 
@@ -88,4 +88,4 @@ Yes. A customer joins only when the visitor allowed both ad user data and ad per
 
 ### Can I use these customer lists in Meta?
 
-No. Customer lists are Google Ads only: Product Metrics doesn't create Meta Custom Audiences.
+Yes. Product Metrics keeps the same six lists as Custom Audiences in Meta, and as customer lists in Microsoft Ads. See [Customer lists from Shopify in Meta](https://www.productmetrics.io/docs/tracking/customer-lists/shopify-meta) and [Microsoft Ads](https://www.productmetrics.io/docs/features/customer-list#microsoft-ads).
